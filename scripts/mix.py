@@ -53,7 +53,7 @@ def main():
         it["motifs"] = sorted(w & motif_set)
         it["colors"] = [c for c in re.findall(r"[a-z]+", it["name"].lower()) if c in color_set]
         age = max(days_ago(it["created"]), 1)
-        if prev and str(it["id"]) in prev:
+        if prev and str(it["id"]) in prev and it.get("seen") == str(TODAY):
             vel = max(it["fav"] - prev[str(it["id"])], 0) / prev_days
         else:
             vel = it["fav"] / age

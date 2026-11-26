@@ -2,6 +2,7 @@
   "jumlah_outfit": 10,
   "slot_kejutan": 4,
   "maks_item_per_toko": 600,
+  "refresh_penuh_tiap_hari": 7,
 
   "bobot": {
     "kecepatan_fav": 3.0,
