@@ -13,6 +13,10 @@ on:
         description: "Tambah toko (opsional) — tempel link komunitas Roblox, boleh lebih dari satu"
         required: false
         default: ""
+      ambil_ulang:
+        description: "Ambil ulang data toko walau hari ini sudah diambil"
+        type: boolean
+        default: false
 
 env:
   TZ: Asia/Jakarta
@@ -43,7 +47,7 @@ jobs:
 
       - name: Ambil data toko
         env:
-          FORCE: ${{ github.event.inputs.tambah_toko != '' && '1' || '' }}
+          FORCE: ${{ (github.event.inputs.tambah_toko != '' || github.event.inputs.ambil_ulang == 'true') && '1' || '' }}
         run: python scripts/fetch.py
 
       - name: Racik outfit
