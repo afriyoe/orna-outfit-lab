@@ -15,11 +15,13 @@ def get_json(url, tries=6):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
+            print(f"   HTTP {e.code} (coba {i + 1})", flush=True)
             if e.code in (429, 500, 502, 503, 504):
                 time.sleep(5 * (i + 1))
                 continue
             raise
-        except Exception:
+        except Exception as e:
+            print(f"   error {type(e).__name__}: {e} (coba {i + 1})", flush=True)
             time.sleep(3 * (i + 1))
     raise RuntimeError("Gagal ambil: " + url)
 
@@ -68,7 +70,7 @@ def main():
             continue
         try:
             got = fetch_store(int(s["id"]), s.get("nama", ""), CAP)
-            print(f"{s.get('nama', s['id'])}: {len(got)} item")
+            print(f"{s.get('nama', s['id'])}: {len(got)} item", flush=True)
             all_items += got
         except Exception as e:
             print(f"!! {s.get('nama', s['id'])} gagal: {e}")

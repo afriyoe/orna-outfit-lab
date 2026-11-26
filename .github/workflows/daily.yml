@@ -20,6 +20,7 @@ on:
 
 env:
   TZ: Asia/Jakarta
+  PYTHONUNBUFFERED: "1"
 
 permissions:
   contents: write
