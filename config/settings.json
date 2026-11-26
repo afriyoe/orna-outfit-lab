@@ -1,0 +1,86 @@
+{
+  "jumlah_outfit": 10,
+  "slot_kejutan": 4,
+  "maks_item_per_toko": 600,
+
+  "bobot": {
+    "kecepatan_fav": 3.0,
+    "bonus_item_baru": 2.0,
+    "hari_item_baru": 10,
+    "bonus_motif_jarang": 1.5,
+    "bonus_tema": 2.0,
+    "bonus_keinginan": 6.0
+  },
+
+  "cooldown": {
+    "item_hari": 10,
+    "motif_hari_berturut": 1,
+    "kombinasi_hari": 30,
+    "tema_hari": 4,
+    "twist_hari": 2
+  },
+
+  "keragaman": {
+    "min_toko_per_outfit": 3,
+    "maks_motif_sama_per_batch": 2,
+    "maks_bahan_per_toko_per_batch": 4,
+    "maks_kategori_atasan_sama": 4
+  },
+
+  "kategori_atasan": ["Jacket", "Sweater", "T-Shirt", "Shirt"],
+  "kategori_bawahan": ["Pants", "Shorts", "Dresses & Skirts"],
+
+  "motif": ["bone", "skeleton", "skull", "shark", "wolf", "octopus", "kraken", "centipede", "snake", "dragon", "dinosaur", "bat", "spider", "cat", "bunny", "bear", "tiger", "leopard", "cow", "horn", "demon", "angel", "wing", "flame", "fire", "star", "butterfly", "graffiti", "plaid", "camo", "army", "denim", "puffer", "fur", "furry", "leather", "knit", "distressed", "ripped", "patchwork", "layered", "cargo", "strap", "chain", "studded", "spike", "claw", "monster", "beast", "pumpkin", "heart", "cross", "mask", "techwear", "grunge", "preppy", "tie", "scarf", "boxer", "split"],
+
+  "warna": ["black", "white", "cream", "grey", "silver", "red", "burgundy", "orange", "yellow", "green", "army", "lime", "cyan", "blue", "navy", "purple", "lilac", "pink", "brown", "bronze"],
+
+  "tema": [
+    { "nama": "Monster & Creature", "kata": ["monster", "beast", "shark", "wolf", "octopus", "dragon", "centipede", "kraken"] },
+    { "nama": "Grunge Distressed", "kata": ["grunge", "distressed", "ripped", "patchwork"] },
+    { "nama": "Soft Girl Cute", "kata": ["pink", "bunny", "bear", "heart", "cream", "butterfly"] },
+    { "nama": "Techwear Taktis", "kata": ["techwear", "strap", "cargo", "buckle", "armor"] },
+    { "nama": "Y2K Kalcer", "kata": ["y2k", "baggy", "denim", "star", "flame"] },
+    { "nama": "Gothic Dark", "kata": ["skull", "cross", "bat", "demon", "black", "spider"] },
+    { "nama": "Skeleton Bone", "kata": ["bone", "skeleton", "skull"] },
+    { "nama": "Wild Animal Print", "kata": ["leopard", "tiger", "cow", "snake"] },
+    { "nama": "Winter Furry", "kata": ["fur", "furry", "puffer", "winter", "scarf"] },
+    { "nama": "Punk Rock", "kata": ["studded", "spike", "chain", "leather", "punk"] },
+    { "nama": "Preppy Uniform", "kata": ["preppy", "tie", "uniform", "plaid", "vest"] },
+    { "nama": "Sporty Street", "kata": ["shorts", "tank", "jersey", "track"] },
+    { "nama": "Fantasy Angel & Demon", "kata": ["angel", "wing", "demon", "horn"] },
+    { "nama": "Ocean Deep", "kata": ["shark", "octopus", "kraken", "blue", "cyan"] },
+    { "nama": "Neon Cyber", "kata": ["neon", "glow", "cyan", "lime", "emissive"] },
+    { "nama": "Earth Tone Vintage", "kata": ["brown", "cream", "army", "vintage", "bronze"] },
+    { "nama": "Military Camo", "kata": ["army", "camo", "cargo", "tactical"] },
+    { "nama": "Halloween Spooky", "kata": ["pumpkin", "bat", "skeleton", "orange"] },
+    { "nama": "Couple Matching", "kata": ["couple", "oversize", "white", "black"] },
+    { "nama": "Bebas Total", "kata": [] }
+  ],
+
+  "twist": [
+    "tambahkan telinga atau ekor hewan yang lucu",
+    "ganti bahan utama menjadi bulu tebal (faux fur)",
+    "ganti bahan utama menjadi kulit hitam mengkilap",
+    "ganti bahan utama menjadi denim washed",
+    "ganti bahan utama menjadi rajut chunky",
+    "buat versi crop pendek",
+    "buat versi super oversized",
+    "tambahkan rantai perak dan ring logam",
+    "tambahkan lonceng kecil emas",
+    "tambahkan strap dan buckle taktis",
+    "tambahkan patch bordir kecil",
+    "tambahkan aksen glow neon (emissive)",
+    "gunakan palet warna kontras di luar tren",
+    "gunakan palet pastel lembut",
+    "gunakan palet monokrom hitam-putih",
+    "tambahkan layer kemeja di dalam",
+    "tambahkan hood dengan bentuk unik",
+    "tambahkan sobekan dan efek distressed",
+    "tambahkan motif cetak sablon besar di punggung",
+    "tambahkan aksesori tas selempang kecil",
+    "tambahkan duri (spikes) kecil",
+    "tambahkan syal atau scarf menempel"
+  ],
+
+  "template_prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, the color palette of C, and the bottom of D. Theme: {tema}. Twist: {twist}.{keinginan}\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, clean and consistent across all four views."
+}

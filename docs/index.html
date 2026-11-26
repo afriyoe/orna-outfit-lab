@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORNA Outfit Lab</title>
+<style>
+:root{--bg:#0e0d12;--card:#18171e;--line:#2c2a36;--ink:#f3f1fa;--mute:#9a96ab;--acc:#ff5ca8;--acc2:#7d5cff;--ok:#3ddc97;--warn:#f0b450}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:28px 20px 10px;max-width:1280px;margin:auto}
+h1{margin:0;font-size:28px;letter-spacing:-.5px}h1 b{color:var(--acc)}
+.sub{color:var(--mute);margin-top:4px}
+main{max-width:1280px;margin:auto;padding:0 20px 60px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0}
+.panel h2{margin:0 0 6px;font-size:17px}
+.panel p{margin:0 0 10px;color:var(--mute);font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+textarea,select,input{width:100%;background:#0f0e14;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit}
+textarea{min-height:70px;resize:vertical}
+button,.btn{background:#25232e;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:9px 14px;font:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;justify-content:center}
+button:hover,.btn:hover{border-color:#4a4658}
+.primary{background:#e8e6ef;color:#111;font-weight:700;border:none}
+.pink{background:var(--acc);color:#fff;border:none;font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px;margin-top:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.oid{font-size:26px;font-weight:800;letter-spacing:1px}
+.meta{color:var(--mute);font-size:13px}
+.pill{border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.pill.todo{color:var(--warn);border-color:#5a4520}.pill.done{color:var(--ok);border-color:#1f5a40}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{background:#221f2c;border-radius:8px;padding:3px 8px;font-size:12px;color:#d6d1ea}
+.tag.k{background:#3a1f33;color:#ffc2df}
+.board{width:100%;border-radius:14px;display:block;background:#e8e4f5}
+.bahan{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12.5px}
+.bahan a{color:var(--ink);text-decoration:none;background:#121118;border:1px solid var(--line);border-radius:10px;padding:6px 8px;display:block;overflow:hidden}
+.bahan a span{color:var(--mute);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.step{background:#d9d7e0;color:#111;border-radius:16px;padding:14px;text-align:center;font-weight:700;font-size:18px;cursor:pointer;border:none;width:100%}
+.step small{display:block;font-weight:500;font-size:12px;color:#444}
+.btn3{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.btn3 button,.btn3 a{font-size:13px;padding:8px 4px}
+.drop{border:1.5px dashed #4a4658;border-radius:16px;padding:14px;text-align:center;color:var(--mute);font-size:13.5px;cursor:pointer}
+.drop.over{border-color:var(--acc)}
+.drop img{max-width:100%;border-radius:12px;margin-top:8px}
+details summary{cursor:pointer;color:var(--mute);font-size:13px}
+pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:12px;color:#cfcae0}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#111;padding:10px 18px;border-radius:12px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+.stores{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.stores a{font-size:12px;color:#d6d1ea;background:#221f2c;border-radius:8px;padding:3px 8px;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>ORNA <b>Outfit Lab</b></h1>
+  <div class="sub" id="info">Memuat…</div>
+</header>
+<main>
+  <div class="grid2">
+    <section class="panel">
+      <h2>✍️ Keinginanku</h2>
+      <p>Tulis apa yang kamu mau, misalnya "motif sapi, warna pink, ada lonceng". Teks ini langsung ikut ke semua prompt saat disalin. Kalau mau sistem juga mencari bahan yang cocok, klik <b>Racik ulang</b>.</p>
+      <textarea id="wish" placeholder="Kosongkan kalau mau bebas…"></textarea>
+      <div class="row" style="margin-top:10px">
+        <button class="pink" id="rerun">🔁 Racik ulang dengan keinginan ini</button>
+        <select id="ai" style="width:auto"><option value="chatgpt">ChatGPT</option><option value="flow">Google Flow</option><option value="gemini">Gemini</option></select>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>🏪 Toko referensi</h2>
+      <p>Tempel satu atau beberapa link komunitas Roblox untuk menambah toko baru.</p>
+      <textarea id="newstore" placeholder="https://www.roblox.com/communities/123456/Nama-Toko"></textarea>
+      <div class="row" style="margin-top:10px"><button id="addstore">➕ Tambah toko</button><select id="batch" style="width:auto"></select></div>
+      <div class="stores" id="stores"></div>
+    </section>
+  </div>
+  <div class="cards" id="cards"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const REPO = "afriyoe/orna-outfit-lab"; // diisi otomatis: owner/repo
+const $ = s => document.querySelector(s);
+const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('show'); setTimeout(() => e.classList.remove('show'), 1800); };
+const ls = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
+const AI = { chatgpt: "https://chatgpt.com/", flow: "https://labs.google/fx/tools/flow", gemini: "https://gemini.google.com/app" };
+
+// penyimpanan hasil (IndexedDB, di browser ini saja)
+const db = new Promise(r => { const q = indexedDB.open('ornalab', 1); q.onupgradeneeded = () => q.result.createObjectStore('hasil'); q.onsuccess = () => r(q.result); q.onerror = () => r(null) });
+async function saveRes(k, blob) { const d = await db; if (!d) return; d.transaction('hasil', 'readwrite').objectStore('hasil').put(blob, k) }
+async function getRes(k) { const d = await db; if (!d) return null; return new Promise(r => { const q = d.transaction('hasil').objectStore('hasil').get(k); q.onsuccess = () => r(q.result); q.onerror = () => r(null) }) }
+
+$('#wish').value = ls.get('wish', '');
+$('#wish').oninput = e => ls.set('wish', e.target.value);
+$('#ai').value = ls.get('ai', 'chatgpt');
+$('#ai').onchange = e => { ls.set('ai', e.target.value); document.querySelectorAll('.openai').forEach(a => { a.href = AI[e.target.value]; a.textContent = 'Buka ' + $('#ai').selectedOptions[0].text }) };
+
+async function dispatchPage(text, label) {
+  try { await navigator.clipboard.writeText(text) } catch {}
+  toast(label + ' disalin, tempel di kolom saat Run workflow');
+  setTimeout(() => window.open(`https://github.com/${REPO}/actions/workflows/daily.yml`, '_blank'), 600);
+}
+$('#rerun').onclick = () => dispatchPage($('#wish').value.trim() || ' ', 'Keinginan');
+$('#addstore').onclick = () => { const t = $('#newstore').value.trim(); if (!t) return toast('Tempel link toko dulu'); dispatchPage(t, 'Link toko') };
+
+function fullPrompt(o, card) {
+  const w = $('#wish').value.trim(), n = card.querySelector('.note').value.trim();
+  let p = o.prompt;
+  if (w && !p.includes(w)) p += `\n\nExtra request: ${w}`;
+  if (n) p += `\nNote for this design: ${n}`;
+  return p;
+}
+async function boardBlob(o) { return await (await fetch(o.board)).blob() }
+async function copyBoth(o, card) {
+  const txt = fullPrompt(o, card);
+  try {
+    const img = await boardBlob(o);
+    await navigator.clipboard.write([new ClipboardItem({ 'image/png': img, 'text/plain': new Blob([txt], { type: 'text/plain' }) })]);
+    toast('Foto + prompt disalin. Tempel (Ctrl/Cmd+V) di AI');
+  } catch {
+    try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await boardBlob(o) })]); toast('Foto disalin. Prompt: pakai tombol Salin prompt') } catch { toast('Browser menolak, pakai tombol satu-satu') }
+  }
+  window.open(AI[$('#ai').value], '_blank');
+}
+
+function card(o, tag) {
+  const key = tag + '/' + o.id;
+  const el = document.createElement('article');
+  el.className = 'card';
+  el.innerHTML = `
+    <div class="top"><div><div class="oid">${o.id}</div><div class="meta">${o.resep}</div></div><span class="pill todo st">Belum di-generate</span></div>
+    <div class="tags"><span class="tag ${o.mode === 'kejutan' ? 'k' : ''}">${o.mode === 'kejutan' ? '🎲 Kejutan' : '🔥 Tren'}</span><span class="tag">🎨 ${o.tema}</span><span class="tag">✨ ${o.twist}</span></div>
+    <img class="board" loading="lazy" src="${o.board}" alt="papan referensi ${o.id}">
+    <div class="bahan">${o.bahan.map(b => `<a target="_blank" href="https://www.roblox.com/catalog/${b.id}"><b>${b.peran.split('·')[0]}</b>${b.store} · ❤ ${b.fav}<span>${b.name}</span></a>`).join('')}</div>
+    <textarea class="note" placeholder="Catatan khusus untuk outfit ini (opsional)…"></textarea>
+    <button class="step go"><small>Langkah 1</small>🚀 Kirim ke AI</button>
+    <div class="btn3"><button class="cimg">Salin foto</button><button class="ctxt">Salin prompt</button><a class="btn openai" target="_blank" href="${AI[$('#ai').value]}">Buka ${$('#ai').selectedOptions[0].text}</a><button class="dl">Unduh papan</button></div>
+    <div class="drop" tabindex="0"><b>Langkah 2</b> · Tempel hasil AI di sini<br>klik untuk pilih file, seret gambar, atau klik kotak ini lalu Ctrl/Cmd+V<div class="res"></div></div>
+    <details><summary>Lihat prompt</summary><pre class="pp"></pre></details>`;
+  const note = el.querySelector('.note');
+  note.value = ls.get('note:' + key, '');
+  note.oninput = () => ls.set('note:' + key, note.value);
+  el.querySelector('details').ontoggle = () => el.querySelector('.pp').textContent = fullPrompt(o, el);
+  el.querySelector('.go').onclick = () => copyBoth(o, el);
+  el.querySelector('.ctxt').onclick = async () => { await navigator.clipboard.writeText(fullPrompt(o, el)); toast('Prompt disalin') };
+  el.querySelector('.cimg').onclick = async () => { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await boardBlob(o) })]); toast('Foto disalin') } catch { toast('Gagal menyalin foto') } };
+  el.querySelector('.dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await boardBlob(o)); a.download = `papan-${o.id}.png`; a.click() };
+  const drop = el.querySelector('.drop'), res = el.querySelector('.res'), st = el.querySelector('.st');
+  const show = blob => { if (!blob) return; const u = URL.createObjectURL(blob); res.innerHTML = `<img src="${u}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Unduh hasil</a></div>`; st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
+  const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); show(blob); toast('Hasil disimpan') };
+  getRes(key).then(show);
+  drop.onclick = e => { if (e.target.closest('a')) return; const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.onchange = () => take(i.files[0]); i.click() };
+  drop.onpaste = e => { const f = [...e.clipboardData.items].find(x => x.type.startsWith('image/')); if (f) take(f.getAsFile()) };
+  drop.ondragover = e => { e.preventDefault(); drop.classList.add('over') };
+  drop.ondragleave = () => drop.classList.remove('over');
+  drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); take(e.dataTransfer.files[0]) };
+  return el;
+}
+
+async function loadBatch(tag) {
+  const b = await (await fetch(`data/${tag}.json?v=${Date.now()}`)).json();
+  $('#info').textContent = `Batch ${b.tag} · ${b.outfits.length} outfit · dari ${b.jumlah_item.toLocaleString('id')} item di ${b.jumlah_toko} toko` + (b.keinginan ? ` · keinginan: “${b.keinginan}”` : '');
+  const c = $('#cards'); c.innerHTML = '';
+  b.outfits.forEach(o => c.appendChild(card(o, b.tag)));
+}
+(async () => {
+  try {
+    const idx = await (await fetch('data/index.json?v=' + Date.now())).json();
+    const sel = $('#batch');
+    idx.slice().reverse().forEach(t => sel.add(new Option('Batch ' + t, t)));
+    sel.onchange = () => loadBatch(sel.value);
+    await loadBatch(idx[idx.length - 1]);
+    const st = await (await fetch('data/stores.json?v=' + Date.now())).json();
+    $('#stores').innerHTML = st.map(s => `<a target="_blank" href="https://www.roblox.com/communities/${s.id}">${s.nama} · ${s.item}</a>`).join('');
+  } catch (e) { $('#info').textContent = 'Belum ada data. Jalankan workflow pertama kali.' }
+})();
+</script>
+</body>
+</html>

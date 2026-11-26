@@ -1,0 +1,26 @@
+{
+  "_cara_isi": "Tambah toko lewat kolom 'Tambah toko' di dashboard, atau edit file ini. 'id' = angka di link komunitas (roblox.com/communities/950136185/... -> 950136185). Tambahkan \"nonaktif\": true untuk mematikan sementara sebuah toko.",
+  "toko": [
+    { "id": 950136185, "nama": "ORNA KUY" },
+    { "id": 568271548, "nama": "MOG Ent" },
+    { "id": 49957592, "nama": "T-RBZ Studio" },
+    { "id": 471954049, "nama": "SOLUX Ent" },
+    { "id": 760634493, "nama": "MetaMuse Zoo" },
+    { "id": 35610153, "nama": "Ezys UGC" },
+    { "id": 34001580, "nama": "SVDDENLY" },
+    { "id": 171414150, "nama": "FSTOR3" },
+    { "id": 732357839, "nama": "NOX Society" },
+    { "id": 7498332, "nama": "Round 2 NYC" },
+    { "id": 788894785, "nama": "Dillons Outlet" },
+    { "id": 700039452, "nama": "BROKENZ STUDIO" },
+    { "id": 959881410, "nama": "DRlPSTAR" },
+    { "id": 828724912, "nama": "PROPER DOSE" },
+    { "id": 734891301, "nama": "Senada" },
+    { "id": 630671457, "nama": "NOIRPROJECT" },
+    { "id": 929649217, "nama": "Arcanae" },
+    { "id": 314176217, "nama": "TOKYO UGC" },
+    { "id": 34556951, "nama": "JON" },
+    { "id": 33355853, "nama": "HAT Heroes" },
+    { "id": 35982519, "nama": "CSTAR" }
+  ]
+}

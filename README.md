@@ -1,0 +1,26 @@
+# ORNA Outfit Lab
+
+Setiap hari sistem ini mengambil item dari toko-toko UGC Roblox referensi, lalu meracik **10 ide outfit** dari campuran bahan beberapa toko berbeda. Tiap outfit disertai papan referensi dan prompt yang siap dikirim ke ChatGPT, Google Flow, atau Gemini untuk dibuatkan mockup 4 sisi.
+
+**Dashboard:** buka GitHub Pages repo ini.
+
+## Cara pakai harian
+1. Buka dashboard, lalu pilih outfit yang menarik.
+2. Klik **Kirim ke AI**. Papan dan prompt otomatis tersalin, lalu tab AI terbuka. Tempel di sana (Ctrl/Cmd+V).
+3. Salin gambar hasil AI, lalu tempel di **Langkah 2** pada kartu. Hasil tersimpan di browser itu.
+
+## Mengatur
+| Mau apa | Caranya |
+|---|---|
+| Arahkan hasil ("motif sapi, pink") | Isi **Keinginanku** di dashboard. Teks langsung masuk ke prompt. Klik **Racik ulang** supaya bahannya juga dipilih ulang. Bisa juga ditulis permanen di `config/keinginan.txt`. |
+| Tambah toko | Kolom **Tambah toko** di dashboard, atau edit `config/stores.json` |
+| Matikan toko sementara | Tambahkan `"nonaktif": true` pada toko itu di `config/stores.json` |
+| Tambah tema / twist | Edit daftar `tema` dan `twist` di `config/settings.json` |
+| Lebih condong ke tren atau eksperimen | Ubah `slot_kejutan` dan `bobot` di `config/settings.json` |
+| Ubah jam jalan | Ubah `cron` di `.github/workflows/daily.yml` (waktu UTC) |
+
+## Cara meracik
+- Skor item dihitung dari kecepatan kenaikan favorit (dibanding pengambilan sebelumnya), ditambah bonus untuk item baru, motif yang jarang dipakai, kecocokan tema, dan kecocokan dengan keinginanmu.
+- Item dipilih lewat undian berbobot, bukan diurutkan dari skor tertinggi. Tiap outfit memakai bahan dari minimal 3 toko berbeda.
+- Ada cooldown untuk item (10 hari), motif (tidak boleh 2 hari berturut-turut), kombinasi (30 hari), tema, dan twist.
+- Dari 10 outfit per hari, 6 diambil dari tren dan 4 dari slot kejutan.
