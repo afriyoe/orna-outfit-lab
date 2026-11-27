@@ -80,13 +80,14 @@ def main():
     rng.shuffle(themes)
     rng.shuffle(twists)
 
-    n, n_explore = S["jumlah_outfit"], S["slot_kejutan"]
+    n = S["jumlah_outfit"]
+    MODES = S["campuran_mode"]
     store_count, motif_count, topcat_count = {}, {}, {}
     taken, outfits = set(), []
     n_stores = len({i["store_id"] for i in pool})
     min_stores = min(KR["min_toko_per_outfit"], n_stores)
 
-    def pick(cands, explore, theme, exclude_stores=(), need=None):
+    def pick(cands, mode, theme, exclude_stores=(), need=None):
         out = []
         for it in cands:
             if it["id"] in taken or it["store_id"] in exclude_stores:
@@ -95,9 +96,15 @@ def main():
                 continue
             if need and not need(it):
                 continue
-            if explore:
+            if mode == "kejutan":
                 wgt = 1.0 + (2.0 if it["age"] <= 21 else 0) + (1.5 if it["fav"] < 50 else 0)
-            else:
+            elif mode == "populer":
+                wgt = 1.0 + math.log1p(it["fav"]) ** 2
+            elif mode == "terbaru":
+                wgt = math.exp(-it["age"] / 15)
+            elif mode == "acak":
+                wgt = 1.0
+            else:  # tren = kecepatan naik
                 wgt = math.exp(min(it["base"], 12) / 2.5)
             if theme["kata"] and set(theme["kata"]) & it["_w"]:
                 wgt *= 1 + W["bonus_tema"]
@@ -119,27 +126,29 @@ def main():
     tops = [i for i in pool if i["cat"] in TOP]
     bottoms = [i for i in pool if i["cat"] in BOTTOM]
     attempts = 0
-    while len(outfits) < n and attempts < 400:
+    while len(outfits) < n and attempts < 1500:
         attempts += 1
-        explore = len(outfits) >= n - n_explore
+        mode = rng.choices(list(MODES), weights=list(MODES.values()))[0]
         theme = themes[len(outfits) % len(themes)]
         twist = twists[len(outfits) % len(twists)]
-        A = pick([t for t in tops if topcat_count.get(t["cat"], 0) < KR["maks_kategori_atasan_sama"]], explore, theme)
+        A = pick([t for t in tops if topcat_count.get(t["cat"], 0) < KR["maks_kategori_atasan_sama"]], mode, theme)
         if not A:
             break
         def motif_ok(i):
             ms = [m for m in i["motifs"] if m not in blocked_motif and motif_count.get(m, 0) < KR["maks_motif_sama_per_batch"]]
             return bool(ms) and not set(ms) <= set(A["motifs"])
         used_st = {A["store_id"]}
-        B = pick(pool, explore, theme, used_st if n_stores > 1 else (), motif_ok) or pick(pool, explore, theme, (), motif_ok)
+        B = pick(pool, mode, theme, used_st if n_stores > 1 else (), motif_ok) or pick(pool, mode, theme, (), motif_ok)
         if not B:
             continue
         used_st.add(B["store_id"])
-        C = pick(pool, explore, theme, used_st if n_stores > 2 else (), lambda i: bool(i["colors"]) and i["id"] != B["id"])
+        def detail_ok(i):
+            return i["id"] != B["id"] and bool(set(i["motifs"]) - set(A["motifs"]) - set(B["motifs"]))
+        C = pick(pool, mode, theme, used_st if n_stores > 2 else (), detail_ok) or pick(pool, mode, theme, used_st, lambda i: i["id"] != B["id"])
         if not C:
             continue
         used_st.add(C["store_id"])
-        D = pick(bottoms, explore, theme, used_st if n_stores > 3 else ()) or pick(bottoms, explore, theme)
+        D = pick(bottoms, mode, theme, used_st if n_stores > 3 else ()) or pick(bottoms, mode, theme)
         if not D:
             continue
         parts = [A, B, C, D]
@@ -154,16 +163,16 @@ def main():
         bm = [m for m in B["motifs"] if m not in blocked_motif and m not in A["motifs"]][:2]
         for m in bm:
             motif_count[m] = motif_count.get(m, 0) + 1
-        palette = list(dict.fromkeys(C["colors"]))[:3]
+        cm = [m for m in C["motifs"] if m not in A["motifs"] and m not in bm][:2]
         wish_txt = f" Special request from the designer: {wish}." if wish else ""
         prompt = S["template_prompt"].format(tema=theme["nama"], twist=twist, keinginan=wish_txt)
         oid = hashlib.md5(f"{TODAY}{salt}{combo}".encode()).hexdigest()[:6].upper()
         outfits.append({
-            "id": oid, "mode": "kejutan" if explore else "tren",
-            "tema": theme["nama"], "twist": twist, "motif": bm, "palet": palette,
-            "resep": f"{A['cat']} ala {A['store']} + motif {', '.join(bm) or '-'} + warna {'/'.join(palette)} + {D['cat']}",
+            "id": oid, "mode": mode,
+            "tema": theme["nama"], "twist": twist, "motif": bm, "detail": cm,
+            "resep": f"{A['cat']} ala {A['store']} + motif {', '.join(bm) or '-'} + detail {', '.join(cm) or C['cat'].lower()} + {D['cat']}",
             "bahan": [dict(peran=r, **{k: p[k] for k in ("id", "name", "cat", "store", "store_id", "fav", "price", "created")})
-                      for r, p in zip(["A · Siluet atasan", "B · Motif/detail", "C · Warna", "D · Bawahan"], parts)],
+                      for r, p in zip(["A · Siluet atasan", "B · Motif/detail", "C · Detail tambahan", "D · Bawahan"], parts)],
             "prompt": prompt, "kombinasi": combo,
         })
         used["kombinasi"][combo] = str(TODAY)

@@ -1,6 +1,6 @@
 # ORNA Outfit Lab
 
-Setiap hari sistem ini mengambil item dari toko-toko UGC Roblox referensi, lalu meracik **10 ide outfit** dari campuran bahan beberapa toko berbeda. Tiap outfit disertai papan referensi dan prompt yang siap dikirim ke ChatGPT, Google Flow, atau Gemini untuk dibuatkan mockup 4 sisi.
+Setiap hari sistem ini mengambil item dari toko-toko UGC Roblox referensi, lalu meracik **30 ide outfit** dari campuran bahan beberapa toko berbeda. Tiap outfit disertai papan referensi dan prompt yang siap dikirim ke ChatGPT, Google Flow, atau Gemini untuk dibuatkan mockup 4 sisi.
 
 **Dashboard:** buka GitHub Pages repo ini.
 
@@ -23,4 +23,7 @@ Setiap hari sistem ini mengambil item dari toko-toko UGC Roblox referensi, lalu 
 - Skor item dihitung dari kecepatan kenaikan favorit (dibanding pengambilan sebelumnya), ditambah bonus untuk item baru, motif yang jarang dipakai, kecocokan tema, dan kecocokan dengan keinginanmu.
 - Item dipilih lewat undian berbobot, bukan diurutkan dari skor tertinggi. Tiap outfit memakai bahan dari minimal 3 toko berbeda.
 - Ada cooldown untuk item (10 hari), motif (tidak boleh 2 hari berturut-turut), kombinasi (30 hari), tema, dan twist.
-- Dari 10 outfit per hari, 6 diambil dari tren dan 4 dari slot kejutan.
+- Dari 10 outfit per hari, 30 outfit per hari dengan mode bercampur: lagi naik, terpopuler, terbaru, acak, dan kejutan.
+
+## Gaya hasil
+Semua prompt meminta render **abu-abu muda polos seperti mesh tanpa tekstur** (sekitar #D6D6D6). Semua detail diwujudkan lewat bentuk 3D, bukan warna. Teksnya bisa diubah di `template_prompt` pada `config/settings.json`.

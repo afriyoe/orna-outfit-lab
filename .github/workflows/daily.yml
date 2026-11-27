@@ -2,7 +2,7 @@ name: Racik Outfit Harian
 
 on:
   schedule:
-    - cron: "17 23 * * *"   # setiap hari 06:17 WIB
+    - cron: "45 22 * * *"   # mulai 05:45 WIB, hasil siap sekitar 06:00 WIB
   workflow_dispatch:
     inputs:
       keinginan:

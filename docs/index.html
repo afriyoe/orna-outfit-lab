@@ -84,6 +84,7 @@ const REPO = "afriyoe/orna-outfit-lab"; // diisi otomatis: owner/repo
 const $ = s => document.querySelector(s);
 const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('show'); setTimeout(() => e.classList.remove('show'), 1800); };
 const ls = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
+const MODE = { tren: "🔥 Lagi naik", populer: "❤️ Terpopuler", terbaru: "🆕 Terbaru", acak: "🎲 Acak", kejutan: "✨ Kejutan" };
 const AI = { chatgpt: "https://chatgpt.com/", flow: "https://labs.google/fx/tools/flow", gemini: "https://gemini.google.com/app" };
 
 // penyimpanan hasil (IndexedDB, di browser ini saja)
@@ -111,15 +112,16 @@ function fullPrompt(o, card) {
   if (n) p += `\nNote for this design: ${n}`;
   return p;
 }
+async function toPng(b) { if (b.type === 'image/png') return b; const im = await createImageBitmap(b); const c = document.createElement('canvas'); c.width = im.width; c.height = im.height; c.getContext('2d').drawImage(im, 0, 0); return await new Promise(r => c.toBlob(r, 'image/png')) }
 async function boardBlob(o) { return await (await fetch(o.board)).blob() }
 async function copyBoth(o, card) {
   const txt = fullPrompt(o, card);
   try {
     const img = await boardBlob(o);
-    await navigator.clipboard.write([new ClipboardItem({ 'image/png': img, 'text/plain': new Blob([txt], { type: 'text/plain' }) })]);
+    await navigator.clipboard.write([new ClipboardItem({ 'image/png': await toPng(img), 'text/plain': new Blob([txt], { type: 'text/plain' }) })]);
     toast('Foto + prompt disalin. Tempel (Ctrl/Cmd+V) di AI');
   } catch {
-    try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await boardBlob(o) })]); toast('Foto disalin. Prompt: pakai tombol Salin prompt') } catch { toast('Browser menolak, pakai tombol satu-satu') }
+    try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await toPng(await boardBlob(o)) })]); toast('Foto disalin. Prompt: pakai tombol Salin prompt') } catch { toast('Browser menolak, pakai tombol satu-satu') }
   }
   window.open(AI[$('#ai').value], '_blank');
 }
@@ -130,7 +132,7 @@ function card(o, tag) {
   el.className = 'card';
   el.innerHTML = `
     <div class="top"><div><div class="oid">${o.id}</div><div class="meta">${o.resep}</div></div><span class="pill todo st">Belum di-generate</span></div>
-    <div class="tags"><span class="tag ${o.mode === 'kejutan' ? 'k' : ''}">${o.mode === 'kejutan' ? '🎲 Kejutan' : '🔥 Tren'}</span><span class="tag">🎨 ${o.tema}</span><span class="tag">✨ ${o.twist}</span></div>
+    <div class="tags"><span class="tag ${o.mode === 'kejutan' ? 'k' : ''}">${MODE[o.mode] || o.mode}</span><span class="tag">🎨 ${o.tema}</span><span class="tag">✨ ${o.twist}</span></div>
     <img class="board" loading="lazy" src="${o.board}" alt="papan referensi ${o.id}">
     <div class="bahan">${o.bahan.map(b => `<a target="_blank" href="https://www.roblox.com/catalog/${b.id}"><b>${b.peran.split('·')[0]}</b>${b.store} · ❤ ${b.fav}<span>${b.name}</span></a>`).join('')}</div>
     <textarea class="note" placeholder="Catatan khusus untuk outfit ini (opsional)…"></textarea>
@@ -144,8 +146,8 @@ function card(o, tag) {
   el.querySelector('details').ontoggle = () => el.querySelector('.pp').textContent = fullPrompt(o, el);
   el.querySelector('.go').onclick = () => copyBoth(o, el);
   el.querySelector('.ctxt').onclick = async () => { await navigator.clipboard.writeText(fullPrompt(o, el)); toast('Prompt disalin') };
-  el.querySelector('.cimg').onclick = async () => { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await boardBlob(o) })]); toast('Foto disalin') } catch { toast('Gagal menyalin foto') } };
-  el.querySelector('.dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await boardBlob(o)); a.download = `papan-${o.id}.png`; a.click() };
+  el.querySelector('.cimg').onclick = async () => { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await toPng(await boardBlob(o)) })]); toast('Foto disalin') } catch { toast('Gagal menyalin foto') } };
+  el.querySelector('.dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await boardBlob(o)); a.download = `papan-${o.id}.jpg`; a.click() };
   const drop = el.querySelector('.drop'), res = el.querySelector('.res'), st = el.querySelector('.st');
   const show = blob => { if (!blob) return; const u = URL.createObjectURL(blob); res.innerHTML = `<img src="${u}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Unduh hasil</a></div>`; st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
   const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); show(blob); toast('Hasil disimpan') };

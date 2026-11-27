@@ -76,7 +76,7 @@ def board(o, urls, path):
         dr.text((x + 22, ly + 1), "ABCD"[n], fill="white", font=font(24))
         dr.text((x + 62, ly), fit(b["peran"].split("·")[1].strip().upper(), f1, TILE - 72, dr), fill=INK, font=f1)
         dr.text((x + 62, ly + 26), fit(b["store"], f2, TILE - 72, dr), fill=(90, 86, 110), font=f2)
-    im.save(path, optimize=True)
+    im.save(path, "JPEG", quality=80, optimize=True, progressive=True)
 
 
 def main():
@@ -86,13 +86,13 @@ def main():
     out = DOCS / "boards" / tag
     out.mkdir(parents=True, exist_ok=True)
     for o in batch["outfits"]:
-        board(o, urls, out / f"{o['id']}.png")
-        o["board"] = f"boards/{tag}/{o['id']}.png"
+        board(o, urls, out / f"{o['id']}.jpg")
+        o["board"] = f"boards/{tag}/{o['id']}.jpg"
         for b in o["bahan"]:
             b["thumb"] = urls.get(b["id"], "")
     (DOCS / "data" / f"{tag}.json").write_text(json.dumps(batch, ensure_ascii=False, indent=1))
-    # hapus papan yang sudah > 60 hari
-    keep = set(json.loads((DOCS / "data/index.json").read_text())[-60:])
+    # hapus papan yang sudah > 21 batch
+    keep = set(json.loads((DOCS / "data/index.json").read_text())[-21:])
     for d in (DOCS / "boards").iterdir():
         if d.is_dir() and d.name not in keep:
             for f in d.iterdir():
