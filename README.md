@@ -26,4 +26,7 @@ Setiap hari sistem ini mengambil item dari toko-toko UGC Roblox referensi, lalu 
 - Dari 10 outfit per hari, 30 outfit per hari dengan mode bercampur: lagi naik, terpopuler, terbaru, acak, dan kejutan.
 
 ## Gaya hasil
-Semua prompt meminta render **abu-abu muda polos seperti mesh tanpa tekstur** (sekitar #D6D6D6). Semua detail diwujudkan lewat bentuk 3D, bukan warna. Teksnya bisa diubah di `template_prompt` pada `config/settings.json`.
+Prompt mesh meminta render **abu-abu muda polos seperti mesh tanpa tekstur** (sekitar #D6D6D6). Semua detail diwujudkan lewat bentuk 3D, bukan warna. Ada dua prompt per outfit: **warna** (`template_prompt_warna`) dan **abu mesh** (`template_prompt_mesh`), keduanya bisa diubah di `config/settings.json`.
+
+## Pecah 4 sisi
+Gambar hasil AI yang ditempel di kartu otomatis dipotong jadi 4 file (front, back, left, right). Untuk gambar lain, pakai panel **Pecah gambar 4 sisi** di dashboard. Semua diproses di browser, tanpa upload ke mana pun.
