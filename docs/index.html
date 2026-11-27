@@ -83,7 +83,9 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
     <h2>✂️ Pecah gambar 4 sisi</h2>
     <p>Tempel atau pilih gambar grid 2×2 (FRONT, BACK, LEFT, RIGHT), lalu gambar dipotong jadi 4 file. Semua diproses di browser, tanpa generate ulang. Hasil yang ditempel di kartu juga otomatis dipecah.</p>
     <div class="row"><label class="row" style="gap:6px;width:auto"><input type="checkbox" id="nolabel" checked style="width:auto"> Buang label bawah</label><label class="row" style="gap:6px;width:auto"><input type="checkbox" id="square" checked style="width:auto"> Jadikan persegi</label></div>
-    <div class="drop" id="splitdrop" tabindex="0" style="margin-top:10px">Klik untuk pilih gambar, seret ke sini, atau klik kotak ini lalu Ctrl/Cmd+V<div id="splitout"></div></div>
+    <div class="drop" id="splitdrop" tabindex="0" style="margin-top:10px">Klik untuk pilih gambar, seret ke sini, atau tekan Ctrl/Cmd+V di mana saja di halaman ini</div>
+    <div class="row" style="margin-top:10px"><button id="splitpaste">📋 Tempel gambar baru</button><button id="splitclear">🗑️ Hapus</button></div>
+    <div id="splitout"></div>
   </section>
   <div class="cards" id="cards"></div>
 </main>
@@ -99,6 +101,7 @@ const AI = { chatgpt: "https://chatgpt.com/", flow: "https://labs.google/fx/tool
 // penyimpanan hasil (IndexedDB, di browser ini saja)
 const db = new Promise(r => { const q = indexedDB.open('ornalab', 1); q.onupgradeneeded = () => q.result.createObjectStore('hasil'); q.onsuccess = () => r(q.result); q.onerror = () => r(null) });
 async function saveRes(k, blob) { const d = await db; if (!d) return; d.transaction('hasil', 'readwrite').objectStore('hasil').put(blob, k) }
+async function delRes(k) { const d = await db; if (!d) return; d.transaction('hasil', 'readwrite').objectStore('hasil').delete(k) }
 async function getRes(k) { const d = await db; if (!d) return null; return new Promise(r => { const q = d.transaction('hasil').objectStore('hasil').get(k); q.onsuccess = () => r(q.result); q.onerror = () => r(null) }) }
 
 $('#wish').value = ls.get('wish', '');
@@ -152,7 +155,9 @@ function card(o, tag) {
     <textarea class="note" placeholder="Catatan khusus untuk outfit ini (opsional)…"></textarea>
     <button class="step go"><small>Langkah 1</small>🚀 Kirim ke AI</button>
     <div class="btn3"><button class="cimg">Salin foto</button><button class="cw">🎨 Prompt warna</button><button class="cm">⚪ Prompt mesh</button><a class="btn openai" target="_blank" href="${AI[$('#ai').value]}">Buka ${$('#ai').selectedOptions[0].text}</a></div>
-    <div class="drop" tabindex="0"><b>Langkah 2</b> · Tempel hasil AI di sini<br>klik untuk pilih file, seret gambar, atau klik kotak ini lalu Ctrl/Cmd+V<div class="res"></div></div>
+    <div class="drop" tabindex="0"><b>Langkah 2</b> · Tempel hasil AI di sini<br>klik untuk pilih file, seret gambar, atau klik kotak ini lalu Ctrl/Cmd+V</div>
+    <div class="row"><button class="rpaste">📋 Tempel hasil baru</button><button class="rclear">🗑️ Hapus hasil</button></div>
+    <div class="res"></div>
     <details><summary>Lihat prompt (warna & mesh) · unduh papan</summary><pre class="pp"></pre><pre class="pm"></pre><button class="dl">Unduh papan</button></details>`;
   const note = el.querySelector('.note');
   note.value = ls.get('note:' + key, '');
@@ -164,14 +169,12 @@ function card(o, tag) {
   el.querySelector('.cimg').onclick = async () => { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': await toPng(await boardBlob(o)) })]); toast('Foto disalin') } catch { toast('Gagal menyalin foto') } };
   el.querySelector('.dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await boardBlob(o)); a.download = `papan-${o.id}.jpg`; a.click() };
   const drop = el.querySelector('.drop'), res = el.querySelector('.res'), st = el.querySelector('.st');
-  const show = blob => { if (!blob) return; const u = URL.createObjectURL(blob); res.innerHTML = `<img src="${u}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Unduh hasil</a></div><div class="sp"></div>`; splitInto(blob, res.querySelector('.sp'), o.id); st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
+  const show = blob => { if (!blob) { res.innerHTML = ''; st.textContent = 'Belum di-generate'; st.className = 'pill todo st'; return } const u = URL.createObjectURL(blob); res.innerHTML = `<img src="${u}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Unduh hasil</a></div><div class="sp"></div>`; splitInto(blob, res.querySelector('.sp'), o.id); st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
   const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); show(blob); toast('Hasil disimpan') };
   getRes(key).then(show);
-  drop.onclick = e => { if (e.target.closest('a')) return; const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.onchange = () => take(i.files[0]); i.click() };
-  drop.onpaste = e => { const f = [...e.clipboardData.items].find(x => x.type.startsWith('image/')); if (f) take(f.getAsFile()) };
-  drop.ondragover = e => { e.preventDefault(); drop.classList.add('over') };
-  drop.ondragleave = () => drop.classList.remove('over');
-  drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); take(e.dataTransfer.files[0]) };
+  dropZone(drop, take);
+  el.querySelector('.rpaste').onclick = async () => take(await clipImage());
+  el.querySelector('.rclear').onclick = async () => { await delRes(key); show(null); toast('Hasil dihapus') };
   return el;
 }
 
@@ -220,14 +223,37 @@ async function splitInto(blob, box, name) {
     box.querySelectorAll('a,button').forEach(x => x.addEventListener('click', e => e.stopPropagation()));
   } catch (e) { box.textContent = 'Gagal memecah gambar: ' + e }
 }
-(() => {
-  const d = $('#splitdrop'), o = $('#splitout');
-  const go = f => { if (f && f.type.startsWith('image/')) splitInto(f, o, 'outfit-' + new Date().toISOString().slice(0, 10)); else toast('Itu bukan gambar') };
-  d.onclick = e => { if (e.target.closest('a,button')) return; const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.onchange = () => go(i.files[0]); i.click() };
-  d.onpaste = e => { const f = [...e.clipboardData.items].find(x => x.type.startsWith('image/')); if (f) go(f.getAsFile()) };
+// helper: kotak tempel (klik = pilih file, seret, Ctrl/Cmd+V)
+function dropZone(d, onImage) {
+  d.onclick = () => { const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.onchange = () => onImage(i.files[0]); i.click() };
+  d.onpaste = e => { e.stopPropagation(); const f = [...e.clipboardData.items].find(x => x.type.startsWith('image/')); if (f) { e.preventDefault(); onImage(f.getAsFile()) } };
   d.ondragover = e => { e.preventDefault(); d.classList.add('over') };
   d.ondragleave = () => d.classList.remove('over');
-  d.ondrop = e => { e.preventDefault(); d.classList.remove('over'); go(e.dataTransfer.files[0]) };
+  d.ondrop = e => { e.preventDefault(); d.classList.remove('over'); onImage(e.dataTransfer.files[0]) };
+}
+// baca gambar dari clipboard lewat tombol
+async function clipImage() {
+  try {
+    for (const it of await navigator.clipboard.read()) {
+      const t = it.types.find(x => x.startsWith('image/'));
+      if (t) return await it.getType(t);
+    }
+    toast('Clipboard tidak berisi gambar');
+  } catch { toast('Izinkan akses clipboard, atau klik kotak lalu Ctrl/Cmd+V') }
+  return null;
+}
+(() => {
+  const o = $('#splitout');
+  const go = f => { if (!f) return; if (!f.type.startsWith('image/')) return toast('Itu bukan gambar'); o.innerHTML = '<p style="color:var(--mute)">Memotong…</p>'; splitInto(f, o, 'outfit-' + new Date().toISOString().slice(0, 10)); toast('Gambar dipecah') };
+  dropZone($('#splitdrop'), go);
+  $('#splitpaste').onclick = async () => go(await clipImage());
+  $('#splitclear').onclick = () => { o.innerHTML = ''; toast('Dikosongkan') };
+  // Ctrl/Cmd+V di luar kotak & kolom teks -> masuk ke pemecah
+  document.addEventListener('paste', e => {
+    if (e.target.closest && e.target.closest('textarea,input,.drop')) return;
+    const f = [...(e.clipboardData?.items || [])].find(x => x.type.startsWith('image/'));
+    if (f) { e.preventDefault(); go(f.getAsFile()); $('#splitdrop').scrollIntoView({ behavior: 'smooth', block: 'start' }) }
+  });
 })();
 
 async function loadBatch(tag) {
