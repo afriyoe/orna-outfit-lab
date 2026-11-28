@@ -250,7 +250,7 @@ function dropZone(d, onImage) {
   d.onpaste = e => { e.stopPropagation(); const f = [...e.clipboardData.items].find(x => x.type.startsWith('image/')); if (f) { e.preventDefault(); onImage(f.getAsFile()) } };
   d.ondragover = e => { e.preventDefault(); d.classList.add('over') };
   d.ondragleave = () => d.classList.remove('over');
-  d.ondrop = e => { e.preventDefault(); d.classList.remove('over'); onImage(e.dataTransfer.files[0]) };
+  d.ondrop = e => { e.preventDefault(); e.stopPropagation(); d.classList.remove('over'); onImage(e.dataTransfer.files[0]) };
 }
 // baca gambar dari clipboard lewat tombol
 async function clipImage() {
@@ -279,16 +279,28 @@ function renderSplit(box, urls, name, vertical) {
 (() => {
   const o = $('#splitout'), fo = $('#fsout'), fs = $('#fs');
   let cur = null;
-  const render = () => { renderSplit(o, cur && cur.urls, cur && cur.name, false); renderSplit(fo, cur && cur.urls, cur && cur.name, true) };
+  // ubah isi panel atas tanpa menggeser posisi scroll (panel itu ada di atas layar)
+  const keepScroll = fn => {
+    const p = $('#splitpanel'), b0 = p.getBoundingClientRect().bottom;
+    fn();
+    if (b0 < 0) window.scrollBy(0, p.getBoundingClientRect().bottom - b0);
+  };
+  const render = () => { keepScroll(() => renderSplit(o, cur && cur.urls, cur && cur.name, false)); renderSplit(fo, cur && cur.urls, cur && cur.name, true) };
   const go = async f => {
     if (!f) return; if (!f.type.startsWith('image/')) return toast('Itu bukan gambar');
-    o.innerHTML = fo.innerHTML = '<p style="color:var(--mute);margin:6px 0">Memotong…</p>';
+    fo.innerHTML = '<p style="color:var(--mute);margin:6px 0">Memotong…</p>';
     try { const parts = await splitBlob(f); cur = { urls: parts.map(b => URL.createObjectURL(b)), name: today() }; render(); toast('Gambar dipecah jadi 4') }
-    catch (e) { o.textContent = fo.textContent = 'Gagal memecah: ' + e }
+    catch (e) { fo.textContent = 'Gagal memecah: ' + e }
   };
   const clear = () => { cur = null; render(); toast('Dikosongkan') };
   dropZone($('#splitdrop'), go);
   dropZone($('#fsdrop'), go);
+  // seluruh popup menerima gambar; di luar kotak, browser tidak membuka gambar di tab ini
+  fs.ondragover = e => { e.preventDefault(); $('#fsdrop').classList.add('over') };
+  fs.ondragleave = e => { if (!fs.contains(e.relatedTarget)) $('#fsdrop').classList.remove('over') };
+  fs.ondrop = e => { e.preventDefault(); $('#fsdrop').classList.remove('over'); go(e.dataTransfer.files[0]) };
+  document.addEventListener('dragover', e => e.preventDefault());
+  document.addEventListener('drop', e => { if (!e.target.closest('.drop,#fs')) e.preventDefault() });
   $('#splitpaste').onclick = $('#fspaste').onclick = async () => go(await clipImage());
   $('#splitclear').onclick = $('#fsclear').onclick = clear;
   $('#fshead').onclick = () => fs.classList.toggle('min');
