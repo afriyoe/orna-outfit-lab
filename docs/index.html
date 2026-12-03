@@ -34,6 +34,7 @@ button:hover,.btn:hover{border-color:#4a4658}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{background:#221f2c;border-radius:8px;padding:3px 8px;font-size:12px;color:#d6d1ea}
 .tag.k{background:#3a1f33;color:#ffc2df}
+.botb{width:100%;margin-top:6px}.botb.on{background:#2a1a3a;border-color:#a77bff;color:#e6dcff}
 .board{width:100%;border-radius:14px;display:block;background:#e8e4f5}
 .bahan{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12.5px}
 .bahan a{color:var(--ink);text-decoration:none;background:#121118;border:1px solid var(--line);border-radius:10px;padding:6px 8px;display:block;overflow:hidden}
@@ -123,6 +124,19 @@ const ls = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?
 const MODE = { tren: "🔥 Lagi naik", populer: "❤️ Terpopuler", terbaru: "🆕 Terbaru", acak: "🎲 Acak", kejutan: "✨ Kejutan" };
 const AI = { chatgpt: "https://chatgpt.com/", flow: "https://labs.google/fx/tools/flow", gemini: "https://gemini.google.com/app" };
 
+// ---- bot ChatGPT (Tampermonkey) : tandai outfit 🤖, hasil otomatis masuk ke kartu ----
+const BOT_URL = 'https://script.google.com/macros/s/AKfycbwul7NhO4aff8OJ9a1FnS6oLpBW13T8JmM3RsYDm2D2iNYfRUk7NMArshS1lzbhWg5TPg/exec';
+const BOT_TXT = { antri: '🤖 Menunggu bot…', proses: '🤖 Bot sedang membuat…', selesai: '🤖 Selesai dibuat bot', gagal: '🤖 Gagal, klik untuk coba lagi' };
+async function bot(body) {
+  let key = ls.get('botkey', '');
+  if (!key) { key = (prompt('Kunci bot Outfit Lab:') || '').trim(); if (!key) throw new Error('Kunci kosong'); }
+  const j = await (await fetch(BOT_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ key, ...body }) })).json();
+  if (!j.ok) { if (/kunci/i.test(j.error || '')) ls.set('botkey', ''); throw new Error(j.error || 'gagal'); }
+  ls.set('botkey', key); return j;
+}
+let BOTS = null;
+async function botList() { if (!BOT_URL.startsWith('http') || !ls.get('botkey', '')) return {}; try { BOTS = BOTS || bot({ action: 'list' }).then(j => Object.fromEntries(j.items.map(i => [String(i.id), i]))); return await BOTS } catch { return {} } }
+
 // penyimpanan hasil (IndexedDB, di browser ini saja)
 const db = new Promise(r => { const q = indexedDB.open('ornalab', 1); q.onupgradeneeded = () => q.result.createObjectStore('hasil'); q.onsuccess = () => r(q.result); q.onerror = () => r(null) });
 async function saveRes(k, blob) { const d = await db; if (!d) return; d.transaction('hasil', 'readwrite').objectStore('hasil').put(blob, k) }
@@ -179,6 +193,7 @@ function card(o, tag) {
     <div class="bahan">${o.bahan.map(b => `<a target="_blank" href="https://www.roblox.com/catalog/${b.id}"><b>${b.peran.split('·')[0]}</b>${b.store} · ❤ ${b.fav}<span>${b.name}</span></a>`).join('')}</div>
     <textarea class="note" placeholder="Catatan khusus untuk outfit ini (opsional)…"></textarea>
     <button class="step go"><small>Langkah 1</small>🚀 Kirim ke AI</button>
+    <button class="botb">🤖 Serahkan ke bot ChatGPT</button>
     <div class="btn3"><button class="cimg">Salin foto</button><button class="cw">🎨 Prompt warna</button><button class="cm">⚪ Prompt mesh</button><a class="btn openai" target="_blank" href="${AI[$('#ai').value]}">Buka ${$('#ai').selectedOptions[0].text}</a></div>
     <div class="drop" tabindex="0"><b>Langkah 2</b> · Tempel hasil AI di sini<br>klik untuk pilih file, seret gambar, atau klik kotak ini lalu Ctrl/Cmd+V</div>
     <div class="row"><button class="rpaste">📋 Tempel hasil baru</button><button class="rclear">🗑️ Hapus hasil</button></div>
@@ -196,7 +211,25 @@ function card(o, tag) {
   const drop = el.querySelector('.drop'), res = el.querySelector('.res'), st = el.querySelector('.st');
   const show = blob => { if (!blob) { res.innerHTML = ''; st.textContent = 'Belum di-generate'; st.className = 'pill todo st'; return } const u = URL.createObjectURL(blob); res.innerHTML = `<img class="full" src="${u}" alt="hasil ${o.id}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Download gambar utuh</a></div><div class="sp"></div>`; splitInto(blob, res.querySelector('.sp'), o.id); st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
   const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); show(blob); toast('Hasil disimpan') };
-  getRes(key).then(show);
+  const bb = el.querySelector('.botb');
+  const setBot = s => { bb.dataset.s = s || ''; bb.textContent = s ? BOT_TXT[s] || s : '🤖 Serahkan ke bot ChatGPT'; bb.classList.toggle('on', !!s) };
+  bb.onclick = async () => {
+    if (!BOT_URL.startsWith('http')) return toast('Bot belum dipasang');
+    try {
+      if (bb.dataset.s === 'antri') { await bot({ action: 'unmark', id: o.id }); setBot(''); toast('Batal diserahkan ke bot'); return }
+      if (bb.dataset.s === 'selesai' || bb.dataset.s === 'proses') return toast(BOT_TXT[bb.dataset.s]);
+      await bot({ action: 'mark', id: o.id, tanggal: tag, board: new URL(o.board, location.href).href, prompt: fullPrompt(o, el, 'warna') });
+      setBot('antri'); toast('Diserahkan ke bot, tab ChatGPT outfit akan mengerjakan');
+    } catch (e) { toast('Bot: ' + e.message) }
+  };
+  getRes(key).then(async b => {
+    show(b);
+    const it = (await botList())[String(o.id)]; if (!it) return;
+    setBot(it.status);
+    if (it.status === 'selesai' && !b) {
+      try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl); show(bl) } catch {}
+    }
+  });
   dropZone(drop, take);
   el.querySelector('.rpaste').onclick = async () => take(await clipImage());
   el.querySelector('.rclear').onclick = async () => { await delRes(key); show(null); toast('Hasil dihapus') };
