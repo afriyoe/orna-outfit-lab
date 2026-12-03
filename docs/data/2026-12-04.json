@@ -1,0 +1,2038 @@
+{
+ "tanggal": "2026-12-04",
+ "tag": "2026-12-04",
+ "keinginan": "",
+ "jumlah_item": 8328,
+ "jumlah_toko": 21,
+ "outfits": [
+  {
+   "id": "D9F3F3",
+   "mode": "terbaru",
+   "tema": "Winter Furry",
+   "twist": "tambahkan hood dengan bentuk unik",
+   "motif": [
+    "layered"
+   ],
+   "detail": [
+    "ripped"
+   ],
+   "resep": "Shirt ala SVDDENLY + motif layered + detail ripped + Dresses & Skirts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 87268629291314,
+     "name": "Unbuttoned Open Dark Plaid Shirt",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 15,
+     "price": 65,
+     "created": "2026-10-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-acb2f7dabe0cd1a1bb9943d9d97d3867/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 121673389833202,
+     "name": "Drip Layered Top - Lavender",
+     "cat": "Shirt",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-12-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a93f578d663171a44c70c2c6179424c6/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 116285811605070,
+     "name": "Y2K Premium Ripped Jeans (Grey)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-11-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1e5cb9b644b745fd30ae8dc077ddfb75/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 131437542012030,
+     "name": "MOG - Grey Washed Denim Skirt Set",
+     "cat": "Dresses & Skirts",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 3,
+     "price": 65,
+     "created": "2026-11-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-752c2a1bd56716af5ea34b42b96f8c9a/420/420/DressSkirtAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Winter Furry. Twist: tambahkan hood dengan bentuk unik.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Winter Furry. Twist: tambahkan hood dengan bentuk unik.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "6e371fedda",
+   "board": "boards/2026-12-04/D9F3F3.jpg"
+  },
+  {
+   "id": "4F09EA",
+   "mode": "populer",
+   "tema": "Sporty Street",
+   "twist": "tambahkan lapisan berlapis (layering) yang tebal",
+   "motif": [
+    "puffer"
+   ],
+   "detail": [
+    "army"
+   ],
+   "resep": "T-Shirt ala NOIRPROJECT + motif puffer + detail army + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 73365099871344,
+     "name": "NOIR Off-Shoulder Cropped Jersey (Blue Yellow)",
+     "cat": "T-Shirt",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 85,
+     "price": 70,
+     "created": "2026-09-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-bc33fd6fdf3fa48b100308982342ac07/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 94647130267739,
+     "name": "Y2K Black Cropped Puffer Jacket",
+     "cat": "Jacket",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 694,
+     "price": 70,
+     "created": "2026-07-19",
+     "thumb": "https://tr.rbxcdn.com/180DAY-162cf66e235f322107058f33e23b5377/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 77348176941531,
+     "name": "Sweater Army",
+     "cat": "Sweater",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 463,
+     "price": 75,
+     "created": "2026-01-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a904c1072a0eedde67898c370d5b8c0c/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 75984307473927,
+     "name": "Halloween Baggy Pants W Shoe (Black)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 31,
+     "price": 75,
+     "created": "2026-09-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-bca81634919e98f9213abfde9c9ea218/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Sporty Street. Twist: tambahkan lapisan berlapis (layering) yang tebal.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Sporty Street. Twist: tambahkan lapisan berlapis (layering) yang tebal.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "d200ec57bd",
+   "board": "boards/2026-12-04/4F09EA.jpg"
+  },
+  {
+   "id": "403C41",
+   "mode": "populer",
+   "tema": "Ocean Deep",
+   "twist": "tambahkan patch bordir kecil",
+   "motif": [
+    "chain",
+    "mask"
+   ],
+   "detail": [
+    "cargo",
+    "graffiti"
+   ],
+   "resep": "Jacket ala Senada + motif chain, mask + detail cargo, graffiti + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 80637097672024,
+     "name": "Hoodie White",
+     "cat": "Jacket",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 547,
+     "price": 75,
+     "created": "2026-03-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-524edeb9f464cec41b32e433e15940cd/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 94201803693894,
+     "name": "White Drip Puffer Vest w / Corteiz Mask & Chain",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 25,
+     "price": 70,
+     "created": "2026-05-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ffdf368c5b12f6b239612c226b1bd5bb/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 111191981716085,
+     "name": "Y2K Grey Smiley Graffiti Cargo Jorts",
+     "cat": "Shorts",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 6,
+     "price": 65,
+     "created": "2026-07-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6b92d6b96dc083e205c436352d9dc327/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 107432914020628,
+     "name": "MOG - ✨ EMISSIVE GLOWING ✨ Blue Zipper Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 161,
+     "price": 350,
+     "created": "2026-09-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-318ec6dca0017cf1da047c997b342a5f/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Ocean Deep. Twist: tambahkan patch bordir kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Ocean Deep. Twist: tambahkan patch bordir kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "0263e0db95",
+   "board": "boards/2026-12-04/403C41.jpg"
+  },
+  {
+   "id": "054D51",
+   "mode": "populer",
+   "tema": "Wild Animal Print",
+   "twist": "tambahkan telinga atau ekor hewan yang lucu",
+   "motif": [
+    "layered"
+   ],
+   "detail": [
+    "ripped"
+   ],
+   "resep": "Jacket ala ORNA KUY + motif layered + detail ripped + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 138463116908602,
+     "name": "ORNA | Double Hoodie Streetwear UGC Y2K Kalcer",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 277,
+     "price": 70,
+     "created": "2026-10-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-33bd4dbcf1ebcfad8efa893d3a14af19/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 119941290391430,
+     "name": "FS - Baggy Pants Cream Layered",
+     "cat": "Pants",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 9,
+     "price": 75,
+     "created": "2026-06-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5e9888becd7ea88784d7b44a71401a40/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 101461690595626,
+     "name": "Full Glowing Pink Ripped Cropped Tube Top",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 31,
+     "price": 300,
+     "created": "2026-10-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-23b5941d2c665394ad7adaa743cf170f/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 98813848407663,
+     "name": "Black Y2K Baggy Leather Pants",
+     "cat": "Pants",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 12,
+     "price": 75,
+     "created": "2026-08-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cb643bf04940c93a0efb5f4b93f1f068/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Wild Animal Print. Twist: tambahkan telinga atau ekor hewan yang lucu.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Wild Animal Print. Twist: tambahkan telinga atau ekor hewan yang lucu.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "872613b998",
+   "board": "boards/2026-12-04/054D51.jpg"
+  },
+  {
+   "id": "46363B",
+   "mode": "acak",
+   "tema": "Fantasy Angel & Demon",
+   "twist": "tambahkan duri (spikes) kecil",
+   "motif": [
+    "cargo",
+    "denim"
+   ],
+   "detail": [
+    "layered"
+   ],
+   "resep": "Sweater ala Dillon's Outlet + motif cargo, denim + detail layered + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 115021707029772,
+     "name": "Purple/Black Bone Crew Sweater",
+     "cat": "Sweater",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 15,
+     "price": 70,
+     "created": "2026-09-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2ae585f9196d11f22458d5cb61a5a69c/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 74900145170680,
+     "name": "ORNA | Pink Blue Cargo Denim Shorts UGC Y2K Kalcer",
+     "cat": "Shorts",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 21,
+     "price": 65,
+     "created": "2026-11-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e9ad195f565c810845fe3885d2a85c3f/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 83024923581892,
+     "name": "Gold Layered Cuban Stack Watch Bracelet ",
+     "cat": "Jacket",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 257,
+     "price": 70,
+     "created": "2025-06-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-16bf76d3553fcb1e7b00814b46bdb3d1/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 120250701455516,
+     "name": "Retro Japanese Saggy Blue WhiteJeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-12-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-253ffc2178dec141112ff24819bd123a/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Fantasy Angel & Demon. Twist: tambahkan duri (spikes) kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Fantasy Angel & Demon. Twist: tambahkan duri (spikes) kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "764b67bf75",
+   "board": "boards/2026-12-04/46363B.jpg"
+  },
+  {
+   "id": "FC79E2",
+   "mode": "tren",
+   "tema": "Skeleton Bone",
+   "twist": "tambahkan aksesori tas selempang kecil",
+   "motif": [
+    "skeleton"
+   ],
+   "detail": [
+    "cat",
+    "graffiti"
+   ],
+   "resep": "T-Shirt ala Dillon's Outlet + motif skeleton + detail cat, graffiti + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 136381461566250,
+     "name": "Ruched Ruffle Halter Top ⭐ (Green)",
+     "cat": "T-Shirt",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 8,
+     "price": 70,
+     "created": "2026-09-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c9b90b2cfe2bc2cee674519cd0c54a3b/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 97863871597276,
+     "name": "TOKYO UGC | Ice Blue Skeleton Hoodie",
+     "cat": "Jacket",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 433,
+     "price": 70,
+     "created": "2026-08-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-05cafeeeab288315bf5839b926906ce4/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 138836791625283,
+     "name": "Y2K Cat Ear Graffiti Jacket Black[MAX]",
+     "cat": "Jacket",
+     "store": "MetaMuse Zoo",
+     "store_id": 760634493,
+     "fav": 321,
+     "price": 70,
+     "created": "2026-11-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d5e795a65cfce9fecc1a1d49aed758b2/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 86211622512977,
+     "name": "Layered Spiky Baggy Grunge Burgundy Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 77,
+     "price": 75,
+     "created": "2026-12-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-05981f295034e7c4e6884c44fc9000c4/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Skeleton Bone. Twist: tambahkan aksesori tas selempang kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Skeleton Bone. Twist: tambahkan aksesori tas selempang kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "b2aee50ebe",
+   "board": "boards/2026-12-04/FC79E2.jpg"
+  },
+  {
+   "id": "D33BEF",
+   "mode": "tren",
+   "tema": "Halloween Spooky",
+   "twist": "tambahkan syal atau scarf menempel",
+   "motif": [
+    "layered"
+   ],
+   "detail": [
+    "skeleton"
+   ],
+   "resep": "Sweater ala JON. + motif layered + detail skeleton + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 97543191615451,
+     "name": "Off Shoulder Baggy Cozy Sweater White & Black",
+     "cat": "Sweater",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 2,
+     "price": 70,
+     "created": "2026-09-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-054e1f017ffa732f182f00c43ca69a7d/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 80043023978383,
+     "name": "4.0 Layered Cuban Stack Watch",
+     "cat": "Jacket",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 128,
+     "price": 70,
+     "created": "2025-06-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6645f6948cdbd635989107abe74e0d9c/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 129218866861495,
+     "name": "White Black Skeleton Rib Cage Tactical Vest",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-11-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a2cea269a437239877e602b53b6f893e/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 129544094466525,
+     "name": "ORNA | White Skull Blue Cross Shorts Y2K UGC",
+     "cat": "Shorts",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 3,
+     "price": 65,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5507a7f70c1db8e84eec923c6df45244/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Halloween Spooky. Twist: tambahkan syal atau scarf menempel.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Halloween Spooky. Twist: tambahkan syal atau scarf menempel.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "145ef9c764",
+   "board": "boards/2026-12-04/D33BEF.jpg"
+  },
+  {
+   "id": "EB5549",
+   "mode": "tren",
+   "tema": "Grunge Distressed",
+   "twist": "ganti bahan utama menjadi rajut chunky",
+   "motif": [
+    "grunge",
+    "layered"
+   ],
+   "detail": [
+    "chain"
+   ],
+   "resep": "T-Shirt ala ORNA KUY + motif grunge, layered + detail chain + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 106976085408810,
+     "name": "ORNA | Black Couple Oversize T-Shirt Y2K UGC",
+     "cat": "T-Shirt",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 33,
+     "price": 70,
+     "created": "2026-10-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a691b31cb5e0da7f577b905b3dda72c6/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 122498524942116,
+     "name": "Layered Spiky Baggy Grunge Lavender Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-12-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-49fd580cbf830d164dce111b17fae726/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 109212848036152,
+     "name": "1.0 Iced Out Scammer Stacked Chain ",
+     "cat": "Neck Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 541,
+     "price": 55,
+     "created": "2025-09-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a5198c090a7bf0ebfe51dca18908da99/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 74488939279875,
+     "name": "Y2K White Skull Patchwork Baggy Pants",
+     "cat": "Pants",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 33,
+     "price": 75,
+     "created": "2026-07-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-699425915a14a37898b7191d7378daa8/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Grunge Distressed. Twist: ganti bahan utama menjadi rajut chunky.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Grunge Distressed. Twist: ganti bahan utama menjadi rajut chunky.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "d1cfc68af5",
+   "board": "boards/2026-12-04/EB5549.jpg"
+  },
+  {
+   "id": "1C35AC",
+   "mode": "populer",
+   "tema": "Preppy Uniform",
+   "twist": "tambahkan lonceng kecil",
+   "motif": [
+    "denim"
+   ],
+   "detail": [
+    "leopard"
+   ],
+   "resep": "Shirt ala NOX Society + motif denim + detail leopard + Dresses & Skirts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 109544385923464,
+     "name": "NOX – DONUT SHOP POLO SHIRT",
+     "cat": "Shirt",
+     "store": "NOX Society",
+     "store_id": 732357839,
+     "fav": 1053,
+     "price": 65,
+     "created": "2026-08-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cc711b3a0a063ad3beb4b65cbac70255/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 134182742137166,
+     "name": "MOG - Black Denim Baggy Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 48,
+     "price": 75,
+     "created": "2026-05-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-41aff54f5410d2334d65bffb2f797161/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 79623255175756,
+     "name": "Pink Neon Leopard Dress Glowing",
+     "cat": "Bodysuit",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 18,
+     "price": 500,
+     "created": "2026-10-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-61bbab58db90ffb2d21075c3a66fb6ed/420/420/DressSkirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 102844632366264,
+     "name": "🩷🌼Summer Bikini Outfit W/ Flower🌼🩷",
+     "cat": "Dresses & Skirts",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 267,
+     "price": 65,
+     "created": "2026-07-15",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d485b9ed46277e5c01ac16023b327ef9/420/420/DressSkirtAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Preppy Uniform. Twist: tambahkan lonceng kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Preppy Uniform. Twist: tambahkan lonceng kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "cc8aa096f2",
+   "board": "boards/2026-12-04/1C35AC.jpg"
+  },
+  {
+   "id": "9161F6",
+   "mode": "populer",
+   "tema": "Y2K Kalcer",
+   "twist": "tambahkan kantong kargo besar",
+   "motif": [
+    "cat"
+   ],
+   "detail": [
+    "cow",
+    "denim"
+   ],
+   "resep": "Sweater ala JON. + motif cat + detail cow, denim + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 87104509385781,
+     "name": "Cute Cropped Hoodie White",
+     "cat": "Sweater",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 3,
+     "price": 70,
+     "created": "2026-07-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7f264510706b83113fd0090c6b8eb79b/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 124035231201261,
+     "name": "Y2K Cat Beret Cap Green",
+     "cat": "Head Accessories",
+     "store": "HAT Heroes",
+     "store_id": 33355853,
+     "fav": 17,
+     "price": 95,
+     "created": "2025-06-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2659c0addf9ae041ba12d6f68d51ae51/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 112437894572160,
+     "name": "NOIR Y2K/Gyaru Cowboy Denim Pants (Cow)",
+     "cat": "Pants",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 31,
+     "price": 75,
+     "created": "2026-04-23",
+     "thumb": "https://tr.rbxcdn.com/180DAY-37c6980654df24505d46c3a81c91735a/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 140688841157370,
+     "name": "MOG - Open Zipper Red Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 5,
+     "price": 75,
+     "created": "2026-06-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6ae678509a3074bc2da0125a0c6881fb/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Y2K Kalcer. Twist: tambahkan kantong kargo besar.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Y2K Kalcer. Twist: tambahkan kantong kargo besar.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "0d4cfbfbbc",
+   "board": "boards/2026-12-04/9161F6.jpg"
+  },
+  {
+   "id": "0488FB",
+   "mode": "kejutan",
+   "tema": "Cyber Mecha",
+   "twist": "bentuk seperti jaket kulit dengan jahitan tegas",
+   "motif": [
+    "grunge",
+    "plaid"
+   ],
+   "detail": [
+    "chain"
+   ],
+   "resep": "Sweater ala MOG Ent + motif grunge, plaid + detail chain + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 117570812948746,
+     "name": "ZEN FAMILY OFFICIAL UNIFORM by MOG",
+     "cat": "Sweater",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 25,
+     "price": 70,
+     "created": "2026-05-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fe07fa688197e5405b8f78c364fdbaf4/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 108136394366959,
+     "name": "Grunge Y2K Plaid Starboy Beige Brown Pants",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d278764bb8ca7fd505d453c2ee27143e/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 119055190513353,
+     "name": "White Y2K Zip-Up Hoodie  w / Toy Chain ",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 5,
+     "price": 70,
+     "created": "2026-05-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a2f97d997ea39975e42ac00bffe1f219/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 114936423269475,
+     "name": "Vintage Denim Urban Y2K Cargo Jorts Boots Olive",
+     "cat": "Shorts",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5303cfe6cfef6ed4e1c48e3d57e1f763/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Cyber Mecha. Twist: bentuk seperti jaket kulit dengan jahitan tegas.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Cyber Mecha. Twist: bentuk seperti jaket kulit dengan jahitan tegas.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "ce3a14cd5b",
+   "board": "boards/2026-12-04/0488FB.jpg"
+  },
+  {
+   "id": "62444C",
+   "mode": "terbaru",
+   "tema": "Oversized Layering",
+   "twist": "buat versi crop pendek",
+   "motif": [
+    "layered",
+    "leopard"
+   ],
+   "detail": [
+    "denim"
+   ],
+   "resep": "T-Shirt ala TOKYO UGC* + motif layered, leopard + detail denim + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 79242504862983,
+     "name": "Blue Ribcage Camo T-Shirt",
+     "cat": "T-Shirt",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 13,
+     "price": 70,
+     "created": "2026-10-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-78303b8b82d0e028ebce24f4842d090f/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 77253694520840,
+     "name": "Emo K-Fashion Layered Baggy OffWhite Leopard Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2d69e27a14c9141f0a2e6ac0829f7710/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 81539424029752,
+     "name": "NOIR Y2K Sagging Baggy Denim Pants (Navy Yellow)",
+     "cat": "Pants",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 3,
+     "price": 75,
+     "created": "2026-11-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4015c970e6ff1305bd759691641e193a/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 138875541541973,
+     "name": "Y2K Strength Baggy Pants (Beige)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-75c51f82568b7306a833d6e87ed60cbd/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Oversized Layering. Twist: buat versi crop pendek.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Oversized Layering. Twist: buat versi crop pendek.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "3ad7971b8b",
+   "board": "boards/2026-12-04/62444C.jpg"
+  },
+  {
+   "id": "B23F60",
+   "mode": "tren",
+   "tema": "Military Camo",
+   "twist": "tambahkan sobekan dan efek distressed",
+   "motif": [
+    "cat"
+   ],
+   "detail": [
+    "grunge"
+   ],
+   "resep": "Shirt ala Arcanae + motif cat + detail grunge + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 92987180351097,
+     "name": "Red 23 Basketball Layered Jersey",
+     "cat": "Shirt",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 92,
+     "price": 65,
+     "created": "2026-09-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3a1eda4d2f9ef039b84f43a5e44431b8/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 87504802877254,
+     "name": "MOG - Boxy Fit Double Layered Big Black Cat Shirt",
+     "cat": "Shirt",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 414,
+     "price": 65,
+     "created": "2026-04-04",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d8ae3e98d0a3a9ba70ec01d024280e4b/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 131211603172963,
+     "name": "Layered Spiky Baggy Grunge Black Violet Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-12-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b5c20828cc94b87df5283cef669969f9/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 88866792368473,
+     "name": "Black Y2K Skeleton Pants",
+     "cat": "Pants",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 64,
+     "price": 75,
+     "created": "2025-08-17",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1bfbb444c6fb6cfdaf9092b3a1d19969/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Military Camo. Twist: tambahkan sobekan dan efek distressed.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Military Camo. Twist: tambahkan sobekan dan efek distressed.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "ba4a788862",
+   "board": "boards/2026-12-04/B23F60.jpg"
+  },
+  {
+   "id": "F3E39B",
+   "mode": "tren",
+   "tema": "Bebas Total",
+   "twist": "tambahkan jahitan dan potongan ala denim",
+   "motif": [
+    "tiger"
+   ],
+   "detail": [
+    "layered"
+   ],
+   "resep": "T-Shirt ala MOG Ent + motif tiger + detail layered + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 91405469396055,
+     "name": "MOG - Purple Bandana Crop Top",
+     "cat": "T-Shirt",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 11,
+     "price": 70,
+     "created": "2026-03-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7549f8b6470b919ec1bce211a4266945/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 83270763052963,
+     "name": "ORNA | CTG Black Orange Tiger Boxy Jacket Y2K UGC",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 69,
+     "price": 70,
+     "created": "2026-10-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-02572de33b0c5991a58f3004757c0f91/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 104985692411522,
+     "name": "Emo K-Fashion Layered Baggy Black Brown Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-39211815d991a061b60a2d380882b5d7/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 88687954166044,
+     "name": "Bandana Baggy Jeans (Pink)",
+     "cat": "Pants",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 29,
+     "price": 75,
+     "created": "2026-07-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e34e5def0227ded3c0b680c40a3f31d8/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Bebas Total. Twist: tambahkan jahitan dan potongan ala denim.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Bebas Total. Twist: tambahkan jahitan dan potongan ala denim.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "a0738a674f",
+   "board": "boards/2026-12-04/F3E39B.jpg"
+  },
+  {
+   "id": "11F85C",
+   "mode": "kejutan",
+   "tema": "Punk Rock",
+   "twist": "bentuk permukaan seperti bulu tebal (faux fur) yang dipahat",
+   "motif": [
+    "grunge",
+    "leather"
+   ],
+   "detail": [
+    "cross",
+    "mask"
+   ],
+   "resep": "Jacket ala Round 2 NYC + motif grunge, leather + detail cross, mask + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 73578312859442,
+     "name": "4.0 Gold Stack Cuban Watch Bracelet",
+     "cat": "Jacket",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 98,
+     "price": 70,
+     "created": "2025-06-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b7e4934812958601d1ca88137b5d8d9a/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 126438599245031,
+     "name": "Y2K Grunge Leather posed jacket (Teal)",
+     "cat": "Sweater",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-10-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a8e08ead2da70e9a20e18c4711ddfeb7/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 135113911752945,
+     "name": "Tan Graphic Puffer Jacket w/ Cross Ski Mask",
+     "cat": "Jacket",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-10-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8a8c0f32f5caa20c0e0ff3959a0b1834/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 113670362870841,
+     "name": "Y2K Yellow Plaid Wrap Baggy Jorts",
+     "cat": "Shorts",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 16,
+     "price": 65,
+     "created": "2026-07-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-88ccdab253d520e5fdee42cd77b11e78/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Punk Rock. Twist: bentuk permukaan seperti bulu tebal (faux fur) yang dipahat.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Punk Rock. Twist: bentuk permukaan seperti bulu tebal (faux fur) yang dipahat.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "eddcd69547",
+   "board": "boards/2026-12-04/11F85C.jpg"
+  },
+  {
+   "id": "9B4FC5",
+   "mode": "tren",
+   "tema": "Soft Girl Cute",
+   "twist": "tambahkan kerah atau hood berbulu",
+   "motif": [
+    "bear"
+   ],
+   "detail": [
+    "cat",
+    "fur"
+   ],
+   "resep": "Sweater ala Senada + motif bear + detail cat, fur + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 115713662907913,
+     "name": "TK Sweater",
+     "cat": "Sweater",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 403,
+     "price": 75,
+     "created": "2026-02-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-33355fc6350f098ec077b8d3863ec4af/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 115392936487582,
+     "name": "TOKYO UGC | Bear Blue Dust Shorts",
+     "cat": "Shorts",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 262,
+     "price": 65,
+     "created": "2026-06-04",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4385dd268701ae0eee5d42ed08be2392/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 91447445395476,
+     "name": "Arcanae Chaos Cat Fur Jacket",
+     "cat": "Jacket",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 77,
+     "price": 70,
+     "created": "2026-10-15",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1e1711425e3046395f85479a6066c630/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 71489915475604,
+     "name": "NOX - WHITE JORTS",
+     "cat": "Pants",
+     "store": "NOX Society",
+     "store_id": 732357839,
+     "fav": 218,
+     "price": 85,
+     "created": "2026-10-17",
+     "thumb": "https://tr.rbxcdn.com/180DAY-909e19c68a10f2326318a5be742a82e5/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Soft Girl Cute. Twist: tambahkan kerah atau hood berbulu.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Soft Girl Cute. Twist: tambahkan kerah atau hood berbulu.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "e36e489843",
+   "board": "boards/2026-12-04/9B4FC5.jpg"
+  },
+  {
+   "id": "208A0D",
+   "mode": "populer",
+   "tema": "Techwear Taktis",
+   "twist": "tambahkan resleting asimetris",
+   "motif": [
+    "star"
+   ],
+   "detail": [
+    "flame"
+   ],
+   "resep": "T-Shirt ala Arcanae + motif star + detail flame + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 99755793984918,
+     "name": "Sunny Stripe Scarf ",
+     "cat": "T-Shirt",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 15,
+     "price": 70,
+     "created": "2026-08-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c64872c3d2e090b4f978424c1a21714c/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 105178116710914,
+     "name": "Boxy Tshirt - Blue Star aesthetic",
+     "cat": "T-Shirt",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 511,
+     "price": 70,
+     "created": "2026-02-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ea71121f76849821a18a3d89a0506b5c/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 106980888538081,
+     "name": "MOG - Open Zipper Black and Yellow Flame Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 4,
+     "price": 75,
+     "created": "2026-08-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-849a77b2a1d156733da2487f76022643/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 123211252834791,
+     "name": "Teddy Cargo Pants w/Boots (Pink)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-09-18",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6ae5c9fa5cba2b31fb1ec9a16912130a/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Techwear Taktis. Twist: tambahkan resleting asimetris.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Techwear Taktis. Twist: tambahkan resleting asimetris.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "251a1e75b9",
+   "board": "boards/2026-12-04/208A0D.jpg"
+  },
+  {
+   "id": "FA97C0",
+   "mode": "tren",
+   "tema": "Gothic Dark",
+   "twist": "tambahkan layer kemeja di dalam",
+   "motif": [
+    "spider"
+   ],
+   "detail": [
+    "mask"
+   ],
+   "resep": "Shirt ala SVDDENLY + motif spider + detail mask + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 120542484632185,
+     "name": "Black Y2K Hoodie w/ Black Backpack & White Shirt",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-11-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c2feea857e743aee61df65caf0b98e52/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 139851435240761,
+     "name": "Boy Messy Curly Hair w Spider Multiverse Beanie",
+     "cat": "Hair",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-07-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7f69714b7036071bad4906e0775b6c47/420/420/HairAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 108203679733633,
+     "name": "Streetwear Utility Vest w/ Ski Mask Black",
+     "cat": "Jacket",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 10,
+     "price": 70,
+     "created": "2026-08-23",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0c7932aaf04ccd491cafbfa645c733fd/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 105636170318825,
+     "name": "Pants - Black Supreme",
+     "cat": "Pants",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 2511,
+     "price": 75,
+     "created": "2026-02-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-57fd6c98f84e4ec210522405b4df5bb2/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Gothic Dark. Twist: tambahkan layer kemeja di dalam.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Gothic Dark. Twist: tambahkan layer kemeja di dalam.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "6e9f161c74",
+   "board": "boards/2026-12-04/FA97C0.jpg"
+  },
+  {
+   "id": "B99E6C",
+   "mode": "acak",
+   "tema": "Couple Matching",
+   "twist": "tambahkan emboss/relief besar di punggung",
+   "motif": [
+    "fur",
+    "puffer"
+   ],
+   "detail": [
+    "denim"
+   ],
+   "resep": "Jacket ala Arcanae + motif fur, puffer + detail denim + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 137680000872060,
+     "name": "Brown Oversize Hoodie",
+     "cat": "Jacket",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 10,
+     "price": 70,
+     "created": "2026-06-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e94e94d6265fdc38c861089e1cb5d1a0/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 73970481925373,
+     "name": "Shiny Puffer Moncleezy Fur Hood ",
+     "cat": "Head Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 61,
+     "price": 95,
+     "created": "2025-09-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1f7fc0d893322e3a6af3826fefa4076b/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 133971259223355,
+     "name": "NOIR Push Denim Halter Tank (Brown Pink)",
+     "cat": "T-Shirt",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 0,
+     "price": 70,
+     "created": "2026-12-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-75cc63521335e74788ae5db46a70d481/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 113951741039183,
+     "name": "MOG - Blue Reversible Denim Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-11-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-849284771063825988dc404909a9021e/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Couple Matching. Twist: tambahkan emboss/relief besar di punggung.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Couple Matching. Twist: tambahkan emboss/relief besar di punggung.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "dcf2cc037d",
+   "board": "boards/2026-12-04/B99E6C.jpg"
+  },
+  {
+   "id": "0D3453",
+   "mode": "acak",
+   "tema": "Monster & Creature",
+   "twist": "tambahkan potongan robek berbentuk geometris",
+   "motif": [
+    "denim"
+   ],
+   "detail": [
+    "cargo"
+   ],
+   "resep": "Shirt ala Arcanae + motif denim + detail cargo + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 118617922392563,
+     "name": "Rebel Echo Patchwork Layered Top",
+     "cat": "Shirt",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 132,
+     "price": 65,
+     "created": "2026-09-19",
+     "thumb": "https://tr.rbxcdn.com/180DAY-df4f02ab772384ef9c36a47dc8862fc9/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 117425638143170,
+     "name": "Cowgirl Western Ohio Belt Denim Cowboy Boots Navy",
+     "cat": "Shorts",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 9,
+     "price": 65,
+     "created": "2026-06-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c45c462e991d267338f9bdfa7f269388/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 135891081103682,
+     "name": "MOG - Washed Blue Cargo Denim Baggy Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 22,
+     "price": 75,
+     "created": "2026-05-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d827091bf1b68e1ad0c177d00ce87e8f/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 112051063841753,
+     "name": "Festive christmas natal pants 3.0 (Light Red Gold)",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-11-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-75521be523d47120f3d3683dd85bc744/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Monster & Creature. Twist: tambahkan potongan robek berbentuk geometris.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Monster & Creature. Twist: tambahkan potongan robek berbentuk geometris.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "53fdcf5750",
+   "board": "boards/2026-12-04/0D3453.jpg"
+  },
+  {
+   "id": "D1A49B",
+   "mode": "acak",
+   "tema": "Winter Furry",
+   "twist": "tambahkan rantai perak dan ring logam",
+   "motif": [
+    "puffer"
+   ],
+   "detail": [
+    "plaid"
+   ],
+   "resep": "Shirt ala SVDDENLY + motif puffer + detail plaid + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 118826200273419,
+     "name": "Black Y2K Vintage Print Cropped Tank Top",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 2,
+     "price": 65,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c053b52a336163890ae71f0e197dd63a/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 102887968427305,
+     "name": "SOLUX - Purple Cream Puffer Jacket",
+     "cat": "Jacket",
+     "store": "SOLUX Ent",
+     "store_id": 471954049,
+     "fav": 7,
+     "price": 70,
+     "created": "2026-08-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4ca3b9fe95891024f21c1e8018b47ecf/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 89378242331239,
+     "name": "Brown Cottagecore Plaid Outfit",
+     "cat": "Bodysuit",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 2,
+     "price": 120,
+     "created": "2026-09-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cc1cb456e39c8657490153a617643d65/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 118779924539710,
+     "name": "ORNA | Black Purple Baggy Pants Y2K Streetwear UGC",
+     "cat": "Pants",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 12,
+     "price": 75,
+     "created": "2026-10-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fb6abdd7ca06e8e38f9acad62de1a298/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Winter Furry. Twist: tambahkan rantai perak dan ring logam.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Winter Furry. Twist: tambahkan rantai perak dan ring logam.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "bc7c37ca7b",
+   "board": "boards/2026-12-04/D1A49B.jpg"
+  },
+  {
+   "id": "EEF153",
+   "mode": "terbaru",
+   "tema": "Sporty Street",
+   "twist": "buat versi super oversized",
+   "motif": [
+    "cow"
+   ],
+   "detail": [
+    "grunge",
+    "layered"
+   ],
+   "resep": "Jacket ala SVDDENLY + motif cow + detail grunge, layered + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 100179415468509,
+     "name": "White Black Hooded Comfy Puffer Jacket",
+     "cat": "Jacket",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 1,
+     "price": 70,
+     "created": "2026-11-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3d8a0409efe42a06374264899b41e78e/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 109973754230034,
+     "name": "ORNA | Black Cow Hoodie Jacket Y2K UGC Kalcer",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 16,
+     "price": 70,
+     "created": "2026-11-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8d9c16ce3addb88c852ba22d6ef1af2d/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 96432693825611,
+     "name": "Layered Spiky Baggy Grunge Black White Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-12-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9b41a862f0870c42dfd17aa3d853d07f/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 82746956730945,
+     "name": "SOLUX - Pink Brown Chocolate Tactical Pants",
+     "cat": "Pants",
+     "store": "SOLUX Ent",
+     "store_id": 471954049,
+     "fav": 6,
+     "price": 75,
+     "created": "2026-11-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ca7a0fcd7e6276653f1713ad683e374a/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Sporty Street. Twist: buat versi super oversized.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Sporty Street. Twist: buat versi super oversized.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "9b686d7945",
+   "board": "boards/2026-12-04/EEF153.jpg"
+  },
+  {
+   "id": "4A3D3A",
+   "mode": "populer",
+   "tema": "Ocean Deep",
+   "twist": "tambahkan strap dan buckle taktis",
+   "motif": [
+    "ripped"
+   ],
+   "detail": [
+    "demon"
+   ],
+   "resep": "Shirt ala FSTOR3 + motif ripped + detail demon + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 78171226008099,
+     "name": "FS - Boxy Originals Black Maroon",
+     "cat": "Shirt",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 113,
+     "price": 65,
+     "created": "2026-05-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8b0e5efb30f40c0257db861da935b5fc/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 97643154202250,
+     "name": "Light Blue Y2K Baggy Ripped Jeans w/ Boots",
+     "cat": "Pants",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 2,
+     "price": 75,
+     "created": "2026-10-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-faa751d8dc1d2e880a9abe7f3c52ca03/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 128783314496123,
+     "name": "Blue Horned Demon Ribcage Hoodie",
+     "cat": "Jacket",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 832,
+     "price": 70,
+     "created": "2026-06-17",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c2c3d73defd8627a5b72be7c8c8c884c/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 133907351420552,
+     "name": "Saint Track Pants Gothic Proper Black White Y2K",
+     "cat": "Pants",
+     "store": "PROPER DOSE",
+     "store_id": 828724912,
+     "fav": 58,
+     "price": 75,
+     "created": "2026-03-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cc72b349406c4413edc35ab1ad09dadb/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Ocean Deep. Twist: tambahkan strap dan buckle taktis.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Ocean Deep. Twist: tambahkan strap dan buckle taktis.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "0c46e4e5cc",
+   "board": "boards/2026-12-04/4A3D3A.jpg"
+  },
+  {
+   "id": "F1A2E3",
+   "mode": "tren",
+   "tema": "Wild Animal Print",
+   "twist": "tambahkan hood dengan bentuk unik",
+   "motif": [
+    "heart",
+    "star"
+   ],
+   "detail": [
+    "camo"
+   ],
+   "resep": "Jacket ala PROPER DOSE + motif heart, star + detail camo + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 110436926615077,
+     "name": "Starfire Webbed Red Black Layered Hoodie",
+     "cat": "Jacket",
+     "store": "PROPER DOSE",
+     "store_id": 828724912,
+     "fav": 548,
+     "price": 70,
+     "created": "2026-10-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1b30f7a95534e1502b2b89b7f51bdfc4/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 133061640319694,
+     "name": "Y2K Heart Star Cash Hoodie (Red)",
+     "cat": "Sweater",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 2,
+     "price": 70,
+     "created": "2026-10-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4b594956f959f7d4096b440a29ec015d/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 98691292417217,
+     "name": "Pants Camo Purple White",
+     "cat": "Pants",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 15,
+     "price": 75,
+     "created": "2026-04-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-119357c2bd43f12d79393dbaaf459cab/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 74929378810906,
+     "name": "Baggy Tribal Black Jeans w/ Trendy Black Cap",
+     "cat": "Pants",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 5,
+     "price": 75,
+     "created": "2026-10-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-44bec6069a0fa15608faaac2436079f0/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Wild Animal Print. Twist: tambahkan hood dengan bentuk unik.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Wild Animal Print. Twist: tambahkan hood dengan bentuk unik.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "0142b7848b",
+   "board": "boards/2026-12-04/F1A2E3.jpg"
+  },
+  {
+   "id": "CCFABF",
+   "mode": "populer",
+   "tema": "Fantasy Angel & Demon",
+   "twist": "tambahkan lapisan berlapis (layering) yang tebal",
+   "motif": [
+    "plaid"
+   ],
+   "detail": [
+    "chain",
+    "mask"
+   ],
+   "resep": "Jacket ala MetaMuse Zoo + motif plaid + detail chain, mask + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 70497167524952,
+     "name": "White Wolf Hoodie[2AM]",
+     "cat": "Jacket",
+     "store": "MetaMuse Zoo",
+     "store_id": 760634493,
+     "fav": 13,
+     "price": 70,
+     "created": "2026-09-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e0bef60c5e9b379611cca18ea333c7ad/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 80673756524536,
+     "name": "NOX - Plaid | Red & Black Shorts",
+     "cat": "Shorts",
+     "store": "NOX Society",
+     "store_id": 732357839,
+     "fav": 10,
+     "price": 70,
+     "created": "2026-11-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7936ce6fd6227a3f5456a6be6667f855/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 80849903722563,
+     "name": "Black Drip Puffer Vest w / Mask & Cuban Chain",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 51,
+     "price": 70,
+     "created": "2026-05-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2dcd31f6026ad65214561c94f3506ec4/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 73109691348150,
+     "name": "White Pinstripe Trousers Baggy Relaxed Pants",
+     "cat": "Pants",
+     "store": "PROPER DOSE",
+     "store_id": 828724912,
+     "fav": 21,
+     "price": 75,
+     "created": "2026-06-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fca67036289d7e9bb6ecdca165f0aa2f/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Fantasy Angel & Demon. Twist: tambahkan lapisan berlapis (layering) yang tebal.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Fantasy Angel & Demon. Twist: tambahkan lapisan berlapis (layering) yang tebal.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "91a20693dc",
+   "board": "boards/2026-12-04/CCFABF.jpg"
+  },
+  {
+   "id": "043215",
+   "mode": "tren",
+   "tema": "Skeleton Bone",
+   "twist": "tambahkan patch bordir kecil",
+   "motif": [
+    "cargo"
+   ],
+   "detail": [
+    "fur",
+    "layered"
+   ],
+   "resep": "Shirt ala SVDDENLY + motif cargo + detail fur, layered + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 90732489430219,
+     "name": "Vintage Y2K Print Cropped Pink Off Shoulder Shirt",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6d929af9760e908958262cbe249436d2/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 97969966943773,
+     "name": "ORNA | Blue Cargo Pants with Platform Boots",
+     "cat": "Pants",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 85,
+     "price": 75,
+     "created": "2026-11-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6b1feae7efd96e5335b74d83c1391b95/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 111789368520322,
+     "name": "Deftones Around The Fur Layered - Longsleeve",
+     "cat": "Shirt",
+     "store": "PROPER DOSE",
+     "store_id": 828724912,
+     "fav": 31,
+     "price": 65,
+     "created": "2026-06-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b7fe6abf24101aa8ffaa98f7b9b46e16/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 104429350316115,
+     "name": "FS - Jorts Plaid Red",
+     "cat": "Shorts",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 60,
+     "price": 65,
+     "created": "2026-08-17",
+     "thumb": "https://tr.rbxcdn.com/180DAY-213b52d56916e438b95d91fe060240a3/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Skeleton Bone. Twist: tambahkan patch bordir kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Skeleton Bone. Twist: tambahkan patch bordir kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "10f6f1f94f",
+   "board": "boards/2026-12-04/043215.jpg"
+  },
+  {
+   "id": "340AAB",
+   "mode": "terbaru",
+   "tema": "Halloween Spooky",
+   "twist": "tambahkan telinga atau ekor hewan yang lucu",
+   "motif": [
+    "denim",
+    "fur"
+   ],
+   "detail": [
+    "cargo"
+   ],
+   "resep": "Jacket ala SVDDENLY + motif denim, fur + detail cargo + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 140105411690225,
+     "name": "Iconic White Racing Jacket",
+     "cat": "Jacket",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 1,
+     "price": 70,
+     "created": "2026-12-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-62a695c3cc80d2b6d2bd252746565d08/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 128089799273075,
+     "name": "Blue Y2K Denim Bootcut Vintage Jeans Fur Boots",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5dffc8905300bf4dae243f42e841574c/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 70853278472485,
+     "name": "Christmas Cargo Shorts - Blue",
+     "cat": "Shorts",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-11-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3e3c472802a7d6d367d15a5b0569adc6/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 94099633523999,
+     "name": "Big Cross Pants W/Shoe (Black)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-12-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fb2d35562dd1f0f96b42877ba94fab26/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Halloween Spooky. Twist: tambahkan telinga atau ekor hewan yang lucu.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Halloween Spooky. Twist: tambahkan telinga atau ekor hewan yang lucu.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "1f56b511f2",
+   "board": "boards/2026-12-04/340AAB.jpg"
+  },
+  {
+   "id": "3E7D38",
+   "mode": "acak",
+   "tema": "Grunge Distressed",
+   "twist": "tambahkan duri (spikes) kecil",
+   "motif": [
+    "chain"
+   ],
+   "detail": [
+    "fur"
+   ],
+   "resep": "T-Shirt ala NOIRPROJECT + motif chain + detail fur + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 119815602684903,
+     "name": "NOIR Off-Shoulder Cropped Jersey (Purple)",
+     "cat": "T-Shirt",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 22,
+     "price": 70,
+     "created": "2026-09-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e7c37ad9ec9e7e8ec02bd48d6215e471/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 87979664832213,
+     "name": "White & Navy Blue Drip Fit w / Toy Chain",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 12,
+     "price": 70,
+     "created": "2026-05-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1c1105f63c85c3533b66c216413c658a/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 80532705723262,
+     "name": "4.0 Shiny NYC Cleezy Fur Vest",
+     "cat": "Front Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 11,
+     "price": 55,
+     "created": "2025-09-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-278aca90dc0b35a386a84c51dccdfabc/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 120954474088877,
+     "name": "Theft Distressed Sweatpants Ore ⭐",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-08-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6ccafa65eab533eb7049434fbdca6f91/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Grunge Distressed. Twist: tambahkan duri (spikes) kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Grunge Distressed. Twist: tambahkan duri (spikes) kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "cc32745a4b",
+   "board": "boards/2026-12-04/3E7D38.jpg"
+  },
+  {
+   "id": "C2E911",
+   "mode": "acak",
+   "tema": "Preppy Uniform",
+   "twist": "tambahkan aksesori tas selempang kecil",
+   "motif": [
+    "layered",
+    "plaid"
+   ],
+   "detail": [
+    "star"
+   ],
+   "resep": "Shirt ala HAT Heroes + motif layered, plaid + detail star + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 139821724239100,
+     "name": "Y2K Grunge Skull Sweater Pink",
+     "cat": "Shirt",
+     "store": "HAT Heroes",
+     "store_id": 33355853,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-11-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-661bf752e64a4bd7991032893516bae1/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 120227630220182,
+     "name": "Pink Static Plaid Gothic Layered Pants",
+     "cat": "Pants",
+     "store": "PROPER DOSE",
+     "store_id": 828724912,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-10-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6a10f2fe4620a23c26e572083a52a186/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 71794995724204,
+     "name": "Boxy Tshirt - SR Star",
+     "cat": "T-Shirt",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 29,
+     "price": 70,
+     "created": "2026-02-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-87d454d54a3569138c07d134b23f7970/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 74509552385566,
+     "name": "NOX - Official Skyline Club Pants",
+     "cat": "Pants",
+     "store": "NOX Society",
+     "store_id": 732357839,
+     "fav": 6,
+     "price": 75,
+     "created": "2026-01-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-18183921f85e4a27350b21bd8abfa7e5/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Preppy Uniform. Twist: tambahkan aksesori tas selempang kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Preppy Uniform. Twist: tambahkan aksesori tas selempang kecil.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "be9dd9619e",
+   "board": "boards/2026-12-04/C2E911.jpg"
+  },
+  {
+   "id": "44F33B",
+   "mode": "kejutan",
+   "tema": "Y2K Kalcer",
+   "twist": "tambahkan syal atau scarf menempel",
+   "motif": [
+    "denim",
+    "flame"
+   ],
+   "detail": [
+    "mask"
+   ],
+   "resep": "Shirt ala TOKYO UGC* + motif denim, flame + detail mask + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 85448178227323,
+     "name": "Drip Layered Top - Butter Yellow",
+     "cat": "Shirt",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-12-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5b8ddadfdc43670ae09ccb46015f7bf7/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 140674507745208,
+     "name": "ORNA | Pink White Flame Denim Shorts UGC Y2K",
+     "cat": "Pants",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 56,
+     "price": 75,
+     "created": "2026-11-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f8840d3a0863240df79180eb383d708e/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 122857774003653,
+     "name": "YN Denim Hoodie w Ski Mask",
+     "cat": "Head Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 19,
+     "price": 95,
+     "created": "2025-03-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-61604759adb82d4e502f32fd997449cc/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 76520950721377,
+     "name": "Denim Long Baggy Emo Strap Vintage Designer Jorts",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-07-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f73ff874ad105a48ef02f6bde6b1feb8/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Y2K Kalcer. Twist: tambahkan syal atau scarf menempel.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: Y2K Kalcer. Twist: tambahkan syal atau scarf menempel.\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "8e61bbc0fc",
+   "board": "boards/2026-12-04/44F33B.jpg"
+  }
+ ]
+}
