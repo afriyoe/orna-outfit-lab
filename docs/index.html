@@ -135,7 +135,9 @@ async function bot(body) {
   ls.set('botkey', key); return j;
 }
 let BOTS = null;
-async function botList() { if (!BOT_URL.startsWith('http') || !ls.get('botkey', '')) return {}; try { BOTS = BOTS || bot({ action: 'list' }).then(j => Object.fromEntries(j.items.map(i => [String(i.id), i]))); return await BOTS } catch { return {} } }
+async function botList() { if (!BOT_URL.startsWith('http') || !ls.get('botkey', '')) return {}; try { BOTS = BOTS || bot({ action: 'list' }).then(j => Object.fromEntries(j.items.map(i => [String(i.id), i]))); return await BOTS } catch { BOTS = null; return {} } }
+const BOT_SYNC = [];
+setInterval(() => { if (!ls.get('botkey', '') || !BOT_SYNC.length) return; BOTS = null; BOT_SYNC.forEach(f => f()) }, 60000); // cek hasil bot tiap 1 menit
 
 // penyimpanan hasil (IndexedDB, di browser ini saja)
 const db = new Promise(r => { const q = indexedDB.open('ornalab', 1); q.onupgradeneeded = () => q.result.createObjectStore('hasil'); q.onsuccess = () => r(q.result); q.onerror = () => r(null) });
@@ -210,7 +212,7 @@ function card(o, tag) {
   el.querySelector('.dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await boardBlob(o)); a.download = `papan-${o.id}.jpg`; a.click() };
   const drop = el.querySelector('.drop'), res = el.querySelector('.res'), st = el.querySelector('.st');
   const show = blob => { if (!blob) { res.innerHTML = ''; st.textContent = 'Belum di-generate'; st.className = 'pill todo st'; return } const u = URL.createObjectURL(blob); res.innerHTML = `<img class="full" src="${u}" alt="hasil ${o.id}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Download gambar utuh</a></div><div class="sp"></div>`; splitInto(blob, res.querySelector('.sp'), o.id); st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
-  const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); show(blob); toast('Hasil disimpan') };
+  const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); has = blob; show(blob); toast('Hasil disimpan') };
   const bb = el.querySelector('.botb');
   const setBot = s => { bb.dataset.s = s || ''; bb.textContent = s ? BOT_TXT[s] || s : '🤖 Serahkan ke bot ChatGPT'; bb.classList.toggle('on', !!s) };
   bb.onclick = async () => {
@@ -222,14 +224,18 @@ function card(o, tag) {
       setBot('antri'); toast('Diserahkan ke bot, tab ChatGPT outfit akan mengerjakan');
     } catch (e) { toast('Bot: ' + e.message) }
   };
-  getRes(key).then(async b => {
-    show(b);
+  let has = null, fetching = false;
+  const sync = async () => {
     const it = (await botList())[String(o.id)]; if (!it) return;
     setBot(it.status);
-    if (it.status === 'selesai' && !b) {
-      try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl); show(bl) } catch {}
+    if (it.status === 'selesai' && !has && !fetching) {
+      fetching = true;
+      try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl); has = bl; show(bl); toast('🤖 Hasil bot masuk: ' + o.id) } catch {}
+      fetching = false;
     }
-  });
+  };
+  BOT_SYNC.push(sync);
+  getRes(key).then(b => { has = b; show(b); sync() });
   dropZone(drop, take);
   el.querySelector('.rpaste').onclick = async () => take(await clipImage());
   el.querySelector('.rclear').onclick = async () => { await delRes(key); show(null); toast('Hasil dihapus') };
