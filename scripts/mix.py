@@ -1,5 +1,7 @@
 """Racik outfit harian dari item banyak toko: skor, undian berbobot, cooldown, keragaman."""
 import json, math, random, re, os, sys, hashlib, datetime, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from prompts import build as build_prompts
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, DOCS = ROOT / "data", ROOT / "docs"
@@ -164,9 +166,7 @@ def main():
         for m in bm:
             motif_count[m] = motif_count.get(m, 0) + 1
         cm = [m for m in C["motifs"] if m not in A["motifs"] and m not in bm][:2]
-        wish_txt = f" Special request from the designer: {wish}." if wish else ""
-        prompt = S["template_prompt_warna"].format(tema=theme["nama"], twist=twist, keinginan=wish_txt)
-        prompt_mesh = S["template_prompt_mesh"].format(tema=theme["nama"], twist=twist, keinginan=wish_txt)
+        prompt, prompt_mesh = "", ""  # diisi setelah dict outfit lengkap (lihat bawah)
         oid = hashlib.md5(f"{TODAY}{salt}{combo}".encode()).hexdigest()[:6].upper()
         outfits.append({
             "id": oid, "mode": mode,
@@ -176,6 +176,7 @@ def main():
                       for r, p in zip(["A · Siluet atasan", "B · Motif/detail", "C · Detail tambahan", "D · Bawahan"], parts)],
             "prompt": prompt, "prompt_mesh": prompt_mesh, "kombinasi": combo,
         })
+        outfits[-1]["prompt"], outfits[-1]["prompt_mesh"] = build_prompts(S, outfits[-1], wish)
         used["kombinasi"][combo] = str(TODAY)
         used["tema"][theme["nama"]] = str(TODAY)
         used["twist"][twist] = str(TODAY)
