@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ORNA Outfit Lab - Auto Generate (ChatGPT)
 // @namespace    ornakuy
-// @version      1.0.0
+// @version      1.0.1
 // @description  Kerjakan outfit yang ditandai 🤖 di dashboard Outfit Lab: kirim papan + prompt warna ke ChatGPT, lalu simpan hasilnya ke Drive "ORNA Outfit Lab - Hasil AI". Hanya jalan di tab yang dibuka lewat chatgpt.com/?orna=outfit (terpisah dari tab poster).
 // @match        https://chatgpt.com/*
 // @grant        GM_xmlhttpRequest
@@ -60,6 +60,20 @@
     if (!j.ok) throw new Error(j.error || 'Apps Script gagal'); return j;
   }
 
+
+  // Selalu mulai obrolan baru per outfit. Link obrolan lama (/c/...) dibuang supaya ChatGPT
+  // tidak meniru gambar-gambar sebelumnya (hasil jadi seragam). Link Project dipakai di akar Project.
+  function freshChatUrl() {
+    const u = (S.get('chatUrl', '') || '').trim();
+    if (!u) return 'https://chatgpt.com/';
+    try {
+      const x = new URL(u, 'https://chatgpt.com');
+      const m = x.pathname.match(/^(\/g\/[^/]+)/);
+      if (m) return 'https://chatgpt.com' + m[1] + '/project' + x.search;
+      if (/^\/c\//.test(x.pathname)) return 'https://chatgpt.com/' + x.search;
+      return x.href;
+    } catch { return 'https://chatgpt.com/'; }
+  }
   // ---------- ChatGPT ----------
   const btn = re => [...document.querySelectorAll('button')].find(b => re.test(b.getAttribute('aria-label') || ''));
   const generating = () => !!btn(/hentikan|stop/i);
@@ -145,7 +159,7 @@
       log(`${q.length} outfit menunggu. Mulai ${it.id}…`);
       await api({ action: 'start', id: it.id });
       setSt({ phase: 'start', id: it.id, item: { id: it.id, board: it.board, prompt: it.prompt }, t: Date.now() });
-      location.href = S.get('chatUrl', '') || 'https://chatgpt.com/';   // chat baru per outfit (tab tetap tab outfit)
+      location.href = freshChatUrl();   // chat BARU per outfit, jangan lanjut di obrolan lama
     } catch (e) { log('⚠ ' + e.message); }
     finally { tick.busy = false; }
   }
