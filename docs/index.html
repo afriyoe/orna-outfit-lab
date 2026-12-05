@@ -81,7 +81,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 <header>
   <h1>ORNA <b>Outfit Lab</b></h1>
   <div class="sub" id="info">Memuat…</div>
-  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a></nav>
+  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button></nav>
 </header>
 <main>
   <section id="hasilview" hidden>
@@ -250,6 +250,9 @@ function card(o, tag) {
       fetching = false;
     }
   };
+  // dipakai tombol "Serahkan semua ke bot": tandai kalau belum dikerjakan & belum ada hasil
+  el._todo = () => !has && (!bb.dataset.s || bb.dataset.s === 'gagal');
+  el._toBot = async () => { await bot({ action: 'mark', id: o.id, tanggal: tag, board: new URL(o.board, location.href).href, prompt: fullPrompt(o, el, 'warna') }); setBot('antri') };
   BOT_SYNC.push(sync);
   getRes(key).then(b => { has = b; show(b); sync() });
   dropZone(drop, take);
@@ -430,6 +433,27 @@ document.querySelectorAll('.tab').forEach(t => t.onclick = () => showView(t.data
 $('#hfilter').onchange = loadHasil;
 $('#hreload').onclick = loadHasil;
 if (location.hash === '#hasil') setTimeout(() => showView('hasil'), 0);
+
+
+// ---- tombol: serahkan semua outfit di batch yang tampil ke bot ----
+$('#botall').onclick = async () => {
+  const btn = $('#botall');
+  if (btn.disabled) return;
+  if (!BOT_URL.startsWith('http')) return toast('Bot belum dipasang');
+  showView('outfit');
+  const cards = [...document.querySelectorAll('#cards .card')].filter(c => c._todo && c._todo());
+  if (!cards.length) return toast('Semua outfit di batch ini sudah diserahkan atau sudah ada hasilnya');
+  if (!confirm(`Serahkan ${cards.length} outfit di batch ${$('#batch').value} ke bot ChatGPT?\n(Pakai prompt warna. Outfit yang sudah punya hasil atau sudah di antrean dilewati.)`)) return;
+  btn.disabled = true;
+  let ok = 0, fail = 0;
+  for (const c of cards) {
+    btn.textContent = `🤖 Menyerahkan ${ok + fail + 1}/${cards.length}…`;
+    try { await c._toBot(); ok++ } catch (e) { fail++; if (/kunci/i.test(e.message)) break }
+  }
+  btn.disabled = false; btn.textContent = '🤖 Serahkan semua ke bot';
+  BOTS = null;
+  toast(`${ok} outfit masuk antrean bot` + (fail ? `, ${fail} gagal` : ''));
+};
 
 async function loadBatch(tag) {
   const b = await (await fetch(`data/${tag}.json?v=${Date.now()}`)).json();
