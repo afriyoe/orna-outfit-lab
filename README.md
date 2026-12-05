@@ -30,3 +30,6 @@ Prompt mesh meminta render **abu-abu muda polos seperti mesh tanpa tekstur** (se
 
 ## Pecah 4 sisi
 Gambar hasil AI yang ditempel di kartu otomatis dipotong jadi 4 file (front, back, left, right). Untuk gambar lain, pakai panel **Pecah gambar 4 sisi** di dashboard. Semua diproses di browser, tanpa upload ke mana pun.
+
+## Hasil generate
+Tab **🖼️ Hasil generate** di dashboard berisi semua gambar hasil AI dalam bentuk utuh (belum dibagi 4), dengan tombol Download utuh, Pecah 4, dan Lihat outfit. Hasil buatan bot juga tersimpan di folder Drive **ORNA Outfit Lab - Hasil AI**. Tombol **📁 Buka folder Drive** ada di bagian atas dashboard.

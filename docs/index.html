@@ -66,6 +66,11 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 #fsout .fsitem a{font-size:12.5px;padding:6px}
 #fsout .fsall{width:100%}
 @media(max-width:600px){#fs{width:200px;right:10px;bottom:10px}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tab.on{background:#e8e6ef;color:#111;font-weight:700;border-color:transparent}
+#hcount{font-size:12px;opacity:.7}
+.hcard .himg{display:block;width:100%;max-height:340px;object-fit:contain;background:#e9e5f5;border-radius:14px;min-height:180px}
+.hcard .hsp .split{grid-template-columns:1fr 1fr}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#111;padding:10px 18px;border-radius:12px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:9}
 .toast.show{opacity:1}
 .stores{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
@@ -76,8 +81,18 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 <header>
   <h1>ORNA <b>Outfit Lab</b></h1>
   <div class="sub" id="info">Memuat…</div>
+  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a></nav>
 </header>
 <main>
+  <section id="hasilview" hidden>
+    <div class="panel">
+      <h2>🖼️ Hasil generate (gambar utuh)</h2>
+      <p>Semua hasil AI dalam bentuk utuh, belum dibagi 4. Hasil buatan 🤖 bot juga tersimpan di folder Drive <b>ORNA Outfit Lab - Hasil AI</b>. Hasil yang ✋ ditempel manual hanya ada di browser ini.</p>
+      <div class="row"><select id="hfilter" style="width:auto"><option value="">Semua</option><option value="bot">🤖 Bot</option><option value="manual">✋ Manual</option></select><button id="hreload">🔄 Muat ulang</button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a></div>
+    </div>
+    <div class="cards" id="hasilgrid"></div>
+  </section>
+  <div id="outfitview">
   <div class="grid2">
     <section class="panel">
       <h2>✍️ Keinginanku</h2>
@@ -106,6 +121,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
     <div id="splitout"></div>
   </section>
   <div class="cards" id="cards"></div>
+  </div>
 </main>
 <aside id="fs">
   <div id="fshead"><b>✂️ Pecah 4 sisi</b><span class="fsmin">–</span></div>
@@ -356,6 +372,64 @@ function renderSplit(box, urls, name, vertical) {
     if (f) { e.preventDefault(); go(f.getAsFile()); if (fs.classList.contains('show')) fs.classList.remove('min') }
   });
 })();
+
+
+// ---- tab Hasil generate ----
+async function allRes() { const d = await db; if (!d) return []; return new Promise(r => { const q = d.transaction('hasil').objectStore('hasil').getAllKeys(); q.onsuccess = () => r(q.result); q.onerror = () => r([]) }) }
+let HLOADED = false;
+async function loadHasil() {
+  const g = $('#hasilgrid'), f = $('#hfilter').value;
+  g.innerHTML = '<p style="color:var(--mute)">Memuat hasil…</p>';
+  BOTS = null;
+  const bots = await botList();
+  const done = Object.values(bots).filter(i => i.status === 'selesai');
+  const botIds = new Set(done.map(i => String(i.id)));
+  const map = new Map();
+  for (const k of await allRes()) { const [tag, id] = String(k).split('/'); if (id) map.set(k, { key: k, tag, id, src: botIds.has(id) ? 'bot' : 'manual', t: tag }) }
+  for (const i of done) { const k = `${i.tanggal}/${i.id}`; if (!map.has(k)) map.set(k, { key: k, tag: i.tanggal, id: String(i.id), src: 'bot', t: i.updated || i.tanggal, remote: true }) ; else map.get(k).t = i.updated || map.get(k).t }
+  let list = [...map.values()].sort((a, b) => String(b.t).localeCompare(String(a.t)));
+  $('#hcount').textContent = list.length ? `(${list.length})` : '';
+  if (f) list = list.filter(x => x.src === f);
+  if (!list.length) {
+    g.innerHTML = `<div class="panel"><p>Belum ada hasil${f ? ' untuk filter ini' : ''}.${ls.get('botkey', '') ? '' : ' Untuk melihat hasil bot di perangkat ini, masukkan kunci bot sekali.'}</p>${ls.get('botkey', '') ? '' : '<button id="hkey">🔑 Masukkan kunci bot</button>'}</div>`;
+    const kb = $('#hkey'); if (kb) kb.onclick = async () => { try { await bot({ action: 'list' }); loadHasil() } catch (e) { toast('Kunci salah: ' + e.message) } };
+    return;
+  }
+  g.innerHTML = '';
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); e.target._load() } }), { rootMargin: '400px' });
+  for (const x of list) {
+    const el = document.createElement('article');
+    el.className = 'card hcard';
+    el.innerHTML = `<div class="top"><div><div class="oid">${x.id}</div><div class="meta">Batch ${x.tag}</div></div><span class="pill ${x.src === 'bot' ? 'done' : ''}">${x.src === 'bot' ? '🤖 Bot' : '✋ Manual'}</span></div>
+      <img class="himg" alt="hasil ${x.id}">
+      <div class="row"><a class="btn dlf" style="flex:1">⬇️ Download utuh</a><button class="sp4" style="flex:1">✂️ Pecah 4</button></div>
+      <div class="row"><button class="go2" style="flex:1">👕 Lihat outfit</button>${x.src === 'bot' ? '<a class="btn" style="flex:1" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
+      <div class="hsp"></div>`;
+    const img = el.querySelector('.himg'), dl = el.querySelector('.dlf');
+    let blob = null;
+    el._load = async () => {
+      blob = await getRes(x.key);
+      if (!blob && x.remote) { try { const j = await bot({ action: 'img', id: x.id }); blob = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(x.key, blob) } catch { img.alt = 'Gagal memuat dari bot'; return } }
+      if (!blob) return;
+      const u = URL.createObjectURL(blob); img.src = u; dl.href = u; dl.download = `hasil-${x.id}.png`;
+    };
+    el.querySelector('.sp4').onclick = async () => { const box = el.querySelector('.hsp'); if (box.innerHTML) { box.innerHTML = ''; return } box.innerHTML = '<p style="color:var(--mute)">Memotong…</p>'; if (!blob) await el._load(); if (blob) splitInto(blob, box, x.id); else box.innerHTML = '' };
+    el.querySelector('.go2').onclick = async () => { showView('outfit'); const sel = $('#batch'); if (sel.value !== x.tag && [...sel.options].some(o => o.value === x.tag)) { sel.value = x.tag; await loadBatch(x.tag) } const c = [...document.querySelectorAll('#cards .oid')].find(e => e.textContent === x.id); if (c) c.closest('.card').scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Batch outfit ini sudah tidak ada di daftar') };
+    g.appendChild(el); io.observe(el);
+  }
+  HLOADED = true;
+}
+function showView(v) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.v === v));
+  $('#outfitview').hidden = v !== 'outfit'; $('#hasilview').hidden = v !== 'hasil';
+  $('#fs').classList.remove('show');
+  if (v === 'hasil' && !HLOADED) loadHasil();
+  try { history.replaceState(null, '', v === 'hasil' ? '#hasil' : location.pathname + location.search) } catch {}
+}
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => showView(t.dataset.v));
+$('#hfilter').onchange = loadHasil;
+$('#hreload').onclick = loadHasil;
+if (location.hash === '#hasil') setTimeout(() => showView('hasil'), 0);
 
 async function loadBatch(tag) {
   const b = await (await fetch(`data/${tag}.json?v=${Date.now()}`)).json();
