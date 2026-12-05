@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ORNA Outfit Lab - Auto Generate (ChatGPT)
 // @namespace    ornakuy
-// @version      1.0.1
+// @version      1.1.0
 // @description  Kerjakan outfit yang ditandai 🤖 di dashboard Outfit Lab: kirim papan + prompt warna ke ChatGPT, lalu simpan hasilnya ke Drive "ORNA Outfit Lab - Hasil AI". Hanya jalan di tab yang dibuka lewat chatgpt.com/?orna=outfit (terpisah dari tab poster).
 // @match        https://chatgpt.com/*
 // @grant        GM_xmlhttpRequest
@@ -43,7 +43,7 @@
   $('ofNow').onclick = () => tick(true);
   $('ofCfg').onclick = () => {
     const k = prompt('Kunci bot Outfit Lab:', S.get('key', '')); if (k !== null) S.set('key', k.trim());
-    const u = prompt('Link chat/Project ChatGPT untuk outfit (kosong = chat baru biasa):', S.get('chatUrl', '')); if (u !== null) S.set('chatUrl', u.trim());
+    const u = prompt('(Tidak dipakai lagi: bot selalu memakai temporary chat baru.) Link chat/Project ChatGPT:', S.get('chatUrl', '')); if (u !== null) S.set('chatUrl', u.trim());
     log('Pengaturan disimpan');
   };
 
@@ -61,18 +61,11 @@
   }
 
 
-  // Selalu mulai obrolan baru per outfit. Link obrolan lama (/c/...) dibuang supaya ChatGPT
-  // tidak meniru gambar-gambar sebelumnya (hasil jadi seragam). Link Project dipakai di akar Project.
+  // Tiap outfit dikerjakan di TEMPORARY CHAT baru: tanpa memori, riwayat, atau Project,
+  // supaya ChatGPT tidak meniru gaya hasil sebelumnya (hasil jadi seragam).
+  // Kalau temporary chat gagal 2x berturut-turut, otomatis pindah ke chat baru biasa.
   function freshChatUrl() {
-    const u = (S.get('chatUrl', '') || '').trim();
-    if (!u) return 'https://chatgpt.com/';
-    try {
-      const x = new URL(u, 'https://chatgpt.com');
-      const m = x.pathname.match(/^(\/g\/[^/]+)/);
-      if (m) return 'https://chatgpt.com' + m[1] + '/project' + x.search;
-      if (/^\/c\//.test(x.pathname)) return 'https://chatgpt.com/' + x.search;
-      return x.href;
-    } catch { return 'https://chatgpt.com/'; }
+    return (S.get('tempFail', 0) || 0) >= 2 ? 'https://chatgpt.com/' : 'https://chatgpt.com/?temporary-chat=true';
   }
   // ---------- ChatGPT ----------
   const btn = re => [...document.querySelectorAll('button')].find(b => re.test(b.getAttribute('aria-label') || ''));
@@ -131,10 +124,11 @@
     log(`${s.id}: upload ke Drive…`);
     await api({ action: 'upload', id: s.id, mime: b.type || 'image/png', data });
     S.set('ok', (S.get('ok', 0) || 0) + 1);
+    S.set('tempFail', 0);
     log(`✓ ${s.id} tersimpan di Drive`);
   }
 
-  async function fail(id, e) { log(`✗ ${id}: ${e.message}`); try { await api({ action: 'fail', id, error: e.message }); } catch (x) {} }
+  async function fail(id, e) { if (/temporary-chat/.test(location.search) && !/batas|limit|ditolak/i.test(e.message)) { const n = (S.get('tempFail', 0) || 0) + 1; S.set('tempFail', n); if (n >= 2) log('Temporary chat gagal 2x, pindah ke chat baru biasa'); } log(`✗ ${id}: ${e.message}`); try { await api({ action: 'fail', id, error: e.message }); } catch (x) {} }
 
   async function tick(force) {
     if (!S.get('on', false)) { log('Mati. Centang "aktif" untuk mulai.'); return; }
