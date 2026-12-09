@@ -1,0 +1,2040 @@
+{
+ "tanggal": "2026-12-09",
+ "tag": "2026-12-09",
+ "keinginan": "",
+ "jumlah_item": 8418,
+ "jumlah_toko": 21,
+ "outfits": [
+  {
+   "id": "2D8077",
+   "mode": "terbaru",
+   "tema": "Preppy Uniform",
+   "twist": "ganti bahan utama menjadi rajut chunky",
+   "motif": [
+    "fur"
+   ],
+   "detail": [
+    "chain"
+   ],
+   "resep": "Shirt ala Dillon's Outlet + motif fur + detail chain + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 86632651217525,
+     "name": "Christmas Varsity Crop Top Grey",
+     "cat": "Shirt",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-12-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a920b5ca3d35d878a23ecee4e861e892/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 92320319515170,
+     "name": "Brown Fuzzy Fur Earmuffs",
+     "cat": "Head Accessories",
+     "store": "HAT Heroes",
+     "store_id": 33355853,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6af3799d02c75ca08be48646012a5ebe/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 89153671719101,
+     "name": "3.0 STACKED Clover Pendant  Necklace Cuban Chain",
+     "cat": "Neck Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 1,
+     "price": 55,
+     "created": "2026-12-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-db38214563d3a23d9657ee3cb37de23d/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 108157675956526,
+     "name": "Black Short Pants With Red Flannel",
+     "cat": "Shorts",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 2,
+     "price": 65,
+     "created": "2026-12-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-93e416d9a6e0d2b727ee9792ca79abaa/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Christmas Varsity Crop Top Grey\"\n- B (motif source): \"Brown Fuzzy Fur Earmuffs\"\n- C (extra detail source): \"3.0 STACKED Clover Pendant Necklace Cuban Chain\"\n- D (bottom): \"Black Short Pants With Red Flannel\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (fur) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (chain).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Christmas Varsity Crop Top Grey\"\n- B (motif source): \"Brown Fuzzy Fur Earmuffs\"\n- C (extra detail source): \"3.0 STACKED Clover Pendant Necklace Cuban Chain\"\n- D (bottom): \"Black Short Pants With Red Flannel\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (fur) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (chain).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "92dd4f1e2f",
+   "board": "boards/2026-12-09/2D8077.jpg"
+  },
+  {
+   "id": "271346",
+   "mode": "terbaru",
+   "tema": "Oversized Layering",
+   "twist": "tambahkan duri (spikes) kecil",
+   "motif": [
+    "layered"
+   ],
+   "detail": [
+    "denim"
+   ],
+   "resep": "Shirt ala Senada + motif layered + detail denim + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 113680305738010,
+     "name": "Y2K Retro Racing Crop Top",
+     "cat": "Shirt",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-12-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3e26d2c62b98c71e6ee68d39a814547f/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 123399468284909,
+     "name": "Emo K-Fashion Layered Baggy Light Blue White Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-20225cdd7b1282f58b9b3b86859ed90b/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 94891875959594,
+     "name": "MOG - Pink Washed Denim Skirt Set",
+     "cat": "Dresses & Skirts",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 4,
+     "price": 65,
+     "created": "2026-11-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d6f797381713fe2de5bc02e80d8b2921/420/420/DressSkirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 107021626173285,
+     "name": "Baggy Pants w Rope Belt (Washed Black)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5996fa2d149eb69a5ed324ff7896c253/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Retro Racing Crop Top\"\n- B (motif source): \"Emo K-Fashion Layered Baggy Light Blue White Jeans\"\n- C (extra detail source): \"MOG - Pink Washed Denim Skirt Set\"\n- D (bottom): \"Baggy Pants w Rope Belt (Washed Black)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Retro Racing Crop Top\"\n- B (motif source): \"Emo K-Fashion Layered Baggy Light Blue White Jeans\"\n- C (extra detail source): \"MOG - Pink Washed Denim Skirt Set\"\n- D (bottom): \"Baggy Pants w Rope Belt (Washed Black)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "869e64efa6",
+   "board": "boards/2026-12-09/271346.jpg"
+  },
+  {
+   "id": "F5EB7A",
+   "mode": "acak",
+   "tema": "Bebas Total",
+   "twist": "tambahkan hood dengan bentuk unik",
+   "motif": [
+    "angel",
+    "demon"
+   ],
+   "detail": [
+    "boxer"
+   ],
+   "resep": "Shirt ala SVDDENLY + motif angel, demon + detail boxer + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 100331671264497,
+     "name": "Layered Casual White Shirt w/ Green Vest & Tie",
+     "cat": "Shirt",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-11-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c1634956ec35487626807e38709975ee/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 120737177552240,
+     "name": "y2k metal demon angel wings",
+     "cat": "Back Accessories",
+     "store": "HAT Heroes",
+     "store_id": 33355853,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-10-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-60d912e0b8b576e9a5cd906df8ad2c7f/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 83212979226022,
+     "name": "ORNA | Blue Baggy Pants with Purple Boxer UGC Y2K ",
+     "cat": "Pants",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 7,
+     "price": 75,
+     "created": "2026-10-23",
+     "thumb": "https://tr.rbxcdn.com/180DAY-09069f741520fc138c6a5b0cb98f6606/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 82619541449724,
+     "name": "MOG - Open Zipper Black and White Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 4,
+     "price": 75,
+     "created": "2026-08-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-55388d73071a1f8a7945f100e366a6e5/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Layered Casual White Shirt w/ Green Vest & Tie\"\n- B (motif source): \"metal demon angel wings\"\n- C (extra detail source): \"ORNA | Blue Baggy Pants with Purple Boxer\"\n- D (bottom): \"MOG - Open Zipper Black and White Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (angel, demon) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (boxer).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Layered Casual White Shirt w/ Green Vest & Tie\"\n- B (motif source): \"metal demon angel wings\"\n- C (extra detail source): \"ORNA | Blue Baggy Pants with Purple Boxer\"\n- D (bottom): \"MOG - Open Zipper Black and White Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (angel, demon) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (boxer).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "28d55eb0ba",
+   "board": "boards/2026-12-09/F5EB7A.jpg"
+  },
+  {
+   "id": "83A08E",
+   "mode": "tren",
+   "tema": "Military Camo",
+   "twist": "tambahkan lonceng kecil",
+   "motif": [
+    "bone",
+    "flame"
+   ],
+   "detail": [
+    "army"
+   ],
+   "resep": "Shirt ala MOG Ent + motif bone, flame + detail army + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 113125441424529,
+     "name": "MOG - White School Uniform Shirt",
+     "cat": "Shirt",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 151,
+     "price": 65,
+     "created": "2026-07-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-65c4ee92b6aa1a9e6d63fa5a201059aa/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 94338351391096,
+     "name": "ORNA | Red Bone Flame Crop Hoodie Y2K UGC Skeleton",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 125,
+     "price": 70,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-bdf3980e98df401d28aced12990b66e5/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 139107694432692,
+     "name": "Army Style Jeans",
+     "cat": "Pants",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 7461,
+     "price": 75,
+     "created": "2026-01-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c3a940d3615df4f760d41457f03db276/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 79545241298889,
+     "name": "All Star Layered Shorts ⭐ (Black)",
+     "cat": "Shorts",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 10,
+     "price": 65,
+     "created": "2026-09-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7f21a3fbdb99d9ce21eb98bca83a4540/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"MOG - White School Uniform Shirt\"\n- B (motif source): \"ORNA | Red Bone Flame Crop Hoodie Skeleton\"\n- C (extra detail source): \"Army Style Jeans\"\n- D (bottom): \"All Star Layered Shorts ⭐ (Black)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (bone, flame) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (army).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"MOG - White School Uniform Shirt\"\n- B (motif source): \"ORNA | Red Bone Flame Crop Hoodie Skeleton\"\n- C (extra detail source): \"Army Style Jeans\"\n- D (bottom): \"All Star Layered Shorts ⭐ (Black)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (bone, flame) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (army).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "38fa81ac4e",
+   "board": "boards/2026-12-09/83A08E.jpg"
+  },
+  {
+   "id": "A22982",
+   "mode": "populer",
+   "tema": "Gothic Dark",
+   "twist": "tambahkan strap dan buckle taktis",
+   "motif": [
+    "cargo"
+   ],
+   "detail": [
+    "wolf"
+   ],
+   "resep": "T-Shirt ala NOIRPROJECT + motif cargo + detail wolf + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 83133222597260,
+     "name": "NOIR Y2K Boxy Graphic T-Shirt (Beige)",
+     "cat": "T-Shirt",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 130,
+     "price": 70,
+     "created": "2026-04-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6cd422cd3e4f6820b00e65cffdcaab98/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 114189726112504,
+     "name": "MOG - Black and White Cargo Layer Set Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 86,
+     "price": 75,
+     "created": "2026-11-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f2ddf288c8e078ec13931f73c889044b/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 72558302144284,
+     "name": "FS - Croptop Hoodie White Wolf",
+     "cat": "Jacket",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 81,
+     "price": 70,
+     "created": "2026-06-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-beeb345e9d8a14411f69a66e202ee46c/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 81256178981110,
+     "name": "ORNA | Red Black Baggy Capri Pants UGC Y2K Kalcer",
+     "cat": "Pants",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 96,
+     "price": 75,
+     "created": "2026-10-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3c8270febc46b695b6d4e8c968605b04/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"NOIR Boxy Graphic T-Shirt (Beige)\"\n- B (motif source): \"MOG - Black and White Cargo Layer Set Pants\"\n- C (extra detail source): \"FS - Croptop Hoodie White Wolf\"\n- D (bottom): \"ORNA | Red Black Baggy Capri Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cargo) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (wolf).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"NOIR Boxy Graphic T-Shirt (Beige)\"\n- B (motif source): \"MOG - Black and White Cargo Layer Set Pants\"\n- C (extra detail source): \"FS - Croptop Hoodie White Wolf\"\n- D (bottom): \"ORNA | Red Black Baggy Capri Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cargo) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (wolf).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "1140dbd571",
+   "board": "boards/2026-12-09/A22982.jpg"
+  },
+  {
+   "id": "53DA07",
+   "mode": "tren",
+   "tema": "Halloween Spooky",
+   "twist": "tambahkan patch bordir kecil",
+   "motif": [
+    "cat",
+    "graffiti"
+   ],
+   "detail": [
+    "cargo"
+   ],
+   "resep": "Sweater ala CSTAR! + motif cat, graffiti + detail cargo + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 75069221967514,
+     "name": "Y2K Grunge Leather posed jacket (Light Cream)",
+     "cat": "Sweater",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 3,
+     "price": 70,
+     "created": "2026-10-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-87fe7bede08976c7c5ba6e824f59c091/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 117372959187226,
+     "name": "Y2K Cat Ear Graffiti Jacket White[MAX]",
+     "cat": "Sweater",
+     "store": "MetaMuse Zoo",
+     "store_id": 760634493,
+     "fav": 538,
+     "price": 70,
+     "created": "2026-11-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6381496fba9ce0604f3e53cba58860e8/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 107103716718129,
+     "name": "SOLUX - Silver Cargo Utility Shirt",
+     "cat": "Shirt",
+     "store": "SOLUX Ent",
+     "store_id": 471954049,
+     "fav": 7,
+     "price": 65,
+     "created": "2026-09-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d9839b0e254d89749acc36f038e264e1/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 74208796022517,
+     "name": "Pocket Pants - Yellow",
+     "cat": "Pants",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 2136,
+     "price": 75,
+     "created": "2026-03-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-466cfd98d97dc2e65d1f2d8f5bc07a9e/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Grunge Leather posed jacket (Light Cream)\"\n- B (motif source): \"Cat Ear Graffiti Jacket White[MAX]\"\n- C (extra detail source): \"SOLUX - Silver Cargo Utility Shirt\"\n- D (bottom): \"Pocket Pants - Yellow\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cat, graffiti) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (cargo).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Grunge Leather posed jacket (Light Cream)\"\n- B (motif source): \"Cat Ear Graffiti Jacket White[MAX]\"\n- C (extra detail source): \"SOLUX - Silver Cargo Utility Shirt\"\n- D (bottom): \"Pocket Pants - Yellow\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cat, graffiti) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (cargo).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "cdc9f78dba",
+   "board": "boards/2026-12-09/53DA07.jpg"
+  },
+  {
+   "id": "933123",
+   "mode": "tren",
+   "tema": "Ocean Deep",
+   "twist": "tambahkan layer kemeja di dalam",
+   "motif": [
+    "boxer"
+   ],
+   "detail": [
+    "ripped"
+   ],
+   "resep": "Shirt ala Senada + motif boxer + detail ripped + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 76062257158126,
+     "name": "Longsleeve - Black pink bunny",
+     "cat": "Shirt",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 38,
+     "price": 65,
+     "created": "2026-02-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-72e29f167d2e1a342a7f8a2031906c6a/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 106805826172958,
+     "name": "Y2k Saggy Baggy K-fashion Boxer Dark Purple Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-12-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b5c3300119b9b07db72a9d97619ab4ca/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 127947586191928,
+     "name": "Washed Blue Y2K Baggy Ripped Jeans w/ Boots",
+     "cat": "Pants",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 4,
+     "price": 75,
+     "created": "2026-10-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f2c2d6ed74c375ab98c1de69f150cf94/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 72428929845750,
+     "name": "Streetwear Baggy Jeans W/ Bandana (Red)",
+     "cat": "Pants",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 13669,
+     "price": 75,
+     "created": "2025-11-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9c962e1aa75ee23cbd14514200506fb1/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Longsleeve - Black pink bunny\"\n- B (motif source): \"Saggy Baggy K-fashion Boxer Dark Purple Jeans\"\n- C (extra detail source): \"Washed Blue Baggy Ripped Jeans w/ Boots\"\n- D (bottom): \"Baggy Jeans W/ Bandana (Red)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (boxer) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (ripped).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Longsleeve - Black pink bunny\"\n- B (motif source): \"Saggy Baggy K-fashion Boxer Dark Purple Jeans\"\n- C (extra detail source): \"Washed Blue Baggy Ripped Jeans w/ Boots\"\n- D (bottom): \"Baggy Jeans W/ Bandana (Red)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (boxer) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (ripped).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "ff34c22ed9",
+   "board": "boards/2026-12-09/933123.jpg"
+  },
+  {
+   "id": "CD82D3",
+   "mode": "populer",
+   "tema": "Y2K Kalcer",
+   "twist": "bentuk seperti jaket kulit dengan jahitan tegas",
+   "motif": [
+    "knit",
+    "preppy"
+   ],
+   "detail": [
+    "furry",
+    "monster"
+   ],
+   "resep": "T-Shirt ala NOX Society + motif knit, preppy + detail furry, monster + Dresses & Skirts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 77076743852578,
+     "name": "NOX - Y2K BLACK CROSS SHIRT",
+     "cat": "T-Shirt",
+     "store": "NOX Society",
+     "store_id": 732357839,
+     "fav": 275,
+     "price": 70,
+     "created": "2026-07-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-46a8e5077dbc6f2f19b570201fabdbcf/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 122577741263055,
+     "name": "Beige Knit Off Shoulder Preppy Cozy Fall Sweater",
+     "cat": "Sweater",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 20,
+     "price": 70,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9a179501f46f1c29dba208f1fad79c5f/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 111585761114053,
+     "name": "ORNA | Pink Shark Hoodie Y2K Furry Monster Jacket",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 1230,
+     "price": 70,
+     "created": "2026-10-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-37b6fe07c8f659c3788cde83b3e10a2b/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 81886531263733,
+     "name": "Skirt W/ Denim LegWarmers (White)",
+     "cat": "Dresses & Skirts",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 53,
+     "price": 65,
+     "created": "2025-08-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4e52697e23360dfc128d19f49579ba26/420/420/DressSkirtAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"NOX - BLACK CROSS SHIRT\"\n- B (motif source): \"Beige Knit Off Shoulder Preppy Cozy Fall Sweater\"\n- C (extra detail source): \"ORNA | Pink Shark Hoodie Furry Monster Jacket\"\n- D (bottom): \"Skirt W/ Denim LegWarmers (White)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (knit, preppy) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (furry, monster).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"NOX - BLACK CROSS SHIRT\"\n- B (motif source): \"Beige Knit Off Shoulder Preppy Cozy Fall Sweater\"\n- C (extra detail source): \"ORNA | Pink Shark Hoodie Furry Monster Jacket\"\n- D (bottom): \"Skirt W/ Denim LegWarmers (White)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (knit, preppy) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (furry, monster).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "6892399779",
+   "board": "boards/2026-12-09/CD82D3.jpg"
+  },
+  {
+   "id": "826F35",
+   "mode": "terbaru",
+   "tema": "Skeleton Bone",
+   "twist": "tambahkan kerah atau hood berbulu",
+   "motif": [
+    "layered"
+   ],
+   "detail": [
+    "grunge"
+   ],
+   "resep": "Jacket ala ORNA KUY + motif layered + detail grunge + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 108492767847872,
+     "name": "ORNA | Blue Bone Skeleton Hoodie UGC Y2K Kalcer",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 151,
+     "price": 70,
+     "created": "2026-10-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-40334376dd92a4f485cbe90aff43456b/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 135754981757627,
+     "name": "Emo K-Fashion Layered Baggy Black White Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-11-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c9a6432d40ba2208e5518c3dd238a8a6/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 121170531190074,
+     "name": "Glowing Emissive Red Skeleton Rib Grunge Sweater",
+     "cat": "Sweater",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 350,
+     "created": "2026-11-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ba0b30a46ea7d9a43d44ecc26f4327d6/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 71310861742710,
+     "name": "SOLUX - Black Layered Baggy Pants",
+     "cat": "Pants",
+     "store": "SOLUX Ent",
+     "store_id": 471954049,
+     "fav": 7,
+     "price": 75,
+     "created": "2026-11-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-91728f4438d0e2dea5cf110b730a1ca0/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"ORNA | Blue Bone Skeleton Hoodie\"\n- B (motif source): \"Emo K-Fashion Layered Baggy Black White Jeans\"\n- C (extra detail source): \"Glowing Emissive Red Skeleton Rib Grunge Sweater\"\n- D (bottom): \"SOLUX - Black Layered Baggy Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (grunge).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"ORNA | Blue Bone Skeleton Hoodie\"\n- B (motif source): \"Emo K-Fashion Layered Baggy Black White Jeans\"\n- C (extra detail source): \"Glowing Emissive Red Skeleton Rib Grunge Sweater\"\n- D (bottom): \"SOLUX - Black Layered Baggy Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (grunge).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "10a34e57d5",
+   "board": "boards/2026-12-09/826F35.jpg"
+  },
+  {
+   "id": "9306A9",
+   "mode": "kejutan",
+   "tema": "Fantasy Angel & Demon",
+   "twist": "tambahkan resleting asimetris",
+   "motif": [
+    "leopard"
+   ],
+   "detail": [
+    "fur"
+   ],
+   "resep": "Jacket ala PROPER DOSE + motif leopard + detail fur + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 83874434925767,
+     "name": "Trackline Motosport Racing Blue Leather - Jacket",
+     "cat": "Jacket",
+     "store": "PROPER DOSE",
+     "store_id": 828724912,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-07-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ff762891db617401d5d972520ae8a11e/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 129275194201666,
+     "name": "Flared Cardigan Leopard Blue",
+     "cat": "Shirt",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 12,
+     "price": 65,
+     "created": "2025-07-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-80fd5c45fa43887fa68ef1d1d6eed3a2/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 113957974560387,
+     "name": "Black Fur Vest [1.0]",
+     "cat": "Front Accessories",
+     "store": "HAT Heroes",
+     "store_id": 33355853,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-12-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f27eff8ab4b332da5690036a4d543ca9/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 88846263440935,
+     "name": "Vintage Baggy Jeans Cross w Keychain",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-07-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-dbf26a37b46218acd6708cd0f3d55d43/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Trackline Motosport Racing Blue Leather - Jacket\"\n- B (motif source): \"Flared Cardigan Leopard Blue\"\n- C (extra detail source): \"Black Fur Vest [1.0]\"\n- D (bottom): \"Vintage Baggy Jeans Cross w Keychain\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (leopard) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (fur).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Trackline Motosport Racing Blue Leather - Jacket\"\n- B (motif source): \"Flared Cardigan Leopard Blue\"\n- C (extra detail source): \"Black Fur Vest [1.0]\"\n- D (bottom): \"Vintage Baggy Jeans Cross w Keychain\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (leopard) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (fur).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "f30f4cab4f",
+   "board": "boards/2026-12-09/9306A9.jpg"
+  },
+  {
+   "id": "74051A",
+   "mode": "acak",
+   "tema": "Soft Girl Cute",
+   "twist": "tambahkan jahitan dan potongan ala denim",
+   "motif": [
+    "chain",
+    "mask"
+   ],
+   "detail": [
+    "patchwork",
+    "plaid"
+   ],
+   "resep": "T-Shirt ala Ezy's UGC + motif chain, mask + detail patchwork, plaid + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 126026237194555,
+     "name": "Slouchy Off-Shoulder Top (Grey)",
+     "cat": "T-Shirt",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-07-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-64832bcb62d0e9f930b6c6655eaa2ba5/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 128743106485587,
+     "name": "Black x White Drip Puffer Vest w / Mask & Chain",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 7,
+     "price": 70,
+     "created": "2026-05-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e6a671f0dadf0e49fb76f1f242bf684c/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 112580628076042,
+     "name": "Teal Blue Patchwork Cute Cottagecore Plaid Jeans",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 3,
+     "price": 75,
+     "created": "2026-07-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-df5a8c233610abde5ed1c76445831b33/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 83189440468055,
+     "name": "Stylish Baggy Street Pants (Light Pink)",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-10-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-412cfe933fffcd7b2b4fea6012de8022/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Slouchy Off-Shoulder Top (Grey)\"\n- B (motif source): \"Black x White Drip Puffer Vest w / Mask & Chain\"\n- C (extra detail source): \"Teal Blue Patchwork Cute Cottagecore Plaid Jeans\"\n- D (bottom): \"Stylish Baggy Street Pants (Light Pink)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (chain, mask) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (patchwork, plaid).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Slouchy Off-Shoulder Top (Grey)\"\n- B (motif source): \"Black x White Drip Puffer Vest w / Mask & Chain\"\n- C (extra detail source): \"Teal Blue Patchwork Cute Cottagecore Plaid Jeans\"\n- D (bottom): \"Stylish Baggy Street Pants (Light Pink)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (chain, mask) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (patchwork, plaid).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "f2558e997d",
+   "board": "boards/2026-12-09/74051A.jpg"
+  },
+  {
+   "id": "A75A44",
+   "mode": "tren",
+   "tema": "Winter Furry",
+   "twist": "tambahkan sobekan dan efek distressed",
+   "motif": [
+    "plaid"
+   ],
+   "detail": [
+    "bone",
+    "skeleton"
+   ],
+   "resep": "Sweater ala Arcanae + motif plaid + detail bone, skeleton + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 129382424188771,
+     "name": "Midnight Spike Fur Zip Hoodie",
+     "cat": "Sweater",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 119,
+     "price": 70,
+     "created": "2026-10-18",
+     "thumb": "https://tr.rbxcdn.com/180DAY-dd9c9ee36b27217b6b67637f4a39a7e4/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 130522305822730,
+     "name": "Baggy Black Jeans w/ Grey Plaid Tied Waist Shirt",
+     "cat": "Pants",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 3,
+     "price": 75,
+     "created": "2026-10-17",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0e1d7e8fa8a788425c192dbe21d4a774/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 117120940738793,
+     "name": "ORNA | Orange Bone Skeleton Hoodie UGC Y2K Kalcer",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 34,
+     "price": 70,
+     "created": "2026-10-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c1a3da28040d5655c551bdb3c0019a3f/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 122933411590995,
+     "name": "Black & Red Y2K Baggy Cargo Pants w / Boots",
+     "cat": "Pants",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 26,
+     "price": 75,
+     "created": "2026-08-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c9df02a5ecc3adedf8203aeb677f5836/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Midnight Spike Fur Zip Hoodie\"\n- B (motif source): \"Baggy Black Jeans w/ Grey Plaid Tied Waist Shirt\"\n- C (extra detail source): \"ORNA | Orange Bone Skeleton Hoodie\"\n- D (bottom): \"Black & Red Baggy Cargo Pants w / Boots\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (plaid) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (bone, skeleton).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Midnight Spike Fur Zip Hoodie\"\n- B (motif source): \"Baggy Black Jeans w/ Grey Plaid Tied Waist Shirt\"\n- C (extra detail source): \"ORNA | Orange Bone Skeleton Hoodie\"\n- D (bottom): \"Black & Red Baggy Cargo Pants w / Boots\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (plaid) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (bone, skeleton).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "2f7b706029",
+   "board": "boards/2026-12-09/A75A44.jpg"
+  },
+  {
+   "id": "9C8FD2",
+   "mode": "tren",
+   "tema": "Monster & Creature",
+   "twist": "bentuk permukaan seperti bulu tebal (faux fur) yang dipahat",
+   "motif": [
+    "chain",
+    "fur"
+   ],
+   "detail": [
+    "demon"
+   ],
+   "resep": "Jacket ala ORNA KUY + motif chain, fur + detail demon + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 73340286576494,
+     "name": "ORNA | Purple Bone Flame Crop Hoodie Y2K UGC",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 23,
+     "price": 70,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f9249bb8ce254294a1a719fbd0a6ac76/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 111826977762534,
+     "name": "Burgundy Winter Fur Jacket w / Chain",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 2,
+     "price": 70,
+     "created": "2026-10-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-44bed2be2b47ed76529c5335b6f434c8/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 120459091979902,
+     "name": "Brown Horned Demon Ribcage Hoodie",
+     "cat": "Sweater",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 1102,
+     "price": 70,
+     "created": "2026-06-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-15a994edd68ba6775cb59a3791ce92d9/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 96850247416506,
+     "name": "Y2K Premium Ripped Jeans (Blue)",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 4,
+     "price": 75,
+     "created": "2026-11-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-97b459f58afd9ca1e4d985233147e7e3/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"ORNA | Purple Bone Flame Crop Hoodie\"\n- B (motif source): \"Burgundy Winter Fur Jacket w / Chain\"\n- C (extra detail source): \"Brown Horned Demon Ribcage Hoodie\"\n- D (bottom): \"Premium Ripped Jeans (Blue)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (chain, fur) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (demon).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"ORNA | Purple Bone Flame Crop Hoodie\"\n- B (motif source): \"Burgundy Winter Fur Jacket w / Chain\"\n- C (extra detail source): \"Brown Horned Demon Ribcage Hoodie\"\n- D (bottom): \"Premium Ripped Jeans (Blue)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (chain, fur) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (demon).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "7adaf37f0a",
+   "board": "boards/2026-12-09/9C8FD2.jpg"
+  },
+  {
+   "id": "56C9F8",
+   "mode": "tren",
+   "tema": "Grunge Distressed",
+   "twist": "tambahkan rantai perak dan ring logam",
+   "motif": [
+    "scarf"
+   ],
+   "detail": [
+    "grunge",
+    "knit"
+   ],
+   "resep": "Jacket ala Senada + motif scarf + detail grunge, knit + Dresses & Skirts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 76226495469424,
+     "name": "Hoodie White Tropical",
+     "cat": "Jacket",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 17,
+     "price": 70,
+     "created": "2026-01-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3821adf383325e6eeb2da1e8ba0eb481/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 94462343797541,
+     "name": "Ribbed Sweater w/ Scarf (Black)",
+     "cat": "Sweater",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 8,
+     "price": 70,
+     "created": "2025-12-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-dbf63aea9fd4dc7a6a149814753adaca/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 138747244875128,
+     "name": "Full Grey Skeleton Rib Y2K Grunge Knit Sweater",
+     "cat": "Sweater",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 1,
+     "price": 70,
+     "created": "2026-11-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8f0f7bcd9b3f9a8dff98c418970e3851/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 124112436103752,
+     "name": "PhaThung",
+     "cat": "Dresses & Skirts",
+     "store": "T-RBZ Studio",
+     "store_id": 49957592,
+     "fav": 3,
+     "price": 65,
+     "created": "2026-12-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6ec4dabd7971a6181603afa2fa930187/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Hoodie White Tropical\"\n- B (motif source): \"Ribbed Sweater w/ Scarf (Black)\"\n- C (extra detail source): \"Full Grey Skeleton Rib Grunge Knit Sweater\"\n- D (bottom): \"PhaThung\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (scarf) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (grunge, knit).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Hoodie White Tropical\"\n- B (motif source): \"Ribbed Sweater w/ Scarf (Black)\"\n- C (extra detail source): \"Full Grey Skeleton Rib Grunge Knit Sweater\"\n- D (bottom): \"PhaThung\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (scarf) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (grunge, knit).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "97f385926a",
+   "board": "boards/2026-12-09/56C9F8.jpg"
+  },
+  {
+   "id": "B189E5",
+   "mode": "acak",
+   "tema": "Wild Animal Print",
+   "twist": "tambahkan telinga atau ekor hewan yang lucu",
+   "motif": [
+    "grunge",
+    "leather"
+   ],
+   "detail": [
+    "denim"
+   ],
+   "resep": "Sweater ala Dillon's Outlet + motif grunge, leather + detail denim + Dresses & Skirts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 135736619244787,
+     "name": "Fluffy Teddy Bear Zip Hoodie Pink",
+     "cat": "Sweater",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-11-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f602897f8761c0393966c3694630124c/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 116274328094546,
+     "name": "Y2K Grunge Leather posed jacket(Dark CharcoalGrey)",
+     "cat": "Sweater",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 11,
+     "price": 70,
+     "created": "2026-10-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cac86efd7d947884ab807adb61998436/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 126301200185955,
+     "name": "MOG - Purple Reversible Denim Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-11-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cde3cd399b9deb39bc1516e817a23b34/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 98508465803531,
+     "name": "TOKYO - Skirt Hitam Putih",
+     "cat": "Dresses & Skirts",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 50,
+     "price": 65,
+     "created": "2026-04-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fcea389b2ebc285cbfe540aedba1b453/420/420/DressSkirtAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Fluffy Teddy Bear Zip Hoodie Pink\"\n- B (motif source): \"Grunge Leather posed jacket(Dark CharcoalGrey)\"\n- C (extra detail source): \"MOG - Purple Reversible Denim Pants\"\n- D (bottom): \"TOKYO - Skirt Hitam Putih\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (grunge, leather) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Fluffy Teddy Bear Zip Hoodie Pink\"\n- B (motif source): \"Grunge Leather posed jacket(Dark CharcoalGrey)\"\n- C (extra detail source): \"MOG - Purple Reversible Denim Pants\"\n- D (bottom): \"TOKYO - Skirt Hitam Putih\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (grunge, leather) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "6afb8404fa",
+   "board": "boards/2026-12-09/B189E5.jpg"
+  },
+  {
+   "id": "D56BD9",
+   "mode": "populer",
+   "tema": "Punk Rock",
+   "twist": "tambahkan kantong kargo besar",
+   "motif": [
+    "layered"
+   ],
+   "detail": [
+    "camo",
+    "denim"
+   ],
+   "resep": "Shirt ala Arcanae + motif layered + detail camo, denim + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 131292579320880,
+     "name": "Red Gingham Scarf Crop Top",
+     "cat": "Shirt",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 44,
+     "price": 65,
+     "created": "2026-07-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cf31e19c42056452d8684b10634c9e8e/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 116922462795115,
+     "name": "Black Ruffle Layered Mini Bow Y2k Goth Short Skirt",
+     "cat": "Dresses & Skirts",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 20,
+     "price": 65,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b229e3ec652919fc218153074a9f13b1/420/420/DressSkirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 83386328400308,
+     "name": "NOIR Y2K Sagging Denim Jorts (Camo)",
+     "cat": "Shorts",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 6,
+     "price": 65,
+     "created": "2026-11-17",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e2c0ab2876f5f9299fa210709caf6ca7/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 100263607641374,
+     "name": "Bloodstitch Punk Pants (Black)",
+     "cat": "Pants",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 44,
+     "price": 75,
+     "created": "2025-12-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-dbb33400b24b139b7eb0f8e2a0a6438d/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Red Gingham Scarf Crop Top\"\n- B (motif source): \"Black Ruffle Layered Mini Bow Goth Short Skirt\"\n- C (extra detail source): \"NOIR Sagging Denim Jorts (Camo)\"\n- D (bottom): \"Bloodstitch Punk Pants (Black)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (camo, denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Red Gingham Scarf Crop Top\"\n- B (motif source): \"Black Ruffle Layered Mini Bow Goth Short Skirt\"\n- C (extra detail source): \"NOIR Sagging Denim Jorts (Camo)\"\n- D (bottom): \"Bloodstitch Punk Pants (Black)\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (camo, denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "c59fb3d22e",
+   "board": "boards/2026-12-09/D56BD9.jpg"
+  },
+  {
+   "id": "5CD5F0",
+   "mode": "acak",
+   "tema": "Couple Matching",
+   "twist": "tambahkan emboss/relief besar di punggung",
+   "motif": [
+    "cross",
+    "skull"
+   ],
+   "detail": [
+    "cargo",
+    "denim"
+   ],
+   "resep": "T-Shirt ala NOIRPROJECT + motif cross, skull + detail cargo, denim + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 125124304813849,
+     "name": "NOIR Leopard Print Tube Tank Top",
+     "cat": "T-Shirt",
+     "store": "NOIRPROJECT",
+     "store_id": 630671457,
+     "fav": 17,
+     "price": 70,
+     "created": "2026-08-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a4d9faa92908ae7d182c8adc4f9bb071/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 98125800999503,
+     "name": "ORNA | Black Skull Red Cross Shorts Y2K Gothic UGC",
+     "cat": "Shorts",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 10,
+     "price": 65,
+     "created": "2026-10-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-dc8db9dc539efdccdfd328d92929f4c5/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 135861412756638,
+     "name": "Black Denim Cargo Skirt",
+     "cat": "Dresses & Skirts",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 3,
+     "price": 65,
+     "created": "2026-11-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-add4c2d150d04c2a0baad2371450115f/420/420/DressSkirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 86137545746143,
+     "name": "Black Grunge Baggy Jeans w / Chains",
+     "cat": "Pants",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 7,
+     "price": 75,
+     "created": "2026-10-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-04ce3d089d0f22738aba3cd2982375a2/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"NOIR Leopard Print Tube Tank Top\"\n- B (motif source): \"ORNA | Black Skull Red Cross Shorts Gothic\"\n- C (extra detail source): \"Black Denim Cargo Skirt\"\n- D (bottom): \"Black Grunge Baggy Jeans w / Chains\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cross, skull) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (cargo, denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"NOIR Leopard Print Tube Tank Top\"\n- B (motif source): \"ORNA | Black Skull Red Cross Shorts Gothic\"\n- C (extra detail source): \"Black Denim Cargo Skirt\"\n- D (bottom): \"Black Grunge Baggy Jeans w / Chains\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cross, skull) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (cargo, denim).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "37f9cb45fc",
+   "board": "boards/2026-12-09/5CD5F0.jpg"
+  },
+  {
+   "id": "88F090",
+   "mode": "tren",
+   "tema": "Sporty Street",
+   "twist": "tambahkan lapisan berlapis (layering) yang tebal",
+   "motif": [
+    "fire"
+   ],
+   "detail": [
+    "leopard"
+   ],
+   "resep": "T-Shirt ala Dillon's Outlet + motif fire + detail leopard + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 77072151212920,
+     "name": "King Jersey w Crown Chains (Beige)",
+     "cat": "T-Shirt",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 1,
+     "price": 70,
+     "created": "2026-11-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a74472416fb438bd1920324e529343c5/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 108686877626596,
+     "name": "ARCANAE - Fire Checkboard Shorts Pants",
+     "cat": "Shorts",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 17,
+     "price": 65,
+     "created": "2026-04-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-89d1326bf3ee3b08ad6bb73b03b64b98/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 81786424209649,
+     "name": "ORNA | Black Leopard Hoodie UGC Y2K Streetwear",
+     "cat": "Jacket",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 244,
+     "price": 70,
+     "created": "2026-10-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-040c5a905af03ece235c06769c67bd31/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 72391349278899,
+     "name": "White Baggy Embroidered Flower Leaf Cargos Pink",
+     "cat": "Pants",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0e6a4a2f80de0a013a8777ac751a8f26/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"King Jersey w Crown Chains (Beige)\"\n- B (motif source): \"ARCANAE - Fire Checkboard Shorts Pants\"\n- C (extra detail source): \"ORNA | Black Leopard Hoodie\"\n- D (bottom): \"White Baggy Embroidered Flower Leaf Cargos Pink\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (fire) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (leopard).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"King Jersey w Crown Chains (Beige)\"\n- B (motif source): \"ARCANAE - Fire Checkboard Shorts Pants\"\n- C (extra detail source): \"ORNA | Black Leopard Hoodie\"\n- D (bottom): \"White Baggy Embroidered Flower Leaf Cargos Pink\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (fire) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (leopard).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "1fcc061272",
+   "board": "boards/2026-12-09/88F090.jpg"
+  },
+  {
+   "id": "17D152",
+   "mode": "terbaru",
+   "tema": "Preppy Uniform",
+   "twist": "buat versi super oversized",
+   "motif": [
+    "layered",
+    "plaid"
+   ],
+   "detail": [
+    "grunge"
+   ],
+   "resep": "T-Shirt ala Dillon's Outlet + motif layered, plaid + detail grunge + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 109273477759596,
+     "name": "Gothic Cross Turtleneck Top White",
+     "cat": "T-Shirt",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-10-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c68525359b0152c8d89de490bd6b99cf/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 94664960814692,
+     "name": "Layered Light Grey Hoodie w/ Plaid Vest",
+     "cat": "Jacket",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 0,
+     "price": 70,
+     "created": "2026-11-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7fdac462a7713d72cc81d1b23868bdc4/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 82184364302581,
+     "name": "Grunge Y2K Plaid Starboy Light Purple Pants",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e72b850d94312b3e87a7f968097b0157/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 90983316013163,
+     "name": "MOG - Beige Denim Pants With Burgundy Phone",
+     "cat": "Shorts",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 3,
+     "price": 65,
+     "created": "2026-11-15",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d3659853945d598e71b39b075c6041a2/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Gothic Cross Turtleneck Top White\"\n- B (motif source): \"Layered Light Grey Hoodie w/ Plaid Vest\"\n- C (extra detail source): \"Grunge Plaid Starboy Light Purple Pants\"\n- D (bottom): \"MOG - Beige Denim Pants With Burgundy Phone\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered, plaid) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (grunge).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Gothic Cross Turtleneck Top White\"\n- B (motif source): \"Layered Light Grey Hoodie w/ Plaid Vest\"\n- C (extra detail source): \"Grunge Plaid Starboy Light Purple Pants\"\n- D (bottom): \"MOG - Beige Denim Pants With Burgundy Phone\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (layered, plaid) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (grunge).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "4924aaf1ea",
+   "board": "boards/2026-12-09/17D152.jpg"
+  },
+  {
+   "id": "9F55FE",
+   "mode": "acak",
+   "tema": "Oversized Layering",
+   "twist": "tambahkan syal atau scarf menempel",
+   "motif": [
+    "graffiti"
+   ],
+   "detail": [
+    "bear"
+   ],
+   "resep": "Jacket ala Senada + motif graffiti + detail bear + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 128914227374994,
+     "name": "Brown tone - Hoodie",
+     "cat": "Jacket",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 14,
+     "price": 70,
+     "created": "2026-06-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-730668ba85d2c93506fe975d94d07d52/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 130780189416559,
+     "name": "Y2K Multicolor Graffiti Baggy Pants",
+     "cat": "Pants",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 116,
+     "price": 75,
+     "created": "2026-07-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7e3031c206baa9ef2636ade54acb3433/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 108155796687478,
+     "name": "FS - Baggy Pants Green Bear",
+     "cat": "Pants",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 11,
+     "price": 75,
+     "created": "2026-06-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-03c29bd5eab38ddfb4b9e2461534c5d0/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 90701552636246,
+     "name": "Vintage Baggy Jeans Cross w Keychain",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-07-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-78efcaf121b26ab7c8544f03d78b3a6e/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Brown tone - Hoodie\"\n- B (motif source): \"Multicolor Graffiti Baggy Pants\"\n- C (extra detail source): \"FS - Baggy Pants Green Bear\"\n- D (bottom): \"Vintage Baggy Jeans Cross w Keychain\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (graffiti) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (bear).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Brown tone - Hoodie\"\n- B (motif source): \"Multicolor Graffiti Baggy Pants\"\n- C (extra detail source): \"FS - Baggy Pants Green Bear\"\n- D (bottom): \"Vintage Baggy Jeans Cross w Keychain\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (graffiti) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (bear).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "91c4815963",
+   "board": "boards/2026-12-09/9F55FE.jpg"
+  },
+  {
+   "id": "004E9D",
+   "mode": "tren",
+   "tema": "Bebas Total",
+   "twist": "buat versi crop pendek",
+   "motif": [
+    "denim",
+    "layered"
+   ],
+   "detail": [
+    "butterfly"
+   ],
+   "resep": "Shirt ala Arcanae + motif denim, layered + detail butterfly + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 123042230178690,
+     "name": "Unicorn Daydream Shirt Vest",
+     "cat": "Shirt",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 18,
+     "price": 65,
+     "created": "2026-11-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2fddb369140e80f375432813c4056cca/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 120805410653507,
+     "name": "Y2k Layered Flannel Denim Black Dark Red Jorts",
+     "cat": "Shorts",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-12-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-90f5101af08fe79de79767ae6d8ab3f5/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 138700833718000,
+     "name": "TOKYO UGC | Cyber Butterfly Glow Baggy Pants",
+     "cat": "Pants",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 53,
+     "price": 350,
+     "created": "2026-09-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-42f5af3574382e3314793909ab317178/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 95190125438351,
+     "name": "Pink Glowing Emissive Baggy Pants w/Shoes",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 33,
+     "price": 350,
+     "created": "2026-10-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-093cfc5bcd4597d85b899a0b22a2159a/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Unicorn Daydream Shirt Vest\"\n- B (motif source): \"Layered Flannel Denim Black Dark Red Jorts\"\n- C (extra detail source): \"TOKYO | Cyber Butterfly Glow Baggy Pants\"\n- D (bottom): \"Pink Glowing Emissive Baggy Pants w/Shoes\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim, layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (butterfly).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Unicorn Daydream Shirt Vest\"\n- B (motif source): \"Layered Flannel Denim Black Dark Red Jorts\"\n- C (extra detail source): \"TOKYO | Cyber Butterfly Glow Baggy Pants\"\n- D (bottom): \"Pink Glowing Emissive Baggy Pants w/Shoes\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim, layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (butterfly).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "4932e1e0b0",
+   "board": "boards/2026-12-09/004E9D.jpg"
+  },
+  {
+   "id": "4F50FC",
+   "mode": "acak",
+   "tema": "Military Camo",
+   "twist": "tambahkan aksesori tas selempang kecil",
+   "motif": [
+    "distressed"
+   ],
+   "detail": [
+    "leopard"
+   ],
+   "resep": "Jacket ala DRlPSTAR + motif distressed + detail leopard + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 107077926113288,
+     "name": "Black Posed Cash Bag Hoodie",
+     "cat": "Jacket",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 3,
+     "price": 70,
+     "created": "2026-06-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-68fa6dd5c697ba58a86d11749cfec8e7/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 123224424889595,
+     "name": "y2k Distressed Backpack (Pink)",
+     "cat": "Back Accessories",
+     "store": "HAT Heroes",
+     "store_id": 33355853,
+     "fav": 1,
+     "price": 140,
+     "created": "2026-10-23",
+     "thumb": "https://tr.rbxcdn.com/180DAY-287e8aeffd69c5b87b4a5028411993fd/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 138946281838328,
+     "name": "Juicy Leopard Tracksuit Outfit (Black)",
+     "cat": "Bodysuit",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 37,
+     "price": 120,
+     "created": "2025-11-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8494aa2b8062af2b536b49837003f00c/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 97616262663061,
+     "name": "Formal Smart Businessman Dress Suit Pants Brown",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 19,
+     "price": 75,
+     "created": "2026-07-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-abb76a0e57395035e2566cd46b2b1206/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Black Posed Cash Bag Hoodie\"\n- B (motif source): \"Distressed Backpack (Pink)\"\n- C (extra detail source): \"Juicy Leopard Tracksuit Outfit (Black)\"\n- D (bottom): \"Formal Smart Businessman Dress Suit Pants Brown\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (distressed) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (leopard).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Black Posed Cash Bag Hoodie\"\n- B (motif source): \"Distressed Backpack (Pink)\"\n- C (extra detail source): \"Juicy Leopard Tracksuit Outfit (Black)\"\n- D (bottom): \"Formal Smart Businessman Dress Suit Pants Brown\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (distressed) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (leopard).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "1d8e9e8cd1",
+   "board": "boards/2026-12-09/4F50FC.jpg"
+  },
+  {
+   "id": "F6DE2F",
+   "mode": "kejutan",
+   "tema": "Gothic Dark",
+   "twist": "tambahkan potongan robek berbentuk geometris",
+   "motif": [
+    "butterfly",
+    "layered"
+   ],
+   "detail": [
+    "bat",
+    "skeleton"
+   ],
+   "resep": "Jacket ala SVDDENLY + motif butterfly, layered + detail bat, skeleton + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 121875207300425,
+     "name": "Half Raised Vintage Hoodie White/Black",
+     "cat": "Jacket",
+     "store": "SVDDENLY",
+     "store_id": 34001580,
+     "fav": 6,
+     "price": 70,
+     "created": "2026-10-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cb4cda8c3a772de5f702dff17d9a35e5/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 89398846884545,
+     "name": "GOLD Clover Y2K Layered Butterfly Necklace ",
+     "cat": "Neck Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-11-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4e11a24edfb79074f1de59ac58fb4607/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 112863236808036,
+     "name": "Bat Wing Skeleton Hoodie Black",
+     "cat": "Sweater",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-10-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7d405ecbf1515e0611a39ecaad6f8f29/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 121220560367182,
+     "name": "MOG - Open Zipper Yellow Orange Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 11,
+     "price": 75,
+     "created": "2026-08-04",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6afddbb24a95eadc10b6e897d5a79931/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Half Raised Vintage Hoodie White/Black\"\n- B (motif source): \"GOLD Clover Layered Butterfly Necklace\"\n- C (extra detail source): \"Bat Wing Skeleton Hoodie Black\"\n- D (bottom): \"MOG - Open Zipper Yellow Orange Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (butterfly, layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (bat, skeleton).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Half Raised Vintage Hoodie White/Black\"\n- B (motif source): \"GOLD Clover Layered Butterfly Necklace\"\n- C (extra detail source): \"Bat Wing Skeleton Hoodie Black\"\n- D (bottom): \"MOG - Open Zipper Yellow Orange Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (butterfly, layered) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (bat, skeleton).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "53895eab30",
+   "board": "boards/2026-12-09/F6DE2F.jpg"
+  },
+  {
+   "id": "2E4E00",
+   "mode": "acak",
+   "tema": "Halloween Spooky",
+   "twist": "ganti bahan utama menjadi rajut chunky",
+   "motif": [
+    "studded"
+   ],
+   "detail": [
+    "layered"
+   ],
+   "resep": "Shirt ala FSTOR3 + motif studded + detail layered + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 119351179190619,
+     "name": "FS - Longsleeve Gray Black",
+     "cat": "Shirt",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 16,
+     "price": 65,
+     "created": "2026-06-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-eb6abfc8a35cb92c32ce123b37a40574/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 122627854886201,
+     "name": "Ears Clover Studded Piercing Earrings Set ",
+     "cat": "Face Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-11-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-83d980a907cfa04f4b292f89e4f191ea/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 111691145370950,
+     "name": "Emo K-Fashion Layered Baggy Dark Red White Jeans",
+     "cat": "Pants",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-10241cdf91939ddb092ae35753f9f922/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 83695896831992,
+     "name": "MOG - Open Zipper Black and White Stripe Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 17,
+     "price": 75,
+     "created": "2026-08-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-84cecc1c2aca2551cbce3e24e163a348/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"FS - Longsleeve Gray Black\"\n- B (motif source): \"Ears Clover Studded Piercing Earrings Set\"\n- C (extra detail source): \"Emo K-Fashion Layered Baggy Dark Red White Jeans\"\n- D (bottom): \"MOG - Open Zipper Black and White Stripe Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (studded) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (layered).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"FS - Longsleeve Gray Black\"\n- B (motif source): \"Ears Clover Studded Piercing Earrings Set\"\n- C (extra detail source): \"Emo K-Fashion Layered Baggy Dark Red White Jeans\"\n- D (bottom): \"MOG - Open Zipper Black and White Stripe Pants\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (studded) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (layered).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "7855dea76a",
+   "board": "boards/2026-12-09/2E4E00.jpg"
+  },
+  {
+   "id": "EF3825",
+   "mode": "acak",
+   "tema": "Ocean Deep",
+   "twist": "tambahkan duri (spikes) kecil",
+   "motif": [
+    "leopard"
+   ],
+   "detail": [
+    "fur"
+   ],
+   "resep": "Sweater ala CSTAR! + motif leopard + detail fur + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 132070673676207,
+     "name": "Cozy Oversized Halloween White Black Arm Warmers",
+     "cat": "Sweater",
+     "store": "CSTAR!",
+     "store_id": 35982519,
+     "fav": 2,
+     "price": 70,
+     "created": "2026-10-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d9ebfe053ee4800e9344b4226bce458d/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 78677956640477,
+     "name": "NOX – MIDNIGHT LEOPARD SHIRT",
+     "cat": "Shirt",
+     "store": "NOX Society",
+     "store_id": 732357839,
+     "fav": 41,
+     "price": 65,
+     "created": "2026-08-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4bd98e98c506f881296f77dcb983c9c7/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 110728246217647,
+     "name": "4.0 Shiny NYC Cleezy Fur Vest",
+     "cat": "Front Accessories",
+     "store": "Round 2 NYC",
+     "store_id": 7498332,
+     "fav": 59,
+     "price": 55,
+     "created": "2025-09-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e366bdc8d3b0398a0d2185beb9ee9180/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 129019448213312,
+     "name": "Voidcore Designer Jeans Purple",
+     "cat": "Pants",
+     "store": "Dillon's Outlet",
+     "store_id": 788894785,
+     "fav": 0,
+     "price": 75,
+     "created": "2026-11-18",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6bea533584387c1b1bf78fc3c9b6f2e2/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Cozy Oversized Halloween White Black Arm Warmers\"\n- B (motif source): \"NOX – MIDNIGHT LEOPARD SHIRT\"\n- C (extra detail source): \"4.0 Shiny NYC Cleezy Fur Vest\"\n- D (bottom): \"Voidcore Designer Jeans Purple\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (leopard) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (fur).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Cozy Oversized Halloween White Black Arm Warmers\"\n- B (motif source): \"NOX – MIDNIGHT LEOPARD SHIRT\"\n- C (extra detail source): \"4.0 Shiny NYC Cleezy Fur Vest\"\n- D (bottom): \"Voidcore Designer Jeans Purple\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (leopard) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (fur).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "c956a50691",
+   "board": "boards/2026-12-09/EF3825.jpg"
+  },
+  {
+   "id": "40FC49",
+   "mode": "kejutan",
+   "tema": "Y2K Kalcer",
+   "twist": "tambahkan hood dengan bentuk unik",
+   "motif": [
+    "denim"
+   ],
+   "detail": [
+    "chain",
+    "leather"
+   ],
+   "resep": "Jacket ala MetaMuse Zoo + motif denim + detail chain, leather + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 84887226057017,
+     "name": "Y2K Devil Horned Hoodie Purple[MAX]",
+     "cat": "Jacket",
+     "store": "MetaMuse Zoo",
+     "store_id": 760634493,
+     "fav": 12,
+     "price": 70,
+     "created": "2026-09-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2047eb9e7c951fcec3f676a8b1641512/420/420/JacketAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 140699755723759,
+     "name": "Purple Sagging Baggy Denim Shorts w/ Boots",
+     "cat": "Shorts",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 2,
+     "price": 65,
+     "created": "2026-09-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6a9a67d9ea0b6235dce8d0986b3f4294/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 112957738751233,
+     "name": "Y2K Leather Dark Grey Chain Crop Top",
+     "cat": "T-Shirt",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 13,
+     "price": 70,
+     "created": "2026-07-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b697fb9bb46cfa7a97048ce642bf5cd4/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 105355857757452,
+     "name": "Stitch Short Pants Orange",
+     "cat": "Shorts",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 47,
+     "price": 65,
+     "created": "2026-07-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-76695073a5b30bc4e1a5e7226ac9c4cf/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Devil Horned Hoodie Purple[MAX]\"\n- B (motif source): \"Purple Sagging Baggy Denim Shorts w/ Boots\"\n- C (extra detail source): \"Leather Dark Grey Chain Crop Top\"\n- D (bottom): \"Stitch Short Pants Orange\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (chain, leather).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Devil Horned Hoodie Purple[MAX]\"\n- B (motif source): \"Purple Sagging Baggy Denim Shorts w/ Boots\"\n- C (extra detail source): \"Leather Dark Grey Chain Crop Top\"\n- D (bottom): \"Stitch Short Pants Orange\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (chain, leather).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "b50204db2e",
+   "board": "boards/2026-12-09/40FC49.jpg"
+  },
+  {
+   "id": "5F1664",
+   "mode": "tren",
+   "tema": "Skeleton Bone",
+   "twist": "tambahkan lonceng kecil",
+   "motif": [
+    "denim",
+    "mask"
+   ],
+   "detail": [
+    "army"
+   ],
+   "resep": "Sweater ala ORNA KUY + motif denim, mask + detail army + Dresses & Skirts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 134237618327574,
+     "name": "ORNA | Purple Skeleton Bone Hoodie Horns Y2K UGC",
+     "cat": "Sweater",
+     "store": "ORNA KUY",
+     "store_id": 950136185,
+     "fav": 4,
+     "price": 70,
+     "created": "2026-11-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b861c9ca23127739c68829347ea0ab37/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 87921176054907,
+     "name": "MOG - Blue Washed Mask Denim Pants",
+     "cat": "Pants",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 1,
+     "price": 75,
+     "created": "2026-10-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-756165c5a40c678b186da08a8d601146/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 77643265864169,
+     "name": "Blue Army Style - Jeans",
+     "cat": "Pants",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 13,
+     "price": 75,
+     "created": "2026-04-14",
+     "thumb": "https://tr.rbxcdn.com/180DAY-399304545690685030bbb8d3f5381974/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 106917323487032,
+     "name": "Silk Draping Chained Summer Pink Floral Skirt",
+     "cat": "Dresses & Skirts",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-05-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-aa2213afaf4117f53b596fc17ddca0f4/420/420/DressSkirtAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"ORNA | Purple Skeleton Bone Hoodie Horns\"\n- B (motif source): \"MOG - Blue Washed Mask Denim Pants\"\n- C (extra detail source): \"Blue Army Style - Jeans\"\n- D (bottom): \"Silk Draping Chained Summer Pink Floral Skirt\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim, mask) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (army).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"ORNA | Purple Skeleton Bone Hoodie Horns\"\n- B (motif source): \"MOG - Blue Washed Mask Denim Pants\"\n- C (extra detail source): \"Blue Army Style - Jeans\"\n- D (bottom): \"Silk Draping Chained Summer Pink Floral Skirt\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim, mask) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (army).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "e70842186e",
+   "board": "boards/2026-12-09/5F1664.jpg"
+  },
+  {
+   "id": "6D8561",
+   "mode": "populer",
+   "tema": "Fantasy Angel & Demon",
+   "twist": "tambahkan strap dan buckle taktis",
+   "motif": [
+    "ripped"
+   ],
+   "detail": [
+    "scarf"
+   ],
+   "resep": "Shirt ala TOKYO UGC* + motif ripped + detail scarf + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 124045943264118,
+     "name": "TOKYO - Chinese Crop Top Green",
+     "cat": "Shirt",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 7,
+     "price": 65,
+     "created": "2026-05-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a7724a55d2af3f81bd69910eb418f61f/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 120868279063111,
+     "name": "Black - Ripped Pants",
+     "cat": "Pants",
+     "store": "Senada",
+     "store_id": 734891301,
+     "fav": 21,
+     "price": 75,
+     "created": "2026-03-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c381de038ca6dc4e2cde3c25c26f8a08/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 104461233756468,
+     "name": "Ribbed Sweater w/ Scarf (Green)",
+     "cat": "Sweater",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 8,
+     "price": 70,
+     "created": "2025-12-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1093c323144e3a1c3bd8465430f4a2da/420/420/SweaterAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 131915698986034,
+     "name": "Cute Maid Layered Y2K Kpop Skirt Joggers Grey",
+     "cat": "Pants",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 12,
+     "price": 75,
+     "created": "2026-07-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-61690db4e1c7e905170f77aabfc965f4/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"TOKYO - Chinese Crop Top Green\"\n- B (motif source): \"Black - Ripped Pants\"\n- C (extra detail source): \"Ribbed Sweater w/ Scarf (Green)\"\n- D (bottom): \"Cute Maid Layered Kpop Skirt Joggers Grey\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (ripped) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (scarf).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"TOKYO - Chinese Crop Top Green\"\n- B (motif source): \"Black - Ripped Pants\"\n- C (extra detail source): \"Ribbed Sweater w/ Scarf (Green)\"\n- D (bottom): \"Cute Maid Layered Kpop Skirt Joggers Grey\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (ripped) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (scarf).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "ebce7743f8",
+   "board": "boards/2026-12-09/6D8561.jpg"
+  },
+  {
+   "id": "6157D2",
+   "mode": "populer",
+   "tema": "Soft Girl Cute",
+   "twist": "tambahkan patch bordir kecil",
+   "motif": [
+    "cargo"
+   ],
+   "detail": [
+    "flame",
+    "layered"
+   ],
+   "resep": "Shirt ala FSTOR3 + motif cargo + detail flame, layered + Shorts",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 74148343890123,
+     "name": "FS - Blackout Radio Croptop",
+     "cat": "Shirt",
+     "store": "FSTOR3",
+     "store_id": 171414150,
+     "fav": 44,
+     "price": 65,
+     "created": "2026-09-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6e68d7a803290ef0451968bc244b18ff/420/420/ShirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 131807723296745,
+     "name": "Christmas Cargo Shorts - White",
+     "cat": "Shorts",
+     "store": "TOKYO UGC*",
+     "store_id": 314176217,
+     "fav": 1,
+     "price": 65,
+     "created": "2026-11-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-76db7454a8fe04411bdf0a817ca64a3a/420/420/ShortsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 122304562352475,
+     "name": "Flame Emmisive Pants Layered Glow",
+     "cat": "Pants",
+     "store": "Arcanae",
+     "store_id": 929649217,
+     "fav": 48,
+     "price": 350,
+     "created": "2026-09-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c1b0608bc0dd44697a69bb3a3e7ab600/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 118968760870624,
+     "name": "MOG - Pink Washed Denim Pants With Burgundy Phone",
+     "cat": "Shorts",
+     "store": "MOG Ent",
+     "store_id": 568271548,
+     "fav": 2,
+     "price": 65,
+     "created": "2026-11-15",
+     "thumb": "https://tr.rbxcdn.com/180DAY-43b38cf612ca2e589041a7287e4fcc6d/420/420/ShortsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"FS - Blackout Radio Croptop\"\n- B (motif source): \"Christmas Cargo Shorts - White\"\n- C (extra detail source): \"Flame Emmisive Pants Layered Glow\"\n- D (bottom): \"MOG - Pink Washed Denim Pants With Burgundy Phone\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cargo) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (flame, layered).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"FS - Blackout Radio Croptop\"\n- B (motif source): \"Christmas Cargo Shorts - White\"\n- C (extra detail source): \"Flame Emmisive Pants Layered Glow\"\n- D (bottom): \"MOG - Pink Washed Denim Pants With Burgundy Phone\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (cargo) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (flame, layered).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "5ec9c1dcb1",
+   "board": "boards/2026-12-09/6157D2.jpg"
+  },
+  {
+   "id": "49AAEE",
+   "mode": "populer",
+   "tema": "Winter Furry",
+   "twist": "tambahkan layer kemeja di dalam",
+   "motif": [
+    "denim"
+   ],
+   "detail": [
+    "dragon"
+   ],
+   "resep": "T-Shirt ala Ezy's UGC + motif denim + detail dragon + Pants",
+   "bahan": [
+    {
+     "peran": "A · Siluet atasan",
+     "id": 131036088497441,
+     "name": "Varsity Jersey W/ Y2K Jesus piece (Pink)",
+     "cat": "T-Shirt",
+     "store": "Ezy's UGC",
+     "store_id": 35610153,
+     "fav": 3132,
+     "price": 70,
+     "created": "2025-08-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1ea925e6b2e25aef9f354559c1d50c11/420/420/TshirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Motif/detail",
+     "id": 75703598230234,
+     "name": "Denim Skirt Buckled Leg Warmers Boots (Dark Denim)",
+     "cat": "Dresses & Skirts",
+     "store": "JON.",
+     "store_id": 34556951,
+     "fav": 48,
+     "price": 65,
+     "created": "2026-06-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0b198964957f4a5cee5c470bf405126f/420/420/DressSkirtAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Detail tambahan",
+     "id": 124445332755664,
+     "name": "SOLUX - 🌟 EMISSIVE 🌟YELLOW DRAGON GLOW ",
+     "cat": "Pants",
+     "store": "SOLUX Ent",
+     "store_id": 471954049,
+     "fav": 540,
+     "price": 350,
+     "created": "2026-09-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-03e489d2b1b017d64a261e03a317d11b/420/420/PantsAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Bawahan",
+     "id": 122427868627340,
+     "name": "Black Goth Baggy Shorts w/ Rick Owens Sneakers",
+     "cat": "Pants",
+     "store": "DRlPSTAR",
+     "store_id": 959881410,
+     "fav": 15,
+     "price": 75,
+     "created": "2026-08-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7cb411ba0947a5a69931762208d1f376/420/420/PantsAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Varsity Jersey W/ Jesus piece (Pink)\"\n- B (motif source): \"Denim Skirt Buckled Leg Warmers Boots (Dark Denim)\"\n- C (extra detail source): \"SOLUX - 🌟 EMISSIVE 🌟YELLOW DRAGON GLOW\"\n- D (bottom): \"Black Goth Baggy Shorts w/ Rick Owens Sneakers\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (dragon).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views.",
+   "prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"Varsity Jersey W/ Jesus piece (Pink)\"\n- B (motif source): \"Denim Skirt Buckled Leg Warmers Boots (Dark Denim)\"\n- C (extra detail source): \"SOLUX - 🌟 EMISSIVE 🌟YELLOW DRAGON GLOW\"\n- D (bottom): \"Black Goth Baggy Shorts w/ Rick Owens Sneakers\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif (denim) onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C (dragon).\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "kombinasi": "a7855414c2",
+   "board": "boards/2026-12-09/49AAEE.jpg"
+  }
+ ]
+}
