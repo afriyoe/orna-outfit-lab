@@ -144,7 +144,7 @@ const AI = { chatgpt: "https://chatgpt.com/", flow: "https://labs.google/fx/tool
 
 // ---- bot ChatGPT (Tampermonkey) : tandai outfit 🤖, hasil otomatis masuk ke kartu ----
 const BOT_URL = 'https://script.google.com/macros/s/AKfycbwul7NhO4aff8OJ9a1FnS6oLpBW13T8JmM3RsYDm2D2iNYfRUk7NMArshS1lzbhWg5TPg/exec';
-const BOT_TXT = { antri: '🤖 Menunggu bot…', proses: '🤖 Bot sedang membuat…', selesai: '🤖 Selesai dibuat bot', gagal: '🤖 Gagal, klik untuk coba lagi' };
+const BOT_TXT = { antri: '🤖 Menunggu bot…', proses: '🤖 Bot sedang membuat…', selesai: '✅ Selesai dibuat bot · 🔁 klik untuk buat ulang', gagal: '🤖 Gagal, klik untuk coba lagi' };
 async function bot(body) {
   let key = ls.get('botkey', '');
   if (!key) { key = (prompt('Kunci bot Outfit Lab:') || '').trim(); if (!key) throw new Error('Kunci kosong'); }
@@ -237,9 +237,14 @@ function card(o, tag) {
     if (!BOT_URL.startsWith('http')) return toast('Bot belum dipasang');
     try {
       if (bb.dataset.s === 'antri') { await bot({ action: 'unmark', id: o.id }); setBot(''); toast('Batal diserahkan ke bot'); return }
-      if (bb.dataset.s === 'selesai' || bb.dataset.s === 'proses') return toast(BOT_TXT[bb.dataset.s]);
-      await bot({ action: 'mark', id: o.id, tanggal: tag, board: new URL(o.board, location.href).href, prompt: fullPrompt(o, el, 'warna') });
-      setBot('antri'); toast('Diserahkan ke bot, tab ChatGPT outfit akan mengerjakan');
+      if (bb.dataset.s === 'proses') return toast(BOT_TXT.proses);
+      if (bb.dataset.s === 'selesai') {
+        if (!confirm(`Buat ulang outfit ${o.id}?\n\nHasil sekarang dihapus dari dashboard (salinan di Drive tetap ada), lalu outfit masuk antrean bot lagi.`)) return;
+        await delRes(key); { const h = hidden(); h.delete(key); ls.set('hiddenRes', [...h]) } has = null; show(null);
+      }
+      const redo = bb.dataset.s === 'selesai';
+      await bot({ action: 'mark', id: o.id, tanggal: tag, board: new URL(o.board, location.href).href, prompt: fullPrompt(o, el, 'warna') + (redo ? `\n\n(buat ulang ${new Date().toLocaleString('id-ID')} — buat variasi yang berbeda dari sebelumnya)` : '') });
+      setBot('antri'); toast(redo ? '🔁 Masuk antrean bot untuk dibuat ulang' : 'Diserahkan ke bot, tab ChatGPT outfit akan mengerjakan');
     } catch (e) { toast('Bot: ' + e.message) }
   };
   let has = null, fetching = false;
@@ -414,7 +419,7 @@ async function loadHasil() {
     el.innerHTML = `<div class="top"><div><div class="oid">${x.id}</div><div class="meta">Batch ${x.tag}</div></div><span class="pill ${x.src === 'bot' ? 'done' : ''}">${x.src === 'bot' ? '🤖 Bot' : '✋ Manual'}</span></div>
       <img class="himg" alt="hasil ${x.id}">
       <div class="row"><a class="btn dlf" style="flex:1">⬇️ Download utuh</a><button class="sp4" style="flex:1">✂️ Pecah 4</button></div>
-      <div class="row"><button class="go2" style="flex:1">👕 Lihat outfit</button><button class="hdel" style="flex:1">🗑️ Hapus</button>${x.src === 'bot' ? '<a class="btn" style="flex:1" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
+      <div class="row"><button class="go2" style="flex:1">👕 Lihat outfit</button><button class="hdel" style="flex:1">🗑️ Hapus</button>${x.src === 'bot' ? '<button class="hredo" style="flex:1">🔁 Buat ulang</button>' : ''}${x.src === 'bot' ? '<a class="btn" style="flex:1" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
       <div class="hsp"></div>`;
     const img = el.querySelector('.himg'), dl = el.querySelector('.dlf');
     let blob = null;
@@ -429,6 +434,19 @@ async function loadHasil() {
       await delRes(x.key); hideRes(x.key); el.remove();
       const n = document.querySelectorAll('#hasilgrid .hcard').length; $('#hcount').textContent = n ? `(${n})` : '';
       toast('Hasil ' + x.id + ' dihapus');
+    };
+    const rb = el.querySelector('.hredo');
+    if (rb) rb.onclick = async () => {
+      if (!confirm(`Buat ulang outfit ${x.id}?\n\nHasil ini dihapus dari dashboard (salinan di Drive tetap ada), lalu outfit masuk antrean bot lagi.`)) return;
+      try {
+        const b = await (await fetch(`data/${x.tag}.json?v=${Date.now()}`)).json();
+        const o = b.outfits.find(q => q.id === x.id); if (!o) return toast('Data outfit ' + x.id + ' tidak ditemukan');
+        const w = $('#wish').value.trim(); let pr = o.prompt; if (w && !pr.includes(w)) pr += `\n\nExtra request: ${w}`; pr += `\n\n(buat ulang ${new Date().toLocaleString('id-ID')} — buat variasi yang berbeda dari sebelumnya)`;
+        await bot({ action: 'mark', id: o.id, tanggal: x.tag, board: new URL(o.board, location.href).href, prompt: pr });
+        await delRes(x.key); BOTS = null; el.remove();
+        const n = document.querySelectorAll('#hasilgrid .hcard').length; $('#hcount').textContent = n ? `(${n})` : '';
+        toast(`🔁 ${x.id} masuk antrean bot lagi`);
+      } catch (e) { toast('Bot: ' + e.message) }
     };
     el.querySelector('.sp4').onclick = async () => { const box = el.querySelector('.hsp'); if (box.innerHTML) { box.innerHTML = ''; return } box.innerHTML = '<p style="color:var(--mute)">Memotong…</p>'; if (!blob) await el._load(); if (blob) splitInto(blob, box, x.id); else box.innerHTML = '' };
     el.querySelector('.go2').onclick = async () => { showView('outfit'); const sel = $('#batch'); if (sel.value !== x.tag && [...sel.options].some(o => o.value === x.tag)) { sel.value = x.tag; await loadBatch(x.tag) } const c = [...document.querySelectorAll('#cards .oid')].find(e => e.textContent === x.id); if (c) c.closest('.card').scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Batch outfit ini sudah tidak ada di daftar') };
