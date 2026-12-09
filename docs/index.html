@@ -138,6 +138,8 @@ const $ = s => document.querySelector(s);
 const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('show'); setTimeout(() => e.classList.remove('show'), 1800); };
 const ls = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
 const MODE = { tren: "🔥 Lagi naik", populer: "❤️ Terpopuler", terbaru: "🆕 Terbaru", acak: "🎲 Acak", kejutan: "✨ Kejutan" };
+const hidden = () => new Set(ls.get('hiddenRes', []));
+const hideRes = k => { const h = hidden(); h.add(k); ls.set('hiddenRes', [...h]) };
 const AI = { chatgpt: "https://chatgpt.com/", flow: "https://labs.google/fx/tools/flow", gemini: "https://gemini.google.com/app" };
 
 // ---- bot ChatGPT (Tampermonkey) : tandai outfit 🤖, hasil otomatis masuk ke kartu ----
@@ -228,7 +230,7 @@ function card(o, tag) {
   el.querySelector('.dl').onclick = async () => { const a = document.createElement('a'); a.href = URL.createObjectURL(await boardBlob(o)); a.download = `papan-${o.id}.jpg`; a.click() };
   const drop = el.querySelector('.drop'), res = el.querySelector('.res'), st = el.querySelector('.st');
   const show = blob => { if (!blob) { res.innerHTML = ''; st.textContent = 'Belum di-generate'; st.className = 'pill todo st'; return } const u = URL.createObjectURL(blob); res.innerHTML = `<img class="full" src="${u}" alt="hasil ${o.id}"><div class="row" style="justify-content:center;margin-top:8px"><a class="btn" download="hasil-${o.id}.png" href="${u}">⬇️ Download gambar utuh</a></div><div class="sp"></div>`; splitInto(blob, res.querySelector('.sp'), o.id); st.textContent = 'Sudah di-generate'; st.className = 'pill done st' };
-  const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); await saveRes(key, blob); has = blob; show(blob); toast('Hasil disimpan') };
+  const take = async blob => { if (!blob || !blob.type.startsWith('image/')) return toast('Itu bukan gambar'); { const h = hidden(); h.delete(key); ls.set('hiddenRes', [...h]) } await saveRes(key, blob); has = blob; show(blob); toast('Hasil disimpan') };
   const bb = el.querySelector('.botb');
   const setBot = s => { bb.dataset.s = s || ''; bb.textContent = s ? BOT_TXT[s] || s : '🤖 Serahkan ke bot ChatGPT'; bb.classList.toggle('on', !!s) };
   bb.onclick = async () => {
@@ -244,7 +246,7 @@ function card(o, tag) {
   const sync = async () => {
     const it = (await botList())[String(o.id)]; if (!it) { if (bb.dataset.s === 'antri') setBot(''); return }
     setBot(it.status);
-    if (it.status === 'selesai' && !has && !fetching) {
+    if (it.status === 'selesai' && !has && !fetching && !hidden().has(key)) {
       fetching = true;
       try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl); has = bl; show(bl); toast('🤖 Hasil bot masuk: ' + o.id) } catch {}
       fetching = false;
@@ -257,7 +259,7 @@ function card(o, tag) {
   getRes(key).then(b => { has = b; show(b); sync() });
   dropZone(drop, take);
   el.querySelector('.rpaste').onclick = async () => take(await clipImage());
-  el.querySelector('.rclear').onclick = async () => { await delRes(key); show(null); toast('Hasil dihapus') };
+  el.querySelector('.rclear').onclick = async () => { await delRes(key); hideRes(key); show(null); toast('Hasil dihapus') };
   return el;
 }
 
@@ -390,6 +392,8 @@ async function loadHasil() {
   const map = new Map();
   for (const k of await allRes()) { const [tag, id] = String(k).split('/'); if (id) map.set(k, { key: k, tag, id, src: botIds.has(id) ? 'bot' : 'manual', t: tag }) }
   for (const i of done) { const k = `${i.tanggal}/${i.id}`; if (!map.has(k)) map.set(k, { key: k, tag: i.tanggal, id: String(i.id), src: 'bot', t: i.updated || i.tanggal, remote: true }) ; else map.get(k).t = i.updated || map.get(k).t }
+  const hid = hidden();
+  for (const k of [...map.keys()]) if (hid.has(k)) map.delete(k);
   let list = [...map.values()].sort((a, b) => String(b.t).localeCompare(String(a.t)));
   $('#hcount').textContent = list.length ? `(${list.length})` : '';
   if (f) list = list.filter(x => x.src === f);
@@ -406,7 +410,7 @@ async function loadHasil() {
     el.innerHTML = `<div class="top"><div><div class="oid">${x.id}</div><div class="meta">Batch ${x.tag}</div></div><span class="pill ${x.src === 'bot' ? 'done' : ''}">${x.src === 'bot' ? '🤖 Bot' : '✋ Manual'}</span></div>
       <img class="himg" alt="hasil ${x.id}">
       <div class="row"><a class="btn dlf" style="flex:1">⬇️ Download utuh</a><button class="sp4" style="flex:1">✂️ Pecah 4</button></div>
-      <div class="row"><button class="go2" style="flex:1">👕 Lihat outfit</button>${x.src === 'bot' ? '<a class="btn" style="flex:1" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
+      <div class="row"><button class="go2" style="flex:1">👕 Lihat outfit</button><button class="hdel" style="flex:1">🗑️ Hapus</button>${x.src === 'bot' ? '<a class="btn" style="flex:1" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
       <div class="hsp"></div>`;
     const img = el.querySelector('.himg'), dl = el.querySelector('.dlf');
     let blob = null;
@@ -415,6 +419,12 @@ async function loadHasil() {
       if (!blob && x.remote) { try { const j = await bot({ action: 'img', id: x.id }); blob = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(x.key, blob) } catch { img.alt = 'Gagal memuat dari bot'; return } }
       if (!blob) return;
       const u = URL.createObjectURL(blob); img.src = u; dl.href = u; dl.download = `hasil-${x.id}.png`;
+    };
+    el.querySelector('.hdel').onclick = async () => {
+      if (!confirm(`Hapus hasil ${x.id} dari dashboard di browser ini?` + (x.src === 'bot' ? '\n\nSalinan di folder Drive "ORNA Outfit Lab - Hasil AI" tidak ikut terhapus.' : ''))) return;
+      await delRes(x.key); hideRes(x.key); el.remove();
+      const n = document.querySelectorAll('#hasilgrid .hcard').length; $('#hcount').textContent = n ? `(${n})` : '';
+      toast('Hasil ' + x.id + ' dihapus');
     };
     el.querySelector('.sp4').onclick = async () => { const box = el.querySelector('.hsp'); if (box.innerHTML) { box.innerHTML = ''; return } box.innerHTML = '<p style="color:var(--mute)">Memotong…</p>'; if (!blob) await el._load(); if (blob) splitInto(blob, box, x.id); else box.innerHTML = '' };
     el.querySelector('.go2').onclick = async () => { showView('outfit'); const sel = $('#batch'); if (sel.value !== x.tag && [...sel.options].some(o => o.value === x.tag)) { sel.value = x.tag; await loadBatch(x.tag) } const c = [...document.querySelectorAll('#cards .oid')].find(e => e.textContent === x.id); if (c) c.closest('.card').scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Batch outfit ini sudah tidak ada di daftar') };
