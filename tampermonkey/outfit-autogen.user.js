@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ORNA Outfit Lab - Auto Generate (ChatGPT)
 // @namespace    ornakuy
-// @version      1.1.0
+// @version      1.1.1
 // @description  Kerjakan outfit yang ditandai 🤖 di dashboard Outfit Lab: kirim papan + prompt warna ke ChatGPT, lalu simpan hasilnya ke Drive "ORNA Outfit Lab - Hasil AI". Hanya jalan di tab yang dibuka lewat chatgpt.com/?orna=outfit (terpisah dari tab poster).
 // @match        https://chatgpt.com/*
 // @grant        GM_xmlhttpRequest
@@ -65,7 +65,11 @@
   // supaya ChatGPT tidak meniru gaya hasil sebelumnya (hasil jadi seragam).
   // Kalau temporary chat gagal 2x berturut-turut, otomatis pindah ke chat baru biasa.
   function freshChatUrl() {
-    return (S.get('tempFail', 0) || 0) >= 2 ? 'https://chatgpt.com/' : 'https://chatgpt.com/?temporary-chat=true';
+    const n = S.get('tempFail', 0) || 0, since = S.get('tempOffAt', 0) || 0;
+    if (n >= 2 && !since) S.set('tempOffAt', Date.now());
+    if (n >= 2 && Date.now() - (since || Date.now()) < 24 * 3600e3) return 'https://chatgpt.com/';   // temporary chat tidak bisa: pakai chat biasa 24 jam
+    if (n >= 2) { S.set('tempFail', 0); S.set('tempOffAt', 0); }                                      // coba temporary chat lagi setelah 24 jam
+    return 'https://chatgpt.com/?temporary-chat=true';
   }
   // ---------- ChatGPT ----------
   const btn = re => [...document.querySelectorAll('button')].find(b => re.test(b.getAttribute('aria-label') || ''));
@@ -124,7 +128,7 @@
     log(`${s.id}: upload ke Drive…`);
     await api({ action: 'upload', id: s.id, mime: b.type || 'image/png', data });
     S.set('ok', (S.get('ok', 0) || 0) + 1);
-    S.set('tempFail', 0);
+    if (/temporary-chat/.test(location.search)) S.set('tempFail', 0);   // reset hanya kalau temporary chat terbukti jalan
     log(`✓ ${s.id} tersimpan di Drive`);
   }
 
