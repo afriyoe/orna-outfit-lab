@@ -167,7 +167,11 @@ def main():
             motif_count[m] = motif_count.get(m, 0) + 1
         cm = [m for m in C["motifs"] if m not in A["motifs"] and m not in bm][:2]
         prompt, prompt_mesh = "", ""  # diisi setelah dict outfit lengkap (lihat bawah)
-        oid = hashlib.md5(f"{TODAY}{salt}{combo}".encode()).hexdigest()[:6].upper()
+        # ID harus selalu dibaca Google Sheets sebagai teks: wajib ada huruf A-D/F
+        # (contoh buruk: "6507E7" -> angka 6,5e10, "030263" -> 30263)
+        oid, k = "", 0
+        while not re.search(r"[A-DF]", oid):
+            oid = hashlib.md5(f"{TODAY}{salt}{combo}{k or ''}".encode()).hexdigest()[:6].upper(); k += 1
         outfits.append({
             "id": oid, "mode": mode,
             "tema": theme["nama"], "twist": twist, "motif": bm, "detail": cm,

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ORNA Outfit Lab - Auto Generate (ChatGPT)
 // @namespace    ornakuy
-// @version      1.1.1
+// @version      1.2.0
 // @description  Kerjakan outfit yang ditandai 🤖 di dashboard Outfit Lab: kirim papan + prompt warna ke ChatGPT, lalu simpan hasilnya ke Drive "ORNA Outfit Lab - Hasil AI". Hanya jalan di tab yang dibuka lewat chatgpt.com/?orna=outfit (terpisah dari tab poster).
 // @match        https://chatgpt.com/*
 // @grant        GM_xmlhttpRequest
@@ -128,6 +128,7 @@
     log(`${s.id}: upload ke Drive…`);
     await api({ action: 'upload', id: s.id, mime: b.type || 'image/png', data });
     S.set('ok', (S.get('ok', 0) || 0) + 1);
+    { const d = S.get('done', {}) || {}; d[String(s.id)] = Date.now(); for (const k in d) if (Date.now() - d[k] > 48 * 3600e3) delete d[k]; S.set('done', d); }
     if (/temporary-chat/.test(location.search)) S.set('tempFail', 0);   // reset hanya kalau temporary chat terbukti jalan
     log(`✓ ${s.id} tersimpan di Drive`);
   }
@@ -151,7 +152,8 @@
       const pause = S.get('pauseUntil', 0);
       if (pause > Date.now() && !force) { log(`Jeda (batas ChatGPT) sampai ${new Date(pause).toLocaleTimeString()}`); return; }
       log('Cek outfit yang ditandai…');
-      const q = (await api({ action: 'list', full: true })).items.filter(r => r.status === 'antri' || (r.status === 'proses' && Date.now() - new Date(r.updated) > 30 * 60000));
+      const q = (await api({ action: 'list', full: true })).items.filter(r => r.status === 'antri' || (r.status === 'proses' && Date.now() - new Date(r.updated) > 30 * 60000))
+        .filter(r => { const t = (S.get('done', {}) || {})[String(r.id)]; if (t && Date.now() - t < 24 * 3600e3) { api({ action: 'unmark', id: r.id }).catch(() => {}); return false } return true });   // pengaman: outfit yang sudah dibuat tidak diulang
       if (!q.length) { log(`Tidak ada outfit ditandai. ✓ ${S.get('ok', 0)} outfit dibuat sejak dipasang.\nCek lagi ${new Date(Date.now() + IDLE_CHECK).toLocaleTimeString()}`); return; }
       const it = q[0];
       log(`${q.length} outfit menunggu. Mulai ${it.id}…`);
