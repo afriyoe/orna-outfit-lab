@@ -246,6 +246,7 @@ function card(o, tag) {
   const sync = async () => {
     const it = (await botList())[String(o.id)]; if (!it) { if (bb.dataset.s === 'antri') setBot(''); return }
     setBot(it.status);
+    if (it.status === 'gagal') { const why = it.error || it.err || it.message || it.note || ''; bb.title = why; if (why) bb.textContent = '🤖 Gagal: ' + String(why).slice(0, 80) + ' (klik coba lagi)' }
     if (it.status === 'selesai' && !has && !fetching && !hidden().has(key)) {
       fetching = true;
       try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl); has = bl; show(bl); toast('🤖 Hasil bot masuk: ' + o.id) } catch {}
