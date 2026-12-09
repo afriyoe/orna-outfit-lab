@@ -160,6 +160,16 @@
       ]
     },
     {
+      "nama": "Techwear Taktis",
+      "kata": [
+        "techwear",
+        "strap",
+        "cargo",
+        "buckle",
+        "armor"
+      ]
+    },
+    {
       "nama": "Y2K Kalcer",
       "kata": [
         "y2k",
@@ -287,6 +297,15 @@
       "kata": []
     },
     {
+      "nama": "Cyber Mecha",
+      "kata": [
+        "armor",
+        "techwear",
+        "mecha",
+        "plate"
+      ]
+    },
+    {
       "nama": "Oversized Layering",
       "kata": [
         "layered",
@@ -321,6 +340,6 @@
     "tambahkan kerah atau hood berbulu",
     "tambahkan potongan robek berbentuk geometris"
   ],
-  "template_prompt_mesh": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"{A}\"\n- B (motif source): \"{B}\"\n- C (extra detail source): \"{C}\"\n- D (bottom): \"{D}\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif{b_motif} onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C{c_detail}.\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Ignore all colors: render the whole outfit in one plain matte light grey material (untextured 3D mesh / clay look, about #D6D6D6). No colors, prints, logos or textures — express the motif and details only as sculpted 3D geometry (raised/embossed shapes, seams, folds).\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n{keinginan}\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
-  "template_prompt_warna": "Look at the attached reference board with 4 tiles: A, B, C, D. These are real Roblox UGC items from different stores:\n- A (top): \"{A}\"\n- B (motif source): \"{B}\"\n- C (extra detail source): \"{C}\"\n- D (bottom): \"{D}\"\n\nCreate ONE outfit (top + bottom) that looks like it belongs in the same store as these references — close to them, not a generic new design:\n1. The top MUST be the same kind of garment as A (judge from tile A and its name) with the same cut, length, layering and fit. Do not change it into another garment type.\n2. Add B's motif{b_motif} onto the top in a similar style and scale as on B.\n3. Add one small detail taken from C{c_detail}.\n4. The bottom MUST be the same kind of garment as D (judge from tile D and its name) with the same cut, length and silhouette.\n5. Colors: use the real colors of A as the main color and B/D as accents, matching the reference tiles. Do not invent a new palette.\n6. Avoid the generic dark cyberpunk / techwear / black-and-purple look, glowing lines, fur hoods, chains or straps unless they are clearly visible in the references.\n{keinginan}\n\nRender as a 3D product sheet: clothing only, no body, 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft light-grey studio background with a subtle floor reflection (keep the background neutral so it does not tint the clothes), small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, realistic fabric texture, consistent design across all four views."
+  "template_prompt_mesh": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: {tema}. Twist: {twist}.{keinginan}\n\nIMPORTANT - untextured mesh look: render the whole outfit in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Ignore the colors of the references. Express every detail (seams, folds, straps, buckles, fur clumps, rips, motifs) only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+  "template_prompt_warna": "Look at the attached reference board (tiles A, B, C, D). Design ONE brand-new original Roblox UGC outfit (NOT a copy of any reference) that combines: the top silhouette of A, the motif/detail language of B, an extra detail element from C, and the bottom of D. Theme: {tema}. Twist: {twist}.{keinginan}\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal hardware) and fine embroidery or print details where they fit.\n\nRender as a 3D product sheet: clothing only, no body, shown in a 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views."
 }

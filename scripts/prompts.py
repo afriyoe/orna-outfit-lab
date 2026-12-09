@@ -17,6 +17,7 @@ def build(S, o, wish=""):
         b_motif=f" ({', '.join(motif)})" if motif else "",
         c_detail=f" ({', '.join(detail)})" if detail else "",
         twist=o.get("twist", ""),
+        tema=o.get("tema", ""),
         keinginan=f" Special request from the designer: {wish}." if wish else "",
     )
     return S["template_prompt_warna"].format(**f), S["template_prompt_mesh"].format(**f)
