@@ -70,6 +70,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 .tab.on{background:#e8e6ef;color:#111;font-weight:700;border-color:transparent}
 #hcount{font-size:12px;opacity:.7}
 .hcard .himg{display:block;width:100%;max-height:340px;object-fit:contain;background:#e9e5f5;border-radius:14px;min-height:180px}
+.hbtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hbtns>*{white-space:nowrap}
 .hcard .hsp .split{grid-template-columns:1fr 1fr}
 .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#111;padding:10px 18px;border-radius:12px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:9}
 .toast.show{opacity:1}
@@ -81,7 +82,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 <header>
   <h1>ORNA <b>Outfit Lab</b></h1>
   <div class="sub" id="info">Memuat…</div>
-  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button><button id="botstop">⏹️ Batalkan antrean bot</button></nav>
+  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button><button id="botstop">⏹️ Batalkan antrean bot</button><button id="newbatch" class="pink">🎲 Racik batch baru</button></nav>
 </header>
 <main>
   <section id="hasilview" hidden>
@@ -396,8 +397,8 @@ async function loadHasil() {
   const done = Object.values(bots).filter(i => i.status === 'selesai');
   const botIds = new Set(done.map(i => String(i.id)));
   const map = new Map();
-  for (const k of await allRes()) { const [tag, id] = String(k).split('/'); if (id) map.set(k, { key: k, tag, id, src: botIds.has(id) ? 'bot' : 'manual', t: tag }) }
-  const normTag = t => { if (/^\d{4}-\d{2}-\d{2}/.test(String(t))) return String(t); const d = new Date(t); return isNaN(d) ? String(t) : `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` };
+  const normTag = t => { if (/^\d{4}-\d{2}-\d{2}(-[\w]+)?$/.test(String(t))) return String(t); const d = new Date(t); return isNaN(d) ? String(t) : `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` };
+  for (const k of await allRes()) { const kk = String(k), cut = kk.lastIndexOf('/'), tag = normTag(kk.slice(0, cut)), id = kk.slice(cut + 1); if (id) map.set(k, { key: k, tag, id, src: botIds.has(id) ? 'bot' : 'manual', t: tag }) }
   for (const i of done) { if (!/^[0-9A-F]{6}$/.test(String(i.id))) continue; const k = `${normTag(i.tanggal)}/${i.id}`; if (!map.has(k)) map.set(k, { key: k, tag: i.tanggal, id: String(i.id), src: 'bot', t: i.updated || i.tanggal, remote: true }) ; else map.get(k).t = i.updated || map.get(k).t }
   // satu kartu per ID outfit (gabungkan salinan dengan tanggal berbeda format)
   { const seen = new Map(); for (const [k, x] of map) { const prev = seen.get(x.id); if (!prev) seen.set(x.id, k); else { if (!prev.match(/^\d{4}-/) && k.match(/^\d{4}-/)) { map.delete(prev); seen.set(x.id, k) } else map.delete(k) } } }
@@ -419,7 +420,7 @@ async function loadHasil() {
     el.innerHTML = `<div class="top"><div><div class="oid">${x.id}</div><div class="meta">Batch ${x.tag}</div></div><span class="pill ${x.src === 'bot' ? 'done' : ''}">${x.src === 'bot' ? '🤖 Bot' : '✋ Manual'}</span></div>
       <img class="himg" alt="hasil ${x.id}">
       <div class="row"><a class="btn dlf" style="flex:1">⬇️ Download utuh</a><button class="sp4" style="flex:1">✂️ Pecah 4</button></div>
-      <div class="row"><button class="go2" style="flex:1">👕 Lihat outfit</button><button class="hdel" style="flex:1">🗑️ Hapus</button>${x.src === 'bot' ? '<button class="hredo" style="flex:1">🔁 Buat ulang</button>' : ''}${x.src === 'bot' ? '<a class="btn" style="flex:1" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
+      <div class="hbtns"><button class="go2">👕 Lihat outfit</button><button class="hdel">🗑️ Hapus</button>${x.src === 'bot' ? '<button class="hredo">🔁 Buat ulang</button>' : ''}${x.src === 'bot' ? '<a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Drive</a>' : ''}</div>
       <div class="hsp"></div>`;
     const img = el.querySelector('.himg'), dl = el.querySelector('.dlf');
     let blob = null;
@@ -507,6 +508,54 @@ $('#botstop').onclick = async () => {
   } catch (e) { toast('Bot: ' + e.message) }
   finally { btn.disabled = false; btn.textContent = '⏹️ Batalkan antrean bot'; BOTS = null; BOT_SYNC.forEach(f => f()) }
 };
+
+// ---- tombol: racik 30 outfit acak baru (jalankan workflow GitHub) ----
+// Dengan token GitHub (sekali isi, disimpan di browser ini) workflow langsung dijalankan dari sini
+// dan dashboard otomatis pindah ke batch baru. Tanpa token: halaman GitHub dibuka (klik Run workflow).
+const WF_API = `https://api.github.com/repos/${REPO}/actions/workflows/daily.yml/dispatches`;
+async function waitNewBatch(before, btn) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < 20 * 60000) {
+    await new Promise(r => setTimeout(r, 20000));
+    const m = Math.round((Date.now() - t0) / 60000);
+    btn.textContent = `⏳ Meracik… (${m} mnt)`;
+    try {
+      const idx = await (await fetch('data/index.json?v=' + Date.now())).json();
+      const fresh = idx.filter(t => !before.includes(t));
+      if (fresh.length) {
+        const tag = fresh[fresh.length - 1], sel = $('#batch');
+        if (![...sel.options].some(o => o.value === tag)) sel.insertBefore(new Option('Batch ' + tag, tag), sel.firstChild);
+        sel.value = tag; showView('outfit'); await loadBatch(tag);
+        window.scrollTo({ top: $('#cards').offsetTop - 20, behavior: 'smooth' });
+        return toast('🎲 Batch baru siap: ' + tag);
+      }
+    } catch {}
+  }
+  toast('Batch baru belum muncul, coba refresh beberapa menit lagi');
+}
+$('#newbatch').onclick = async () => {
+  const btn = $('#newbatch');
+  if (btn.dataset.run) return toast('Sedang meracik, tunggu sebentar…');
+  const wish = $('#wish').value.trim();
+  if (!confirm('Racik 30 outfit acak baru?' + (wish ? `\nKeinginan: "${wish}"` : '') + '\n\nBatch lama tetap ada di pilihan batch. Prosesnya sekitar 2–5 menit.')) return;
+  let tok = ls.get('ghtoken', '');
+  if (!tok) {
+    tok = (prompt('Supaya bisa langsung dari sini, tempel token GitHub (fine-grained, repo orna-outfit-lab, izin "Actions: Read and write").\n\nKosongkan lalu OK untuk membuka halaman GitHub saja.') || '').trim();
+    if (tok) ls.set('ghtoken', tok);
+  }
+  if (!tok) return dispatchPage(wish || ' ', 'Keinginan');
+  const before = await (await fetch('data/index.json?v=' + Date.now())).json().catch(() => []);
+  btn.dataset.run = '1'; btn.textContent = '⏳ Memulai…';
+  try {
+    const r = await fetch(WF_API, { method: 'POST', headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main', inputs: { keinginan: wish, tambah_toko: '', ambil_ulang: false } }) });
+    if (r.status === 401 || r.status === 403 || r.status === 404) { ls.set('ghtoken', ''); throw new Error('token ditolak GitHub (' + r.status + '), isi ulang tokennya') }
+    if (!r.ok) throw new Error('GitHub ' + r.status);
+    toast('🎲 Meracik batch baru di GitHub…');
+    await waitNewBatch(before, btn);
+  } catch (e) { toast('Gagal: ' + e.message) }
+  finally { delete btn.dataset.run; btn.textContent = '🎲 Racik batch baru' }
+};
+
 async function loadBatch(tag) {
   const b = await (await fetch(`data/${tag}.json?v=${Date.now()}`)).json();
   $('#info').textContent = `Batch ${b.tag} · ${b.outfits.length} outfit · dari ${b.jumlah_item.toLocaleString('id')} item di ${b.jumlah_toko} toko` + (b.keinginan ? ` · keinginan: “${b.keinginan}”` : '');
