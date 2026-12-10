@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ORNA Outfit Lab - Auto Generate (ChatGPT)
 // @namespace    ornakuy
-// @version      1.2.1
+// @version      1.3.0
 // @description  Kerjakan outfit yang ditandai 🤖 di dashboard Outfit Lab: kirim papan + prompt warna ke ChatGPT, lalu simpan hasilnya ke Drive "ORNA Outfit Lab - Hasil AI". Hanya jalan di tab yang dibuka lewat chatgpt.com/?orna=outfit (terpisah dari tab poster).
 // @match        https://chatgpt.com/*
 // @grant        GM_xmlhttpRequest
@@ -78,12 +78,29 @@
   async function waitFor(fn, ms) { const t = Date.now(); while (Date.now() - t < ms) { const v = fn(); if (v) return v; await sleep(1000); } return null; }
   const POLICY = /melanggar kebijakan|kebijakan konten|content polic|violate|tidak dapat membuat|can.t (create|generate)|unable to (create|generate)|tidak bisa membuat/i;
   const lastReply = () => { const m = [...document.querySelectorAll('[data-message-author-role="assistant"]')].pop(); return m ? m.innerText : ''; };
+  // Isi kolom chat HANYA dengan prompt outfit. Skrip Tampermonkey lain (makeup, stiker, dll.)
+  // kadang ikut mengetik di tab ini: teks asing dibersihkan lalu prompt diketik ulang.
+  const norm = t => String(t || '').replace(/\s+/g, ' ').trim();
+  function fillEditor(ed, text) {
+    ed.focus();
+    document.execCommand('selectAll', false, null); document.execCommand('delete', false, null);
+    document.execCommand('insertText', false, text);
+  }
   async function typeAndSend(text) {
     const ed = await waitFor(() => document.querySelector('.ProseMirror'), 30000); if (!ed) throw new Error('kolom chat tidak ditemukan');
-    ed.focus(); document.execCommand('insertText', false, text); await sleep(1500);
+    document.documentElement.dataset.ornaBusy = 'outfit';   // penanda untuk skrip lain: tab ini sedang dipakai bot outfit
+    let ok = false;
+    for (let i = 0; i < 4 && !ok; i++) {
+      fillEditor(ed, text); await sleep(1500);
+      ok = norm(ed.innerText) === norm(text);
+      if (!ok) log(`kolom chat berisi teks lain (skrip lain?), membersihkan… (${i + 1})`);
+    }
+    if (!ok) throw new Error('kolom chat terus diisi skrip lain, matikan bot lain di tab outfit');
     const send = await waitFor(() => { const b = btn(/^(kirim|send)/i); return b && !b.disabled ? b : null; }, 60000);
     if (!send) throw new Error('tombol Kirim tidak aktif (lampiran gagal?)');
+    if (norm(ed.innerText) !== norm(text)) { fillEditor(ed, text); await sleep(800); if (norm(ed.innerText) !== norm(text)) throw new Error('kolom chat diubah skrip lain tepat sebelum kirim'); }
     send.click();
+    setTimeout(() => { delete document.documentElement.dataset.ornaBusy; }, 5000);
   }
 
   async function sendItem(it) {
