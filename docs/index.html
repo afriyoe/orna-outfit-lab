@@ -82,7 +82,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 <header>
   <h1>ORNA <b>Outfit Lab</b></h1>
   <div class="sub" id="info">Memuat…</div>
-  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button><button id="botstop">⏹️ Batalkan antrean bot</button><button id="newbatch" class="pink">🎲 Racik batch baru</button></nav>
+  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button><button id="botstop">⏹️ Batalkan antrean bot</button><button id="newbatch" class="pink">🎲 Racik batch baru</button><button id="ghkey" title="Atur token GitHub untuk tombol Racik batch baru">🔑</button></nav>
 </header>
 <main>
   <section id="hasilview" hidden>
@@ -557,22 +557,33 @@ async function waitNewBatch(before, btn) {
   }
   toast('Batch baru belum muncul, coba refresh beberapa menit lagi');
 }
+
+// token GitHub: diisi sekali, disimpan di browser ini. Kosong = selalu buka halaman GitHub (tidak ditanya lagi).
+function askToken(force) {
+  const cur = ls.get('ghtoken', '');
+  const t = prompt((force && cur ? 'Token GitHub tersimpan. Tempel token baru untuk mengganti, atau kosongkan untuk menghapus.\n\n' : '')
+    + 'Tempel token GitHub (fine-grained, repo orna-outfit-lab, izin "Actions: Read and write"). Cukup sekali, tersimpan di browser ini.\n\nKosongkan lalu OK = tombol 🎲 membuka halaman GitHub saja (tidak ditanya lagi, bisa diubah lewat tombol 🔑).', '');
+  if (t === null) return cur;            // Batalkan: tidak mengubah apa pun
+  const v = t.trim();
+  ls.set('ghtoken', v); ls.set('ghmode', v ? 'token' : 'page');
+  toast(v ? '🔑 Token tersimpan' : 'Tombol 🎲 akan membuka halaman GitHub');
+  return v;
+}
+$('#ghkey').onclick = () => askToken(true);
 $('#newbatch').onclick = async () => {
   const btn = $('#newbatch');
   if (btn.dataset.run) return toast('Sedang meracik, tunggu sebentar…');
   const wish = $('#wish').value.trim();
   if (!confirm('Racik 30 outfit acak baru?' + (wish ? `\nKeinginan: "${wish}"` : '') + '\n\nBatch lama tetap ada di pilihan batch. Prosesnya sekitar 2–5 menit.')) return;
   let tok = ls.get('ghtoken', '');
-  if (!tok) {
-    tok = (prompt('Supaya bisa langsung dari sini, tempel token GitHub (fine-grained, repo orna-outfit-lab, izin "Actions: Read and write").\n\nKosongkan lalu OK untuk membuka halaman GitHub saja.') || '').trim();
-    if (tok) ls.set('ghtoken', tok);
-  }
+  if (!tok && ls.get('ghmode', '') !== 'page') tok = askToken();
   if (!tok) return dispatchPage(wish || ' ', 'Keinginan');
   const before = await (await fetch('data/index.json?v=' + Date.now())).json().catch(() => []);
   btn.dataset.run = '1'; btn.textContent = '⏳ Memulai…';
   try {
     const r = await fetch(WF_API, { method: 'POST', headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main', inputs: { keinginan: wish, tambah_toko: '', ambil_ulang: false } }) });
-    if (r.status === 401 || r.status === 403 || r.status === 404) { ls.set('ghtoken', ''); throw new Error('token ditolak GitHub (' + r.status + '), isi ulang tokennya') }
+    if (r.status === 401) { ls.set('ghtoken', ''); throw new Error('token GitHub salah atau kedaluwarsa, klik 🔑 untuk isi ulang') }
+    if (r.status === 403 || r.status === 404) throw new Error('token belum punya izin "Actions: Read and write" untuk repo orna-outfit-lab (klik 🔑 untuk ganti)');
     if (!r.ok) throw new Error('GitHub ' + r.status);
     toast('🎲 Meracik batch baru di GitHub…');
     await waitNewBatch(before, btn);
