@@ -82,9 +82,18 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
 <header>
   <h1>ORNA <b>Outfit Lab</b></h1>
   <div class="sub" id="info">Memuat…</div>
-  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button><button id="botstop">⏹️ Batalkan antrean bot</button><button id="newbatch" class="pink">🎲 Racik batch baru</button><button id="ghkey" title="Atur token GitHub untuk tombol Racik batch baru">🔑</button></nav>
+  <nav class="tabs"><button class="tab on" data-v="outfit">👕 Outfit</button><button class="tab" data-v="aks">💍 Aksesoris</button><button class="tab" data-v="hasil">🖼️ Hasil generate <span id="hcount"></span></button><a class="btn" target="_blank" href="https://drive.google.com/drive/folders/1nKBE8SJ93Jev0TjxjHWPx4FOoG3Bon9t">📁 Buka folder Drive</a><button id="botall">🤖 Serahkan semua ke bot</button><button id="botstop">⏹️ Batalkan antrean bot</button><button id="newbatch" class="pink">🎲 Racik batch baru</button><button id="ghkey" title="Atur token GitHub untuk tombol Racik batch baru">🔑</button></nav>
 </header>
 <main>
+  <section id="aksview" hidden>
+    <div class="panel">
+      <h2>💍 Racikan aksesoris</h2>
+      <p>Tiap set = 4 aksesoris dari slot berbeda (topi/kepala, wajah, leher, bahu, depan, punggung, pinggang). Bahannya diambil dari aksesoris <b>terlaris & terfavorit di katalog Roblox</b> (tanpa item buatan Roblox). Tidak otomatis, racik baru hanya saat tombol diklik. Kolom ✍️ Keinginanku di tab Outfit ikut dipakai.</p>
+      <div class="row"><select id="aksbatch" style="width:auto"></select><button id="aksnew" class="pink">🎲 Racik aksesoris baru</button><label class="row" style="gap:6px;width:auto"><input type="checkbox" id="aksfresh" style="width:auto"> Ambil ulang daftar top dari Roblox</label></div>
+      <div class="meta" id="aksinfo" style="margin-top:8px"></div>
+    </div>
+    <div class="cards" id="akscards"></div>
+  </section>
   <section id="hasilview" hidden>
     <div class="panel">
       <h2>🖼️ Hasil generate (gambar utuh)</h2>
@@ -474,17 +483,18 @@ async function loadHasil() {
       } catch (e) { toast('Bot: ' + e.message) }
     };
     el.querySelector('.sp4').onclick = async () => { const box = el.querySelector('.hsp'); if (box.innerHTML) { box.innerHTML = ''; return } box.innerHTML = '<p style="color:var(--mute)">Memotong…</p>'; const b = await full(); if (b) splitInto(b, box, x.id); else box.innerHTML = '' };
-    el.querySelector('.go2').onclick = async () => { showView('outfit'); const sel = $('#batch'); if (sel.value !== x.tag && [...sel.options].some(o => o.value === x.tag)) { sel.value = x.tag; await loadBatch(x.tag) } const c = [...document.querySelectorAll('#cards .oid')].find(e => e.textContent === x.id); if (c) c.closest('.card').scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Batch outfit ini sudah tidak ada di daftar') };
+    el.querySelector('.go2').onclick = async () => { if (String(x.tag).startsWith('aks-')) { showView('aks'); if ($('#aksbatch').value !== x.tag && [...$('#aksbatch').options].some(o => o.value === x.tag)) { $('#aksbatch').value = x.tag; await loadAks(x.tag) } const c = [...document.querySelectorAll('#akscards .oid')].find(e => e.textContent === x.id); if (c) c.closest('.card').scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Set ini sudah tidak ada di daftar'); return } showView('outfit'); const sel = $('#batch'); if (sel.value !== x.tag && [...sel.options].some(o => o.value === x.tag)) { sel.value = x.tag; await loadBatch(x.tag) } const c = [...document.querySelectorAll('#cards .oid')].find(e => e.textContent === x.id); if (c) c.closest('.card').scrollIntoView({ behavior: 'smooth', block: 'start' }); else toast('Batch outfit ini sudah tidak ada di daftar') };
     g.appendChild(el); io.observe(el);
   }
   HLOADED = true;
 }
 function showView(v) {
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.v === v));
-  $('#outfitview').hidden = v !== 'outfit'; $('#hasilview').hidden = v !== 'hasil';
+  $('#outfitview').hidden = v !== 'outfit'; $('#hasilview').hidden = v !== 'hasil'; $('#aksview').hidden = v !== 'aks';
+  if (v === 'aks' && !AKSLOADED) loadAksIndex();
   $('#fs').classList.remove('show');
   if (v === 'hasil' && !HLOADED) loadHasil();
-  try { history.replaceState(null, '', v === 'hasil' ? '#hasil' : location.pathname + location.search) } catch {}
+  try { history.replaceState(null, '', v === 'hasil' ? '#hasil' : v === 'aks' ? '#aksesoris' : location.pathname + location.search) } catch {}
 }
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => showView(t.dataset.v));
 $('#hfilter').onchange = loadHasil;
@@ -498,10 +508,11 @@ $('#botall').onclick = async () => {
   const btn = $('#botall');
   if (btn.dataset.run) { BOTALL_STOP = true; btn.textContent = '⏹️ Menghentikan…'; return }
   if (!BOT_URL.startsWith('http')) return toast('Bot belum dipasang');
-  showView('outfit');
-  const cards = [...document.querySelectorAll('#cards .card')].filter(c => c._todo && c._todo());
+  const inAks = !$('#aksview').hidden; if (!inAks) showView('outfit');
+  const batchName = inAks ? $('#aksbatch').value : $('#batch').value;
+  const cards = [...document.querySelectorAll(inAks ? '#akscards .card' : '#cards .card')].filter(c => c._todo && c._todo());
   if (!cards.length) return toast('Semua outfit di batch ini sudah diserahkan atau sudah ada hasilnya');
-  if (!confirm(`Serahkan ${cards.length} outfit di batch ${$('#batch').value} ke bot ChatGPT?\n(Pakai prompt warna. Outfit yang sudah punya hasil atau sudah di antrean dilewati.)\n\nKlik tombolnya lagi untuk berhenti di tengah jalan.`)) return;
+  if (!confirm(`Serahkan ${cards.length} ${inAks ? 'set aksesoris' : 'outfit'} di batch ${batchName} ke bot ChatGPT?\n(Pakai prompt warna. Outfit yang sudah punya hasil atau sudah di antrean dilewati.)\n\nKlik tombolnya lagi untuk berhenti di tengah jalan.`)) return;
   btn.dataset.run = '1'; BOTALL_STOP = false;
   let ok = 0, fail = 0;
   for (const c of cards) {
@@ -537,15 +548,16 @@ $('#botstop').onclick = async () => {
 // Dengan token GitHub (sekali isi, disimpan di browser ini) workflow langsung dijalankan dari sini
 // dan dashboard otomatis pindah ke batch baru. Tanpa token: halaman GitHub dibuka (klik Run workflow).
 const WF_API = `https://api.github.com/repos/${REPO}/actions/workflows/daily.yml/dispatches`;
-async function waitNewBatch(before, btn) {
+async function waitNewBatch(before, btn, idxFile = 'data/index.json', onNew = null) {
   const t0 = Date.now();
   while (Date.now() - t0 < 20 * 60000) {
     await new Promise(r => setTimeout(r, 20000));
     const m = Math.round((Date.now() - t0) / 60000);
     btn.textContent = `⏳ Meracik… (${m} mnt)`;
     try {
-      const idx = await (await fetch('data/index.json?v=' + Date.now())).json();
+      const idx = await (await fetch(idxFile + '?v=' + Date.now())).json();
       const fresh = idx.filter(t => !before.includes(t));
+      if (fresh.length && onNew) return onNew(fresh[fresh.length - 1]);
       if (fresh.length) {
         const tag = fresh[fresh.length - 1], sel = $('#batch');
         if (![...sel.options].some(o => o.value === tag)) sel.insertBefore(new Option('Batch ' + tag, tag), sel.firstChild);
@@ -590,6 +602,48 @@ $('#newbatch').onclick = async () => {
   } catch (e) { toast('Gagal: ' + e.message) }
   finally { delete btn.dataset.run; btn.textContent = '🎲 Racik batch baru' }
 };
+
+
+// ---- tab Aksesoris ----
+let AKSLOADED = false;
+async function loadAks(tag) {
+  const b = await (await fetch(`data/${tag}.json?v=${Date.now()}`)).json();
+  $('#aksinfo').textContent = `Batch ${b.tag} · ${b.outfits.length} set · dari ${b.jumlah_item.toLocaleString('id')} aksesoris top katalog` + (b.keinginan ? ` · keinginan: “${b.keinginan}”` : '');
+  const c = $('#akscards'); c.innerHTML = '';
+  b.outfits.forEach(o => c.appendChild(card(o, b.tag)));
+}
+async function loadAksIndex(select) {
+  AKSLOADED = true;
+  try {
+    const idx = await (await fetch('data/acc_index.json?v=' + Date.now())).json();
+    const sel = $('#aksbatch'); sel.innerHTML = '';
+    idx.slice().reverse().forEach(t => sel.add(new Option('Batch ' + t.replace(/^aks-/, ''), t)));
+    sel.onchange = () => loadAks(sel.value);
+    const tag = select && idx.includes(select) ? select : idx[idx.length - 1];
+    sel.value = tag; await loadAks(tag);
+  } catch { $('#aksinfo').textContent = 'Belum ada racikan aksesoris. Klik 🎲 Racik aksesoris baru.' }
+}
+$('#aksnew').onclick = async () => {
+  const btn = $('#aksnew');
+  if (btn.dataset.run) return toast('Sedang meracik, tunggu sebentar…');
+  const wish = $('#wish').value.trim(), fresh = $('#aksfresh').checked;
+  if (!confirm('Racik 30 set aksesoris baru?' + (wish ? `\nKeinginan: "${wish}"` : '') + (fresh ? '\nDaftar top diambil ulang dari Roblox (lebih lama).' : '') + '\n\nBatch lama tetap ada. Prosesnya sekitar 2–6 menit.')) return;
+  let tok = ls.get('ghtoken', '');
+  if (!tok && ls.get('ghmode', '') !== 'page') tok = askToken();
+  if (!tok) { try { await navigator.clipboard.writeText(wish) } catch {} toast('Buka GitHub → Run workflow'); return setTimeout(() => window.open(`https://github.com/${REPO}/actions/workflows/acc.yml`, '_blank'), 500) }
+  const before = await (await fetch('data/acc_index.json?v=' + Date.now())).json().catch(() => []);
+  btn.dataset.run = '1'; btn.textContent = '⏳ Memulai…';
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/acc.yml/dispatches`, { method: 'POST', headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main', inputs: { keinginan: wish, ambil_ulang: fresh } }) });
+    if (r.status === 401) { ls.set('ghtoken', ''); throw new Error('token GitHub salah atau kedaluwarsa, klik 🔑 untuk isi ulang') }
+    if (r.status === 403 || r.status === 404) throw new Error('token belum punya izin "Actions: Read and write" untuk repo orna-outfit-lab (klik 🔑)');
+    if (!r.ok) throw new Error('GitHub ' + r.status);
+    toast('🎲 Meracik aksesoris di GitHub…');
+    await waitNewBatch(before, btn, 'data/acc_index.json', async tag => { showView('aks'); await loadAksIndex(tag); toast('💍 Racikan aksesoris siap: ' + tag) });
+  } catch (e) { toast('Gagal: ' + e.message) }
+  finally { delete btn.dataset.run; btn.textContent = '🎲 Racik aksesoris baru' }
+};
+if (location.hash === '#aksesoris') setTimeout(() => showView('aks'), 0);
 
 async function loadBatch(tag) {
   const b = await (await fetch(`data/${tag}.json?v=${Date.now()}`)).json();

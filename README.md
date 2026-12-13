@@ -33,3 +33,9 @@ Gambar hasil AI yang ditempel di kartu otomatis dipotong jadi 4 file (front, bac
 
 ## Hasil generate
 Tab **🖼️ Hasil generate** di dashboard berisi semua gambar hasil AI dalam bentuk utuh (belum dibagi 4), dengan tombol Download utuh, Pecah 4, dan Lihat outfit. Hasil buatan bot juga tersimpan di folder Drive **ORNA Outfit Lab - Hasil AI**. Tombol **📁 Buka folder Drive** ada di bagian atas dashboard.
+
+## Aksesoris (manual)
+Tab **💍 Aksesoris** di dashboard berisi 30 set, masing-masing berisi 4 aksesoris dari slot berbeda (topi/kepala, wajah, leher, bahu, depan, punggung, pinggang). Bahannya diambil dari aksesoris terlaris & terfavorit di katalog Roblox, tanpa item buatan akun resmi Roblox.
+- Racikan baru hanya dibuat saat tombol **🎲 Racik aksesoris baru** diklik (workflow `acc.yml`), tidak terjadwal.
+- Daftar top diperbarui otomatis setiap 3 hari, atau langsung kalau kotak "Ambil ulang daftar top" dicentang.
+- Pengaturan slot, jumlah set, dan template prompt ada di `config/accessories.json`.

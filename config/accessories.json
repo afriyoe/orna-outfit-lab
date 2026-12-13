@@ -1,0 +1,18 @@
+{
+  "_catatan": "Racikan aksesoris: bahan diambil dari aksesoris terlaris & terfavorit di katalog Roblox (bukan dari daftar toko). Item buatan akun resmi Roblox tidak dipakai. Dijalankan manual dari dashboard (tab Aksesoris).",
+  "jumlah_set": 30,
+  "aksesoris_per_set": 4,
+  "maks_item_per_slot": 150,
+  "slot": [
+    { "nama": "Topi/Kepala", "sub": 54, "bobot": 3 },
+    { "nama": "Wajah", "sub": 21, "bobot": 2 },
+    { "nama": "Leher", "sub": 22, "bobot": 2 },
+    { "nama": "Bahu", "sub": 23, "bobot": 2 },
+    { "nama": "Depan", "sub": 24, "bobot": 2 },
+    { "nama": "Punggung", "sub": 25, "bobot": 3 },
+    { "nama": "Pinggang", "sub": 26, "bobot": 3 }
+  ],
+  "mode": { "populer": 3, "terlaris": 3, "terbaru": 2, "acak": 2 },
+  "template_prompt_warna": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots ({slots}). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: {tema}. Twist: {twist}.{keinginan}\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+  "template_prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots ({slots}). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: {tema}. Twist: {twist}.{keinginan}\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views."
+}

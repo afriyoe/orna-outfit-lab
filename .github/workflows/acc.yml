@@ -1,0 +1,55 @@
+name: Racik Aksesoris (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      keinginan:
+        description: "Keinginanku (opsional) — contoh: gothic, sayap, pink"
+        required: false
+        default: ""
+      ambil_ulang:
+        description: "Ambil ulang daftar top aksesoris dari katalog Roblox"
+        type: boolean
+        default: false
+
+env:
+  TZ: Asia/Jakarta
+  PYTHONUNBUFFERED: "1"
+  PAGE_DELAY: "4"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: racik
+  cancel-in-progress: false
+
+jobs:
+  racik-aksesoris:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Ambil top aksesoris katalog Roblox
+        env:
+          FORCE: ${{ github.event.inputs.ambil_ulang == 'true' && '1' || '' }}
+        run: python scripts/fetch_acc.py
+      - name: Racik 30 set aksesoris
+        env:
+          KEINGINAN: ${{ github.event.inputs.keinginan }}
+          RUN_SALT: ${{ github.run_id }}
+        run: python scripts/mix_acc.py
+      - name: Buat papan referensi
+        run: python scripts/board.py "$(cat data/last_acc_tag.txt)"
+      - name: Simpan hasil
+        run: |
+          git config user.name "orna-outfit-lab"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Aksesoris $(cat data/last_acc_tag.txt)" || echo "tidak ada perubahan"
+          git pull --rebase -X ours || true
+          git push

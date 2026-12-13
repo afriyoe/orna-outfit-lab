@@ -80,7 +80,8 @@ def board(o, urls, path):
 
 
 def main():
-    tag = (ROOT / "data/last_tag.txt").read_text().strip()
+    import sys
+    tag = sys.argv[1] if len(sys.argv) > 1 else (ROOT / "data/last_tag.txt").read_text().strip()
     batch = json.loads((DOCS / "data" / f"{tag}.json").read_text())
     urls = thumbs([b["id"] for o in batch["outfits"] for b in o["bahan"]])
     out = DOCS / "boards" / tag
@@ -93,6 +94,9 @@ def main():
     (DOCS / "data" / f"{tag}.json").write_text(json.dumps(batch, ensure_ascii=False, indent=1))
     # hapus papan yang sudah > 21 batch
     keep = set(json.loads((DOCS / "data/index.json").read_text())[-21:])
+    ai = DOCS / "data/acc_index.json"
+    if ai.exists():
+        keep |= set(json.loads(ai.read_text())[-21:])
     for d in (DOCS / "boards").iterdir():
         if d.is_dir() and d.name not in keep:
             for f in d.iterdir():
