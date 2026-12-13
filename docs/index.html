@@ -92,6 +92,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
       <div class="row"><select id="aksbatch" style="width:auto"></select><button id="aksnew" class="pink">🎲 Racik aksesoris baru</button><label class="row" style="gap:6px;width:auto"><input type="checkbox" id="aksfresh" style="width:auto"> Ambil ulang daftar top dari Roblox</label></div>
       <div class="meta" id="aksinfo" style="margin-top:8px"></div>
     </div>
+    <div id="splitaks"></div>
     <div class="cards" id="akscards"></div>
   </section>
   <section id="hasilview" hidden>
@@ -122,6 +123,7 @@ pre{white-space:pre-wrap;background:#0f0e14;border:1px solid var(--line);border-
       <div class="stores" id="stores"></div>
     </section>
   </div>
+  <div id="splithome"></div>
   <section class="panel" id="splitpanel">
     <h2>✂️ Pecah gambar 4 sisi</h2>
     <p>Tempel atau pilih gambar grid 2×2 (FRONT, BACK, LEFT, RIGHT), lalu gambar dipotong jadi 4 file. Semua diproses di browser, tanpa generate ulang. Hasil yang ditempel di kartu juga otomatis dipecah.</p>
@@ -385,7 +387,7 @@ function renderSplit(box, urls, name, vertical) {
   $('#splitclear').onclick = $('#fsclear').onclick = clear;
   $('#fshead').onclick = () => fs.classList.toggle('min');
   // popup muncul kalau panel utama sudah tergulir keluar layar
-  new IntersectionObserver(([en]) => fs.classList.toggle('show', !en.isIntersecting && en.boundingClientRect.top < 0)).observe($('#splitpanel'));
+  new IntersectionObserver(([en]) => { if (VIEW === 'hasil') return fs.classList.add('show'); fs.classList.toggle('show', !en.isIntersecting && en.boundingClientRect.top < 0) }).observe($('#splitpanel'));
   // Ctrl/Cmd+V di luar kotak & kolom teks -> masuk ke pemecah
   document.addEventListener('paste', e => {
     if (e.target.closest && e.target.closest('textarea,input,.drop')) return;
@@ -488,11 +490,16 @@ async function loadHasil() {
   }
   HLOADED = true;
 }
+let VIEW = 'outfit';
 function showView(v) {
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t.dataset.v === v));
   $('#outfitview').hidden = v !== 'outfit'; $('#hasilview').hidden = v !== 'hasil'; $('#aksview').hidden = v !== 'aks';
   if (v === 'aks' && !AKSLOADED) loadAksIndex();
-  $('#fs').classList.remove('show');
+  VIEW = v;
+  // panel pecah 4 sisi ikut pindah ke tab Outfit / Aksesoris; di tab Hasil cukup popup kecil
+  const sp = $('#splitpanel');
+  if (v === 'aks') $('#splitaks').after(sp); else if (v === 'outfit') $('#splithome').after(sp);
+  $('#fs').classList.toggle('show', v === 'hasil');
   if (v === 'hasil' && !HLOADED) loadHasil();
   try { history.replaceState(null, '', v === 'hasil' ? '#hasil' : v === 'aks' ? '#aksesoris' : location.pathname + location.search) } catch {}
 }
