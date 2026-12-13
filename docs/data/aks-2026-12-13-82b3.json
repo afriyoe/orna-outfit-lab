@@ -1,0 +1,1810 @@
+{
+ "tanggal": "2026-12-13",
+ "tag": "aks-2026-12-13-82b3",
+ "jenis": "aksesoris",
+ "keinginan": "",
+ "jumlah_item": 1140,
+ "jumlah_toko": 561,
+ "outfits": [
+  {
+   "id": "597C1B",
+   "mode": "populer",
+   "tema": "Preppy Uniform",
+   "twist": "tambahkan patch bordir kecil",
+   "resep": "Wajah + Bahu + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 4528880486,
+     "name": "Black Eyepatch",
+     "cat": "Wajah",
+     "store": "DieSoft",
+     "store_id": 3999138,
+     "fav": 433587,
+     "price": 95,
+     "created": "2019-12-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b97318dd5a02b296b50bc3c017294d2a/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 5634362258,
+     "name": "Rainbow Flame Aura - Top",
+     "cat": "Bahu",
+     "store": "nezko",
+     "store_id": 10806984,
+     "fav": 304624,
+     "price": 55,
+     "created": "2020-08-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9686eb8dfb055442ffb8ed805f49d097/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 128430656691718,
+     "name": "Y2K Guitar w/ Chain",
+     "cat": "Punggung",
+     "store": "Orbic",
+     "store_id": 5450163,
+     "fav": 24595,
+     "price": 140,
+     "created": "2025-11-04",
+     "thumb": "https://tr.rbxcdn.com/180DAY-bd4c07dd40fd6c0e9be5995327e61ac7/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 126757604055962,
+     "name": "gothic black lace mini skirt 3.0 + emo chain mace",
+     "cat": "Pinggang",
+     "store": "our demise",
+     "store_id": 3285030,
+     "fav": 23459,
+     "price": 60,
+     "created": "2026-06-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-61b78386b589855f3ef76648fa3d63df/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Preppy Uniform. Twist: tambahkan patch bordir kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Preppy Uniform. Twist: tambahkan patch bordir kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/597C1B.jpg"
+  },
+  {
+   "id": "B43ECE",
+   "mode": "populer",
+   "tema": "Wild Animal Print",
+   "twist": "tambahkan duri (spikes) kecil",
+   "resep": "Topi/Kepala + Wajah + Bahu + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 116800588219346,
+     "name": "Chunky White Fur Fluffy Winter Earmuffs",
+     "cat": "Topi/Kepala",
+     "store": "qliz",
+     "store_id": 22815054,
+     "fav": 3644,
+     "price": 95,
+     "created": "2025-11-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a1d0b25bea7c12cd9d38fdce538e83bd/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 86580378204047,
+     "name": "۶ৎ kawaii doll 3d eyes with lashes",
+     "cat": "Wajah",
+     "store": "soet",
+     "store_id": 17155512,
+     "fav": 95566,
+     "price": 90,
+     "created": "2025-12-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-42ca50a58dc76d3b1c272cc3775ce3a8/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Bahu",
+     "id": 136218722641836,
+     "name": "Red  Rose Holdable [R6]",
+     "cat": "Bahu",
+     "store": "DAYMENSION",
+     "store_id": 13126113,
+     "fav": 30471,
+     "price": 55,
+     "created": "2024-10-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-51dc59e8f918a805fdf22cd4b80e9787/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 4962552589,
+     "name": "Banana Suit",
+     "cat": "Punggung",
+     "store": "Reverse_Polarity",
+     "store_id": 1315,
+     "fav": 367649,
+     "price": 115,
+     "created": "2020-04-29",
+     "thumb": "https://tr.rbxcdn.com/180DAY-696d7e85e04362f002985172d241ae81/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Bahu, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Wild Animal Print. Twist: tambahkan duri (spikes) kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Bahu, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Wild Animal Print. Twist: tambahkan duri (spikes) kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/B43ECE.jpg"
+  },
+  {
+   "id": "FFAAC7",
+   "mode": "terlaris",
+   "tema": "Techwear Taktis",
+   "twist": "bentuk permukaan seperti bulu tebal (faux fur) yang dipahat",
+   "resep": "Topi/Kepala + Wajah + Leher + Depan",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 99660741162664,
+     "name": "Christmas Hat",
+     "cat": "Topi/Kepala",
+     "store": "50k Christmas",
+     "store_id": 1104336083,
+     "fav": 11190,
+     "price": 95,
+     "created": "2025-11-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3abb87127b3dbd3a6e6ab6e86f85fff2/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 118308788444510,
+     "name": "Cute Cookie Bite",
+     "cat": "Wajah",
+     "store": "Catalog Avatar Creator",
+     "store_id": 15102943,
+     "fav": 577,
+     "price": 0,
+     "created": "2026-11-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-99b6a6b4483ecbccbfb4119587dce60b/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Leher",
+     "id": 87937048016434,
+     "name": "christmas red striped scarf",
+     "cat": "Leher",
+     "store": "get silly",
+     "store_id": 36030974,
+     "fav": 1032,
+     "price": 55,
+     "created": "2025-10-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ea8953f46748310318fc78e0554c46c7/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Depan",
+     "id": 16290585600,
+     "name": "Earbuds",
+     "cat": "Depan",
+     "store": "yumari",
+     "store_id": 33713612,
+     "fav": 354074,
+     "price": 95,
+     "created": "2024-02-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-98c278c31a04f061fc220cd5beddbb62/420/420/FrontAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Techwear Taktis. Twist: bentuk permukaan seperti bulu tebal (faux fur) yang dipahat.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Techwear Taktis. Twist: bentuk permukaan seperti bulu tebal (faux fur) yang dipahat.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/FFAAC7.jpg"
+  },
+  {
+   "id": "C3C53D",
+   "mode": "terbaru",
+   "tema": "Oversized Layering",
+   "twist": "bentuk seperti jaket kulit dengan jahitan tegas",
+   "resep": "Topi/Kepala + Wajah + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 84718817462929,
+     "name": "Old School Winter Hat Gingerbread",
+     "cat": "Topi/Kepala",
+     "store": "KatschalooGang",
+     "store_id": 15322848,
+     "fav": 1,
+     "price": 105,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-09c1df715db190b663ce4fef58acb46d/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 91881582946145,
+     "name": "Niang",
+     "cat": "Wajah",
+     "store": "Exith",
+     "store_id": 35877623,
+     "fav": 1,
+     "price": 90,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-98d714c9730a7446ac4aa94569c37068/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 140596201416175,
+     "name": "Pomni & Jax Santa",
+     "cat": "Punggung",
+     "store": "Chuenchat",
+     "store_id": 10111000181,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f3ff3400e3469327280ad87681608956/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 109427800630718,
+     "name": "Dessa Tail",
+     "cat": "Pinggang",
+     "store": "hushie's UGC",
+     "store_id": 6189902,
+     "fav": 1438,
+     "price": 140,
+     "created": "2026-11-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-98341c6838b64deee5955f0089e88ebe/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Oversized Layering. Twist: bentuk seperti jaket kulit dengan jahitan tegas.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Oversized Layering. Twist: bentuk seperti jaket kulit dengan jahitan tegas.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/C3C53D.jpg"
+  },
+  {
+   "id": "8076BB",
+   "mode": "populer",
+   "tema": "Halloween Spooky",
+   "twist": "tambahkan potongan robek berbentuk geometris",
+   "resep": "Topi/Kepala + Bahu + Depan + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 95436869866035,
+     "name": "y2k Black Spikey Beret cap",
+     "cat": "Topi/Kepala",
+     "store": "ZNcreation",
+     "store_id": 35790116,
+     "fav": 359382,
+     "price": 95,
+     "created": "2025-08-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-88def423d65eaee83f63e134f7e74e83/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 107811170784889,
+     "name": "Animated Silly Tongue Cat GIF",
+     "cat": "Bahu",
+     "store": "PEPE'S UGC",
+     "store_id": 795056827,
+     "fav": 81988,
+     "price": 55,
+     "created": "2026-01-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fb9682d86807cb40f4f3fc4745107c3c/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 120049173600243,
+     "name": "pretty black princess dress",
+     "cat": "Depan",
+     "store": "Bunified",
+     "store_id": 10633079,
+     "fav": 38311,
+     "price": 60,
+     "created": "2025-10-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fe85329f48a53a4afb1eec8765bba2ab/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 131049675602420,
+     "name": "Hsin - Fluffy Black and White Fox Tail | WuWa",
+     "cat": "Pinggang",
+     "store": "BleepBloop",
+     "store_id": 5914894,
+     "fav": 18897,
+     "price": 140,
+     "created": "2026-07-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-821538b7e293bae35a13371428f328ac/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Halloween Spooky. Twist: tambahkan potongan robek berbentuk geometris.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Halloween Spooky. Twist: tambahkan potongan robek berbentuk geometris.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/8076BB.jpg"
+  },
+  {
+   "id": "30EB85",
+   "mode": "terbaru",
+   "tema": "Y2K Kalcer",
+   "twist": "tambahkan lonceng kecil",
+   "resep": "Wajah + Leher + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 119839427467319,
+     "name": "Christmas Peppermint Candy Cane Bite",
+     "cat": "Wajah",
+     "store": "Pure's UGC V2",
+     "store_id": 35476514,
+     "fav": 0,
+     "price": 105,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-86812a91a383425dabf215f7df27c36d/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 115577356045849,
+     "name": "bria vampire themed",
+     "cat": "Leher",
+     "store": "/ pupcake",
+     "store_id": 1093606405,
+     "fav": 0,
+     "price": 0,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-612d15be87b2ace645de7e3be88a1e78/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 98919838127032,
+     "name": "Red Fallen Angel Wing Left",
+     "cat": "Punggung",
+     "store": "Blightborne",
+     "store_id": 33853343,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e106feddea4ab3d3b4cef3bfcf3cbe2f/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 139158647310719,
+     "name": "Cute Y2K Leopard Mini Skirt",
+     "cat": "Pinggang",
+     "store": "Glam Garage",
+     "store_id": 34843543,
+     "fav": 1,
+     "price": 60,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8bd157736cb6450c9601d72ae7a45732/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Y2K Kalcer. Twist: tambahkan lonceng kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Y2K Kalcer. Twist: tambahkan lonceng kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/30EB85.jpg"
+  },
+  {
+   "id": "B91D25",
+   "mode": "populer",
+   "tema": "Cyber Mecha",
+   "twist": "tambahkan hood dengan bentuk unik",
+   "resep": "Leher + Bahu + Depan + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Leher",
+     "id": 12918113689,
+     "name": "y2k butterfly cross chain necklace",
+     "cat": "Leher",
+     "store": "qtpie",
+     "store_id": 13090440,
+     "fav": 65702,
+     "price": 55,
+     "created": "2023-03-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-edf691c4a56b31e98e42a007ba6784aa/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 82506262177515,
+     "name": "Girl Avatar Bundle Shoulder",
+     "cat": "Bahu",
+     "store": "Bundles For People",
+     "store_id": 114080643,
+     "fav": 10243,
+     "price": 55,
+     "created": "2026-11-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2bb9718b823b9048354b78cb94f30dfc/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 74197206016836,
+     "name": "oversized off shoulder white shirt sad chiikawa",
+     "cat": "Depan",
+     "store": "derpmeow",
+     "store_id": 35994269,
+     "fav": 2514,
+     "price": 65,
+     "created": "2026-10-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9b4b99b8bd0f987697d963be5a7811d8/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 6505856292,
+     "name": "Chick Backpack",
+     "cat": "Punggung",
+     "store": "Nicole_Kimmi",
+     "store_id": 1359395882,
+     "fav": 121396,
+     "price": 140,
+     "created": "2021-03-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f211c75e27eef70c4138158571fd89c6/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Leher, B = Bahu, C = Depan, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Cyber Mecha. Twist: tambahkan hood dengan bentuk unik.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Leher, B = Bahu, C = Depan, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Cyber Mecha. Twist: tambahkan hood dengan bentuk unik.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/B91D25.jpg"
+  },
+  {
+   "id": "17F4CB",
+   "mode": "terbaru",
+   "tema": "Punk Rock",
+   "twist": "tambahkan telinga atau ekor hewan yang lucu",
+   "resep": "Topi/Kepala + Leher + Bahu + Depan",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 119965303782991,
+     "name": "♡ Pastel Red & Pink Valentines Heart Ribbon",
+     "cat": "Topi/Kepala",
+     "store": "twirled",
+     "store_id": 355017871,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b9a2da697e194e004b8da97630622815/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 99611335018067,
+     "name": "Pettypape Chain",
+     "cat": "Leher",
+     "store": "#LUXEN",
+     "store_id": 569514859,
+     "fav": 0,
+     "price": 0,
+     "created": "2026-12-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-28ba33c9f81b4aa6e3ee86793b13ecf6/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Bahu",
+     "id": 95071699341840,
+     "name": "Mk3 Jaeger Left Shoulder",
+     "cat": "Bahu",
+     "store": "pop culture.",
+     "store_id": 3107293,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3b67f94cc9f2a33fcabd149545449936/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Depan",
+     "id": 127561316643486,
+     "name": "꒰ : cute blue rainbow heart overalls v2",
+     "cat": "Depan",
+     "store": "daintier",
+     "store_id": 542437093,
+     "fav": 1,
+     "price": 55,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a28299b1cbe8512aedd811fe5b0b1d12/420/420/FrontAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Leher, C = Bahu, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Punk Rock. Twist: tambahkan telinga atau ekor hewan yang lucu.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Leher, C = Bahu, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Punk Rock. Twist: tambahkan telinga atau ekor hewan yang lucu.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/17F4CB.jpg"
+  },
+  {
+   "id": "B7976C",
+   "mode": "acak",
+   "tema": "Couple Matching",
+   "twist": "buat versi crop pendek",
+   "resep": "Topi/Kepala + Bahu + Depan + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 109543446057602,
+     "name": "Brown Leather Beret Hat (Gold)",
+     "cat": "Topi/Kepala",
+     "store": "Zentrix UGC",
+     "store_id": 34062219,
+     "fav": 33766,
+     "price": 95,
+     "created": "2026-05-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-25c107e0d2fabbe84eec0b40ae08428f/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 129598812492110,
+     "name": "Cute Sleeping Rudolph Reindeer - Christmas [3.0]",
+     "cat": "Bahu",
+     "store": "Capywaii",
+     "store_id": 35826182,
+     "fav": 889,
+     "price": 55,
+     "created": "2026-10-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-10833e18aa8f85c3a9dce3840275d938/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 135115560497369,
+     "name": "♡ - cutest white off shoulder puppy shirt !",
+     "cat": "Depan",
+     "store": "chicake",
+     "store_id": 164296493,
+     "fav": 0,
+     "price": 70,
+     "created": "2026-10-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d98f2d082d76673d67207f8c62fae478/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 17296003890,
+     "name": "2000s Stitch Plushie",
+     "cat": "Pinggang",
+     "store": "godsfavorite",
+     "store_id": 17144178,
+     "fav": 70715,
+     "price": 65,
+     "created": "2024-04-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-1985318ce329bd195555bff413863955/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Couple Matching. Twist: buat versi crop pendek.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Couple Matching. Twist: buat versi crop pendek.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/B7976C.jpg"
+  },
+  {
+   "id": "EB827B",
+   "mode": "acak",
+   "tema": "Gothic Dark",
+   "twist": "tambahkan syal atau scarf menempel",
+   "resep": "Wajah + Leher + Depan + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 77114547635728,
+     "name": "Christmas Noob Face 4",
+     "cat": "Wajah",
+     "store": "Kitzyy.a",
+     "store_id": 32986934,
+     "fav": 6588,
+     "price": 90,
+     "created": "2024-12-18",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5da33c3ddb372b38a665b797971258d5/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 14582103336,
+     "name": "Dainty Coquette Ribbon Bow Necklace Black",
+     "cat": "Leher",
+     "store": "PureSweetener",
+     "store_id": 634449478,
+     "fav": 67925,
+     "price": 55,
+     "created": "2023-08-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f8118352a3ea322f94c7e5fef829702b/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 89614159801207,
+     "name": "Spartan Chestplate",
+     "cat": "Depan",
+     "store": "Jury's UGC",
+     "store_id": 35914938,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-11-27",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6fae025f5ca5b4d62dec42b7836b54b2/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 77412693261562,
+     "name": "Black Torn Waist Coat w/ Chains",
+     "cat": "Pinggang",
+     "store": "The BitSquid Fan Club",
+     "store_id": 6857248,
+     "fav": 10853,
+     "price": 65,
+     "created": "2026-02-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5c12fd1bf52df4d5e8c80f11bc11ef06/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Gothic Dark. Twist: tambahkan syal atau scarf menempel.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Gothic Dark. Twist: tambahkan syal atau scarf menempel.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/EB827B.jpg"
+  },
+  {
+   "id": "9BAB68",
+   "mode": "populer",
+   "tema": "Sporty Street",
+   "twist": "tambahkan lapisan berlapis (layering) yang tebal",
+   "resep": "Topi/Kepala + Wajah + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 4966418731,
+     "name": "Black Headband",
+     "cat": "Topi/Kepala",
+     "store": "Geocentrisme",
+     "store_id": 40441108,
+     "fav": 363742,
+     "price": 95,
+     "created": "2020-04-30",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6aa105bb5535d416538536c11c56b5b3/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 6036593327,
+     "name": "Fluttering  Butterfly Glasses White",
+     "cat": "Wajah",
+     "store": "AngiePlet",
+     "store_id": 451471882,
+     "fav": 315329,
+     "price": 95,
+     "created": "2020-12-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2571b400ef754c507dafab1610d41f09/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 91638919315070,
+     "name": "✅ Black Scythe",
+     "cat": "Punggung",
+     "store": "Rare Finds",
+     "store_id": 34180412,
+     "fav": 65280,
+     "price": 140,
+     "created": "2024-10-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-49eeeb19986dcd2c41bed27dc7eeb1b9/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 73506212595494,
+     "name": "Holdable Dual Karambit - Ghostwalker White Silver",
+     "cat": "Pinggang",
+     "store": "Maxxell",
+     "store_id": 4740060,
+     "fav": 28019,
+     "price": 65,
+     "created": "2025-02-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4c9c0c471c592826b9bd099e79ecf67f/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Sporty Street. Twist: tambahkan lapisan berlapis (layering) yang tebal.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Sporty Street. Twist: tambahkan lapisan berlapis (layering) yang tebal.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/9BAB68.jpg"
+  },
+  {
+   "id": "D413E2",
+   "mode": "populer",
+   "tema": "Skeleton Bone",
+   "twist": "tambahkan jahitan dan potongan ala denim",
+   "resep": "Topi/Kepala + Wajah + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 5164313436,
+     "name": "Noob Hat",
+     "cat": "Topi/Kepala",
+     "store": "CaioAlbarnBR",
+     "store_id": 6449479,
+     "fav": 359299,
+     "price": 95,
+     "created": "2020-06-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-678eeeadd918c2a22f1df6523154cd54/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 10721963880,
+     "name": "Red Eye Glare",
+     "cat": "Wajah",
+     "store": "@Phirsts",
+     "store_id": 9688339,
+     "fav": 260335,
+     "price": 95,
+     "created": "2022-08-26",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f10ec8d48d02aab4035afc0b73e58d12/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 104721107912984,
+     "name": "Gold and Black Angel Wings",
+     "cat": "Punggung",
+     "store": "bucket",
+     "store_id": 935271721,
+     "fav": 3098,
+     "price": 140,
+     "created": "2026-01-06",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c5f8248b82422f7156d32eba01c84d38/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 85793993527725,
+     "name": "Pink Labubu",
+     "cat": "Pinggang",
+     "store": "0nlymee",
+     "store_id": 8053986,
+     "fav": 88037,
+     "price": 65,
+     "created": "2025-07-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c25983237cbe1769216e1562fc276030/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Skeleton Bone. Twist: tambahkan jahitan dan potongan ala denim.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Skeleton Bone. Twist: tambahkan jahitan dan potongan ala denim.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/D413E2.jpg"
+  },
+  {
+   "id": "C53BB6",
+   "mode": "populer",
+   "tema": "Soft Girl Cute",
+   "twist": "buat versi super oversized",
+   "resep": "Topi/Kepala + Bahu + Depan + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 74582153158320,
+     "name": "Brown Beret w Lace and Bows",
+     "cat": "Topi/Kepala",
+     "store": "vaelin",
+     "store_id": 336265735,
+     "fav": 48829,
+     "price": 95,
+     "created": "2026-02-21",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4c8f0acdf57bf8e8b6fb2a0e6a9604f1/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 88835287292574,
+     "name": "[R6] Move Tool Right Arm",
+     "cat": "Bahu",
+     "store": "CreativeAbility",
+     "store_id": 2990289321,
+     "fav": 42831,
+     "price": 60,
+     "created": "2024-09-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b744d70fc5fff81f4fef47a6597736f1/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 8208605869,
+     "name": "Fluffy Feather Boa White 3.0",
+     "cat": "Depan",
+     "store": "PureSweetener",
+     "store_id": 634449478,
+     "fav": 299225,
+     "price": 75,
+     "created": "2021-12-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-aea00d7674ab99bc813024746407e0d2/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 4876357616,
+     "name": "Doodle Devil Wings (Black)",
+     "cat": "Punggung",
+     "store": "Ellzd",
+     "store_id": 55799235,
+     "fav": 231134,
+     "price": 140,
+     "created": "2020-04-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-dea7a74b44ac64341f517bc0e6dabd57/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Depan, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Soft Girl Cute. Twist: buat versi super oversized.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Depan, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Soft Girl Cute. Twist: buat versi super oversized.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/C53BB6.jpg"
+  },
+  {
+   "id": "F4E54B",
+   "mode": "populer",
+   "tema": "Winter Furry",
+   "twist": "tambahkan kantong kargo besar",
+   "resep": "Leher + Bahu + Depan + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Leher",
+     "id": 95185642728267,
+     "name": "Earmuffs + Scarf Brown Fluffy Winter Christmas y2k",
+     "cat": "Leher",
+     "store": "Gatas Only",
+     "store_id": 34563924,
+     "fav": 10981,
+     "price": 55,
+     "created": "2025-12-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0c4d2c511006d5130f7df4ffd38e3407/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 9929435849,
+     "name": "Foltyn Shoulder Buddy",
+     "cat": "Bahu",
+     "store": "TheRealFoltyn",
+     "store_id": 2695915017,
+     "fav": 37534,
+     "price": 55,
+     "created": "2022-06-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-cef9e4b0b5e727430d9d3efffb627682/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 7389897622,
+     "name": "Cursed Chains",
+     "cat": "Depan",
+     "store": "Reverse_Polarity",
+     "store_id": 1315,
+     "fav": 39893,
+     "price": 70,
+     "created": "2021-09-02",
+     "thumb": "https://tr.rbxcdn.com/180DAY-62502841dde69d1cd1dc57b15a2332b1/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 4239757283,
+     "name": "Pink Pleated Skirt",
+     "cat": "Pinggang",
+     "store": "Erythia",
+     "store_id": 51645737,
+     "fav": 144103,
+     "price": 120,
+     "created": "2019-10-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-861ea6156b8342ea8a19c124b85fdf80/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Leher, B = Bahu, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Winter Furry. Twist: tambahkan kantong kargo besar.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Leher, B = Bahu, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Winter Furry. Twist: tambahkan kantong kargo besar.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/F4E54B.jpg"
+  },
+  {
+   "id": "D2838D",
+   "mode": "terlaris",
+   "tema": "Ocean Deep",
+   "twist": "tambahkan strap dan buckle taktis",
+   "resep": "Topi/Kepala + Leher + Bahu + Depan",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 129278995181160,
+     "name": "Christmas Hat Dark Red Santa New Year Natal 🎅",
+     "cat": "Topi/Kepala",
+     "store": "Chibi Couture",
+     "store_id": 34603457,
+     "fav": 3950,
+     "price": 95,
+     "created": "2025-11-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-973188a56a4abee8bb3f76b5aa22870d/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 131878261935376,
+     "name": "cute kawaii christmas kitty black scarf",
+     "cat": "Leher",
+     "store": "K I T T Y’",
+     "store_id": 14713844,
+     "fav": 14017,
+     "price": 55,
+     "created": "2024-12-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3aaac361386217560cc5083a84c8e70c/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Bahu",
+     "id": 80268321997887,
+     "name": "Gojo Haori Left Sleeve",
+     "cat": "Bahu",
+     "store": "TapStore",
+     "store_id": 33505634,
+     "fav": 668,
+     "price": 60,
+     "created": "2025-04-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2b68f9c37aa1cc7477346990defe4ca5/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Depan",
+     "id": 80394684762174,
+     "name": "Brown Gold Cherry Charm Shoulder Bag by Coach",
+     "cat": "Depan",
+     "store": "Coach",
+     "store_id": 34283199,
+     "fav": 2187,
+     "price": 65,
+     "created": "2026-10-01",
+     "thumb": "https://tr.rbxcdn.com/180DAY-fe0be343ef7ac3cca44bb8a63880da10/420/420/FrontAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Leher, C = Bahu, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Ocean Deep. Twist: tambahkan strap dan buckle taktis.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Leher, C = Bahu, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Ocean Deep. Twist: tambahkan strap dan buckle taktis.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/D2838D.jpg"
+  },
+  {
+   "id": "5A287E",
+   "mode": "terbaru",
+   "tema": "Military Camo",
+   "twist": "tambahkan resleting asimetris",
+   "resep": "Topi/Kepala + Wajah + Leher + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 88895283569978,
+     "name": "Cute Comfy Red Christmas Holiday Santa Hat",
+     "cat": "Topi/Kepala",
+     "store": "Galanto Studios",
+     "store_id": 35864011,
+     "fav": 1,
+     "price": 0,
+     "created": "2026-12-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-63ff54b1cfe9a10fd3c59b0dcbbf4f6c/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 98583252071033,
+     "name": "Golden Ringed Eyes Calm Anime Face",
+     "cat": "Wajah",
+     "store": "makeelse",
+     "store_id": 4856795215,
+     "fav": 0,
+     "price": 90,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f4b234a4e233403e045e3e965611df5b/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Leher",
+     "id": 139897245547537,
+     "name": "꒰ mae mar ♡ ꒱",
+     "cat": "Leher",
+     "store": "sianvar",
+     "store_id": 36052926,
+     "fav": 6,
+     "price": 0,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-3327839b79e5d1f196275a2191b5d31a/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 117267057946484,
+     "name": "Heart Confetti (Pink)",
+     "cat": "Punggung",
+     "store": "Catalog Avatar Creator",
+     "store_id": 15102943,
+     "fav": 242,
+     "price": 0,
+     "created": "2026-11-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-64a4cd2e66dcb9aa86255eccc9fc0fca/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Military Camo. Twist: tambahkan resleting asimetris.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Military Camo. Twist: tambahkan resleting asimetris.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/5A287E.jpg"
+  },
+  {
+   "id": "97DEF5",
+   "mode": "populer",
+   "tema": "Bebas Total",
+   "twist": "ganti bahan utama menjadi rajut chunky",
+   "resep": "Wajah + Leher + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 75517793065233,
+     "name": "Rockstar Punk Silver Extreme Piercing Set",
+     "cat": "Wajah",
+     "store": "eden gan",
+     "store_id": 35166103,
+     "fav": 42197,
+     "price": 95,
+     "created": "2024-11-23",
+     "thumb": "https://tr.rbxcdn.com/180DAY-550218df055b5aed4fbb916d555823d9/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 100292795963398,
+     "name": "Pet Baby Wolf",
+     "cat": "Leher",
+     "store": "200IQ UGC's",
+     "store_id": 35862799,
+     "fav": 3746,
+     "price": 55,
+     "created": "2026-01-10",
+     "thumb": "https://tr.rbxcdn.com/180DAY-089f1d28f7b5effe0b6e83edab5c0e2b/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 5890452566,
+     "name": "Red Void Cape",
+     "cat": "Punggung",
+     "store": "IDontHaveAUse",
+     "store_id": 47373630,
+     "fav": 108969,
+     "price": 140,
+     "created": "2020-10-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-609f26ce99c8dacd2df7b92f3356cc5b/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 5634369034,
+     "name": "Rainbow Flame Aura",
+     "cat": "Pinggang",
+     "store": "nezko",
+     "store_id": 10806984,
+     "fav": 207369,
+     "price": 65,
+     "created": "2020-08-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-54a57d6cfc35ca1cf5e53230b3a983b3/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Bebas Total. Twist: ganti bahan utama menjadi rajut chunky.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Bebas Total. Twist: ganti bahan utama menjadi rajut chunky.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/97DEF5.jpg"
+  },
+  {
+   "id": "DDD8A2",
+   "mode": "terbaru",
+   "tema": "Monster & Creature",
+   "twist": "tambahkan emboss/relief besar di punggung",
+   "resep": "Topi/Kepala + Wajah + Leher + Depan",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 81604113365232,
+     "name": "Winter Hat Frog King",
+     "cat": "Topi/Kepala",
+     "store": "KatschalooGang",
+     "store_id": 15322848,
+     "fav": 6,
+     "price": 105,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c50a0fc4b10dc3250e3135509cea4c4e/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 127779285389078,
+     "name": "Silver Emo Spiked Teardrop Face Grunge Piercings",
+     "cat": "Wajah",
+     "store": "GrouchysUGC",
+     "store_id": 35636520,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ea617653a6b109d3fc7c2543394063ec/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Leher",
+     "id": 104674977734895,
+     "name": "Jordans Necklace",
+     "cat": "Leher",
+     "store": "jordananjayo",
+     "store_id": 10054871519,
+     "fav": 0,
+     "price": 0,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-db473edb75be68445c03d14ea2776a31/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Depan",
+     "id": 103253392610240,
+     "name": "Kawaii Shark Hoodie",
+     "cat": "Depan",
+     "store": "'Cat alien'ugc",
+     "store_id": 975994237,
+     "fav": 0,
+     "price": 60,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c0975650b746823756cfdaccdb420041/420/420/FrontAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Monster & Creature. Twist: tambahkan emboss/relief besar di punggung.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Monster & Creature. Twist: tambahkan emboss/relief besar di punggung.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/DDD8A2.jpg"
+  },
+  {
+   "id": "D6ECF6",
+   "mode": "acak",
+   "tema": "Fantasy Angel & Demon",
+   "twist": "tambahkan kerah atau hood berbulu",
+   "resep": "Wajah + Bahu + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 121680243677819,
+     "name": "goofy square glasses",
+     "cat": "Wajah",
+     "store": "Plaything Games",
+     "store_id": 25,
+     "fav": 15298,
+     "price": 95,
+     "created": "2026-05-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-067a64533fea6e9fc6edd3ea9bb55760/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 76061901202128,
+     "name": "IShowSpeed Fairy Shoulder",
+     "cat": "Bahu",
+     "store": "Academy Gothic",
+     "store_id": 738507221,
+     "fav": 19304,
+     "price": 55,
+     "created": "2026-02-28",
+     "thumb": "https://tr.rbxcdn.com/180DAY-135f5fe89d6da7960a49eed3da4ab872/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 105882235602655,
+     "name": "Winter Christmas Snow Flakes",
+     "cat": "Punggung",
+     "store": "MABEI",
+     "store_id": 35647800,
+     "fav": 1237,
+     "price": 140,
+     "created": "2025-11-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8bec9c565e5c60679c5b0c1f0c23b5a8/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 125987726547187,
+     "name": "Caesars Pizza Box",
+     "cat": "Pinggang",
+     "store": "RN STORES",
+     "store_id": 35053158,
+     "fav": 1353,
+     "price": 65,
+     "created": "2026-10-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-c967ddcb3fb43abc8adb997edea0c0f3/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Fantasy Angel & Demon. Twist: tambahkan kerah atau hood berbulu.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Fantasy Angel & Demon. Twist: tambahkan kerah atau hood berbulu.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/D6ECF6.jpg"
+  },
+  {
+   "id": "8BA05A",
+   "mode": "terbaru",
+   "tema": "Grunge Distressed",
+   "twist": "tambahkan rantai perak dan ring logam",
+   "resep": "Topi/Kepala + Wajah + Depan + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 97058616606287,
+     "name": "Pink Shark Grinning Head",
+     "cat": "Topi/Kepala",
+     "store": "Bloxbats Store",
+     "store_id": 4175211,
+     "fav": 1,
+     "price": 90,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-790d9c871c4df0a41b42646b7f8cc164/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 134787400164323,
+     "name": "Sweet",
+     "cat": "Wajah",
+     "store": "Holy Mary",
+     "store_id": 12298383,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2b942fcbf596dc14dd2b4842017e0485/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 115195307958888,
+     "name": "꒰ : cute blue rainbow heart overalls",
+     "cat": "Depan",
+     "store": "daintier",
+     "store_id": 542437093,
+     "fav": 0,
+     "price": 115,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-7bae0ec0548d3c6ff4eb7ddfeb62a2fb/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 81091229566012,
+     "name": "White Royal Waist Lantern",
+     "cat": "Pinggang",
+     "store": "Peccato",
+     "store_id": 34977627,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8c499bf1bfc27fc5a74411d7bf07ff6f/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Grunge Distressed. Twist: tambahkan rantai perak dan ring logam.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Depan, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Grunge Distressed. Twist: tambahkan rantai perak dan ring logam.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/8BA05A.jpg"
+  },
+  {
+   "id": "0C690E",
+   "mode": "terlaris",
+   "tema": "Preppy Uniform",
+   "twist": "tambahkan layer kemeja di dalam",
+   "resep": "Bahu + Depan + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Bahu",
+     "id": 72192725971077,
+     "name": "[ANIMATED] Devil & Angel Wings",
+     "cat": "Bahu",
+     "store": "hav_iir",
+     "store_id": 8463650873,
+     "fav": 90197,
+     "price": 140,
+     "created": "2025-10-03",
+     "thumb": "https://tr.rbxcdn.com/180DAY-188b241c3569899eba7932c2dd58adc7/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Depan",
+     "id": 8185216491,
+     "name": "Y2K Silver Heart Belly Piercing",
+     "cat": "Depan",
+     "store": "LadyFesti",
+     "store_id": 115792575,
+     "fav": 106896,
+     "price": 65,
+     "created": "2021-12-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a50d420faac611e8b9074847698671c2/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 73416364899363,
+     "name": "Christmas",
+     "cat": "Punggung",
+     "store": "F.Anime",
+     "store_id": 35173879,
+     "fav": 455,
+     "price": 140,
+     "created": "2025-11-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-6239a9852c6e000cd664d12c056073db/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 75964474826928,
+     "name": "Galaxy",
+     "cat": "Pinggang",
+     "store": "Dodanuki UGC",
+     "store_id": 16401910,
+     "fav": 455,
+     "price": 65,
+     "created": "2026-07-25",
+     "thumb": "https://tr.rbxcdn.com/180DAY-17ea8febfc7bd064480cfe584fa342a3/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Bahu, B = Depan, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Preppy Uniform. Twist: tambahkan layer kemeja di dalam.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Bahu, B = Depan, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Preppy Uniform. Twist: tambahkan layer kemeja di dalam.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/0C690E.jpg"
+  },
+  {
+   "id": "91A89E",
+   "mode": "terbaru",
+   "tema": "Wild Animal Print",
+   "twist": "tambahkan sobekan dan efek distressed",
+   "resep": "Topi/Kepala + Bahu + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 133714364120100,
+     "name": "White Headphones",
+     "cat": "Topi/Kepala",
+     "store": "Catalog Avatar Creator",
+     "store_id": 15102943,
+     "fav": 612,
+     "price": 0,
+     "created": "2026-11-07",
+     "thumb": "https://tr.rbxcdn.com/180DAY-2de1c4a69cc8039804ab61f0255ceb24/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 73030365010139,
+     "name": "Galaxy",
+     "cat": "Bahu",
+     "store": "DDNK Boutique",
+     "store_id": 568736397,
+     "fav": 523,
+     "price": 55,
+     "created": "2026-10-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-feb753e0623294909a0beb95fcf0a03e/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 135679683399322,
+     "name": "Pink Starfish Sponge Bob Freakbob Backpack",
+     "cat": "Punggung",
+     "store": "Joey's UGC",
+     "store_id": 197079059,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-691c6f1ebc12b6f6ba7cf6f3a4429e45/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 87018030102895,
+     "name": "♡ cute y2k leopard mini skirt pink",
+     "cat": "Pinggang",
+     "store": "Glam Garage",
+     "store_id": 34843543,
+     "fav": 1,
+     "price": 60,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-48a38d0e5677fe39a5cc60c496555c91/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Wild Animal Print. Twist: tambahkan sobekan dan efek distressed.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Wild Animal Print. Twist: tambahkan sobekan dan efek distressed.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/91A89E.jpg"
+  },
+  {
+   "id": "BD57E9",
+   "mode": "terlaris",
+   "tema": "Techwear Taktis",
+   "twist": "tambahkan aksesori tas selempang kecil",
+   "resep": "Topi/Kepala + Wajah + Leher + Depan",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 85855887479909,
+     "name": "Christmas",
+     "cat": "Topi/Kepala",
+     "store": "tappyslap",
+     "store_id": 60743287,
+     "fav": 2753,
+     "price": 95,
+     "created": "2025-09-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-392b6e599ad2527d4026fe107e0d3e02/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 5699865160,
+     "name": "White Bandage",
+     "cat": "Wajah",
+     "store": "antilique",
+     "store_id": 83948956,
+     "fav": 479131,
+     "price": 95,
+     "created": "2020-09-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b6c29c722ed62cef0c2b28bcf55ce3c8/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Leher",
+     "id": 106391512510357,
+     "name": "Y2K Star Necklace (White)",
+     "cat": "Leher",
+     "store": "loveanwgel",
+     "store_id": 34866874,
+     "fav": 22215,
+     "price": 55,
+     "created": "2025-03-31",
+     "thumb": "https://tr.rbxcdn.com/180DAY-93203cf00e0aedcaabe4b2a0a7a3e652/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Depan",
+     "id": 131289763512989,
+     "name": "♡ cute christmas tree dress",
+     "cat": "Depan",
+     "store": "Snoopsie",
+     "store_id": 15425887,
+     "fav": 16356,
+     "price": 60,
+     "created": "2024-10-23",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d9a0e0b283ea4c2f421f1fd319345d82/420/420/FrontAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Techwear Taktis. Twist: tambahkan aksesori tas selempang kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Techwear Taktis. Twist: tambahkan aksesori tas selempang kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/BD57E9.jpg"
+  },
+  {
+   "id": "25FF6D",
+   "mode": "terbaru",
+   "tema": "Oversized Layering",
+   "twist": "tambahkan patch bordir kecil",
+   "resep": "Wajah + Bahu + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 85818784963652,
+     "name": "Máscara Kitsune Blanca y Azul Dorado con Moño",
+     "cat": "Wajah",
+     "store": "JinxLove",
+     "store_id": 33303344,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-f3210f72570dc13976c08d92437dc2b0/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Bahu",
+     "id": 112008210930792,
+     "name": "yours unfortunately quote yearning",
+     "cat": "Bahu",
+     "store": "UGC...",
+     "store_id": 842482139,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b202d6e03e77d2a9a3ef7de3e54bf076/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 73199832223417,
+     "name": "Light Blue Fallen Angel Wing Left",
+     "cat": "Punggung",
+     "store": "Blightborne",
+     "store_id": 33853343,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0bf7c447879427c7b5573823f857a36b/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 135676270554767,
+     "name": "[Blonde Fashion] Leopard Fur Y2K Shorts",
+     "cat": "Pinggang",
+     "store": "no chances;",
+     "store_id": 300231566,
+     "fav": 0,
+     "price": 70,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-eb821b91a68cb730261f5c636419d3a0/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Oversized Layering. Twist: tambahkan patch bordir kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Bahu, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Oversized Layering. Twist: tambahkan patch bordir kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/25FF6D.jpg"
+  },
+  {
+   "id": "DAA63D",
+   "mode": "terlaris",
+   "tema": "Halloween Spooky",
+   "twist": "tambahkan duri (spikes) kecil",
+   "resep": "Topi/Kepala + Depan + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 16728048088,
+     "name": "Light Brown Ushanka",
+     "cat": "Topi/Kepala",
+     "store": "Valkenheim UGC",
+     "store_id": 13707282,
+     "fav": 158476,
+     "price": 95,
+     "created": "2024-03-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b1c96632598b944cde701b76ca402526/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Depan",
+     "id": 139992053507348,
+     "name": "winter fluffy coat brown",
+     "cat": "Depan",
+     "store": "mudfyre",
+     "store_id": 34914620,
+     "fav": 8264,
+     "price": 55,
+     "created": "2026-09-20",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ead7c20da49674b007d6ae47f3345a35/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 137330704033023,
+     "name": "Christmas Santa Bag",
+     "cat": "Punggung",
+     "store": "Super Based UGC",
+     "store_id": 338736872,
+     "fav": 176,
+     "price": 140,
+     "created": "2026-11-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d2c72c1a1b0168636a018980074cef47/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 116191042782774,
+     "name": "3.0 gothic black mini skirt w emo studded belts",
+     "cat": "Pinggang",
+     "store": "our demise",
+     "store_id": 3285030,
+     "fav": 16593,
+     "price": 60,
+     "created": "2026-05-16",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9de54201e31c48ecbe632301df5be67b/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Depan, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Halloween Spooky. Twist: tambahkan duri (spikes) kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Depan, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Halloween Spooky. Twist: tambahkan duri (spikes) kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/DAA63D.jpg"
+  },
+  {
+   "id": "C46F29",
+   "mode": "terbaru",
+   "tema": "Y2K Kalcer",
+   "twist": "bentuk permukaan seperti bulu tebal (faux fur) yang dipahat",
+   "resep": "Topi/Kepala + Depan + Punggung + Pinggang",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 124560202929252,
+     "name": "Purple Horns With Flowers",
+     "cat": "Topi/Kepala",
+     "store": "Reverie Whimsy",
+     "store_id": 760939867,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-62d3f1f53361a137defa2867fd8d1c83/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Depan",
+     "id": 90222154092514,
+     "name": "꒰ : cutesy yellow and black new years top",
+     "cat": "Depan",
+     "store": "daintier",
+     "store_id": 542437093,
+     "fav": 0,
+     "price": 60,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9241baa233e9ab913c1f149763365b46/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Punggung",
+     "id": 96698321521230,
+     "name": "Black Fallen Angel Wing Left",
+     "cat": "Punggung",
+     "store": "Blightborne",
+     "store_id": 33853343,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-92cf879746f0e6ffd9d569f3d8c5d408/420/420/BackAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Pinggang",
+     "id": 77651599453951,
+     "name": "Halloween Music Emote Pack 🎃 Forsaken",
+     "cat": "Pinggang",
+     "store": "RELICSxyz",
+     "store_id": 33215936,
+     "fav": 763,
+     "price": 399,
+     "created": "2026-10-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-0edbc7646ae662433dd43fe3144eced7/420/420/WaistAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Depan, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Y2K Kalcer. Twist: bentuk permukaan seperti bulu tebal (faux fur) yang dipahat.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Depan, C = Punggung, D = Pinggang). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Y2K Kalcer. Twist: bentuk permukaan seperti bulu tebal (faux fur) yang dipahat.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/C46F29.jpg"
+  },
+  {
+   "id": "5E6BC1",
+   "mode": "terbaru",
+   "tema": "Cyber Mecha",
+   "twist": "bentuk seperti jaket kulit dengan jahitan tegas",
+   "resep": "Topi/Kepala + Wajah + Leher + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 105521285776659,
+     "name": "Blue Horns With Flowers",
+     "cat": "Topi/Kepala",
+     "store": "Reverie Whimsy",
+     "store_id": 760939867,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9e52696742f120b2c82e0022f435e53f/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 105320833505639,
+     "name": "Black Emo Spiked Teardrop Face Grunge Piercings",
+     "cat": "Wajah",
+     "store": "GrouchysUGC",
+     "store_id": 35636520,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-9e2cfcdc69a053d842f4690b56008b71/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Leher",
+     "id": 128066137373077,
+     "name": "VVS CUSTOM ",
+     "cat": "Leher",
+     "store": "pavevlt",
+     "store_id": 1474163077,
+     "fav": 0,
+     "price": 65,
+     "created": "2026-12-08",
+     "thumb": "https://tr.rbxcdn.com/180DAY-15870b5ee8ed85a3bd7a0ba1c62fc0d0/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 100451286229844,
+     "name": "Puffy Pastel Angel Wings",
+     "cat": "Punggung",
+     "store": "BananaAnvil",
+     "store_id": 340305991,
+     "fav": 0,
+     "price": 145,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5c473750cf9396a1a4415e8146534143/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Cyber Mecha. Twist: bentuk seperti jaket kulit dengan jahitan tegas.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Cyber Mecha. Twist: bentuk seperti jaket kulit dengan jahitan tegas.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/5E6BC1.jpg"
+  },
+  {
+   "id": "22648A",
+   "mode": "terbaru",
+   "tema": "Punk Rock",
+   "twist": "tambahkan potongan robek berbentuk geometris",
+   "resep": "Topi/Kepala + Leher + Bahu + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 74411123955962,
+     "name": "Green Horns With Flowers",
+     "cat": "Topi/Kepala",
+     "store": "Reverie Whimsy",
+     "store_id": 760939867,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-493bd003e097440ea176a717be4640e8/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 127247278319044,
+     "name": "Tattered Damaged Scarf - Black",
+     "cat": "Leher",
+     "store": "Chaotiq",
+     "store_id": 35784484,
+     "fav": 890,
+     "price": 55,
+     "created": "2026-10-22",
+     "thumb": "https://tr.rbxcdn.com/180DAY-4d3e48e44400485d14a09e41cc35adfe/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Bahu",
+     "id": 131456685446141,
+     "name": "Ghost Teto Shoulder Pet Left",
+     "cat": "Bahu",
+     "store": "BrineCo",
+     "store_id": 1084990869,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-12-09",
+     "thumb": "https://tr.rbxcdn.com/180DAY-14b389801e99c85bed46bf5ae4d86c0d/420/420/ShoulderAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 78845566218873,
+     "name": "YAKUZA Boss Cloak",
+     "cat": "Punggung",
+     "store": "kjanriech0828",
+     "store_id": 1115601718,
+     "fav": 0,
+     "price": 140,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-8005b37d6bc77ffb60b364943c94b1f7/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Leher, C = Bahu, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Punk Rock. Twist: tambahkan potongan robek berbentuk geometris.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Leher, C = Bahu, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Punk Rock. Twist: tambahkan potongan robek berbentuk geometris.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/22648A.jpg"
+  },
+  {
+   "id": "4F6D21",
+   "mode": "terbaru",
+   "tema": "Couple Matching",
+   "twist": "tambahkan lonceng kecil",
+   "resep": "Topi/Kepala + Wajah + Leher + Depan",
+   "bahan": [
+    {
+     "peran": "A · Topi/Kepala",
+     "id": 122770323108297,
+     "name": "BikeLIfe Half Helmet",
+     "cat": "Topi/Kepala",
+     "store": "R0YAL_T33",
+     "store_id": 2834625323,
+     "fav": 0,
+     "price": 250,
+     "created": "2026-12-05",
+     "thumb": "https://tr.rbxcdn.com/180DAY-5625338dc1791bfd08112e0700e55e4c/420/420/Hat/Png/noFilter"
+    },
+    {
+     "peran": "B · Wajah",
+     "id": 140100421091264,
+     "name": "Phantom Isagi",
+     "cat": "Wajah",
+     "store": "Exith",
+     "store_id": 35877623,
+     "fav": 0,
+     "price": 95,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-d3e1c48106a7c66b588aa3aa07be8c47/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Leher",
+     "id": 121585734908183,
+     "name": "Cheap Black Emo Gothic Rosary Cross Necklace",
+     "cat": "Leher",
+     "store": "Veilor",
+     "store_id": 445501639,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-ee02509507bf3972865682731389d893/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Depan",
+     "id": 85416927690138,
+     "name": "Red Gift Box Handbag With Silver Bow",
+     "cat": "Depan",
+     "store": "UGC Kawaii Cute Fashion",
+     "store_id": 974273376,
+     "fav": 0,
+     "price": 55,
+     "created": "2026-12-13",
+     "thumb": "https://tr.rbxcdn.com/180DAY-10639ecc48c7ac623c711bf0a62596fb/420/420/FrontAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Couple Matching. Twist: tambahkan lonceng kecil.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Topi/Kepala, B = Wajah, C = Leher, D = Depan). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Couple Matching. Twist: tambahkan lonceng kecil.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/4F6D21.jpg"
+  },
+  {
+   "id": "3C2215",
+   "mode": "acak",
+   "tema": "Gothic Dark",
+   "twist": "tambahkan hood dengan bentuk unik",
+   "resep": "Wajah + Leher + Depan + Punggung",
+   "bahan": [
+    {
+     "peran": "A · Wajah",
+     "id": 4197739997,
+     "name": "Reading Glasses",
+     "cat": "Wajah",
+     "store": "WhoToTrus",
+     "store_id": 25828512,
+     "fav": 325744,
+     "price": 100,
+     "created": "2019-10-24",
+     "thumb": "https://tr.rbxcdn.com/180DAY-a85376c96c2c2a659e38ae94c2122cbc/420/420/FaceAccessory/Png/noFilter"
+    },
+    {
+     "peran": "B · Leher",
+     "id": 18925315079,
+     "name": "Gold Clover Pendant Necklace",
+     "cat": "Leher",
+     "store": "vstar* jewelry",
+     "store_id": 32414772,
+     "fav": 52318,
+     "price": 55,
+     "created": "2024-08-12",
+     "thumb": "https://tr.rbxcdn.com/180DAY-b9fd036657253d2ab7b9e91411f60433/420/420/NeckAccessory/Png/noFilter"
+    },
+    {
+     "peran": "C · Depan",
+     "id": 5164031234,
+     "name": "B&W Bear Phone Case",
+     "cat": "Depan",
+     "store": "Beeism",
+     "store_id": 59943819,
+     "fav": 93962,
+     "price": 55,
+     "created": "2020-06-11",
+     "thumb": "https://tr.rbxcdn.com/180DAY-41650450326c4ec4bde5818db4b771be/420/420/FrontAccessory/Png/noFilter"
+    },
+    {
+     "peran": "D · Punggung",
+     "id": 117365011204593,
+     "name": "Femme Soule Torso",
+     "cat": "Punggung",
+     "store": "LeoYo UGC",
+     "store_id": 34278740,
+     "fav": 853,
+     "price": 60,
+     "created": "2026-07-04",
+     "thumb": "https://tr.rbxcdn.com/180DAY-e1070ba40b67ddcdad1928c6b79a15a2/420/420/BackAccessory/Png/noFilter"
+    }
+   ],
+   "prompt": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Depan, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Gothic Dark. Twist: tambahkan hood dengan bentuk unik.\n\nPick a fresh, cohesive color palette that suits the theme, with rich realistic materials (fabric, fur, leather, metal, plastic, gems) and fine details where they fit.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft lavender gradient background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, studio lighting, high texture detail, consistent across all four views.",
+   "prompt_mesh": "Look at the attached reference board (tiles A, B, C, D): four Roblox UGC accessories worn on different body slots (A = Wajah, B = Leher, C = Depan, D = Punggung). Design ONE brand-new original matching Roblox UGC accessory SET (NOT a copy of any reference) made of 4 accessories for the same slots, combining the shapes and ideas of the references into one cohesive look. Theme: Gothic Dark. Twist: tambahkan hood dengan bentuk unik.\n\nIMPORTANT - untextured mesh look: render all accessories in one plain matte light grey material (like an untextured 3D mesh / clay render, around #D6D6D6). No colors, no prints, no logos, no patterns, no textures. Express every detail only through sculpted 3D geometry and shading.\n\nRender as a 3D product sheet: the 4 accessories shown together exactly where they would sit on an invisible avatar (no body, no clothing), 2x2 grid with FRONT, BACK, LEFT, RIGHT views, soft neutral light background with a subtle floor reflection, small black pill-shaped labels \"FRONT\" \"BACK\" \"LEFT\" \"RIGHT\" under each view, soft studio lighting with gentle ambient occlusion, high geometric detail, consistent across all four views.",
+   "board": "boards/aks-2026-12-13-82b3/3C2215.jpg"
+  }
+ ]
+}
