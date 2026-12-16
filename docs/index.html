@@ -171,7 +171,7 @@ setInterval(() => { if (!ls.get('botkey', '') || !BOT_SYNC.length) return; BOTS 
 
 // penyimpanan hasil (IndexedDB, di browser ini saja)
 const db = new Promise(r => { const q = indexedDB.open('ornalab', 1); q.onupgradeneeded = () => q.result.createObjectStore('hasil'); q.onsuccess = () => r(q.result); q.onerror = () => r(null) });
-async function saveRes(k, blob) { const d = await db; if (!d) return; const st = d.transaction('hasil', 'readwrite').objectStore('hasil'); st.put(blob, k); if (!String(k).startsWith('thumb:')) st.delete('thumb:' + k) }
+async function saveRes(k, blob, cacheOnly) { if (!cacheOnly && !String(k).startsWith('thumb:')) { const t = ls.get('resTime', {}); t[k] = Date.now(); ls.set('resTime', t) } const d = await db; if (!d) return; const st = d.transaction('hasil', 'readwrite').objectStore('hasil'); st.put(blob, k); if (!String(k).startsWith('thumb:')) st.delete('thumb:' + k) }
 async function delRes(k) { const d = await db; if (!d) return; d.transaction('hasil', 'readwrite').objectStore('hasil').delete(k) }
 async function getRes(k) { const d = await db; if (!d) return null; return new Promise(r => { const q = d.transaction('hasil').objectStore('hasil').get(k); q.onsuccess = () => r(q.result); q.onerror = () => r(null) }) }
 
@@ -266,7 +266,7 @@ function card(o, tag) {
     if (it.status === 'gagal') { const why = it.error || it.err || it.message || it.note || ''; bb.title = why; if (why) bb.textContent = '🤖 Gagal: ' + String(why).slice(0, 80) + ' (klik coba lagi)' }
     if (it.status === 'selesai' && !has && !fetching && !hidden().has(key)) {
       fetching = true;
-      try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl); has = bl; show(bl); toast('🤖 Hasil bot masuk: ' + o.id) } catch {}
+      try { const j = await bot({ action: 'img', id: o.id }); const bl = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(key, bl, true); has = bl; show(bl); toast('🤖 Hasil bot masuk: ' + o.id) } catch {}
       fetching = false;
     }
   };
@@ -421,13 +421,15 @@ async function loadHasil() {
   const botIds = new Set(done.map(i => String(i.id)));
   const map = new Map();
   const normTag = t => { if (/^\d{4}-\d{2}-\d{2}(-[\w]+)?$/.test(String(t))) return String(t); const d = new Date(t); return isNaN(d) ? String(t) : `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` };
-  for (const k of await allRes()) { if (String(k).startsWith('thumb:')) continue; const kk = String(k), cut = kk.lastIndexOf('/'), tag = normTag(kk.slice(0, cut)), id = kk.slice(cut + 1); if (id) map.set(k, { key: k, tag, id, src: botIds.has(id) ? 'bot' : 'manual', t: tag }) }
-  for (const i of done) { if (!/^[0-9A-F]{6}$/.test(String(i.id))) continue; const k = `${normTag(i.tanggal)}/${i.id}`; if (!map.has(k)) map.set(k, { key: k, tag: i.tanggal, id: String(i.id), src: 'bot', t: i.updated || i.tanggal, remote: true }) ; else map.get(k).t = i.updated || map.get(k).t }
+  const RT = ls.get('resTime', {});
+  const tagTime = t => Date.parse(String(t).replace(/^aks-/, '').slice(0, 10) + 'T12:00:00') || 0;
+  for (const k of await allRes()) { if (String(k).startsWith('thumb:')) continue; const kk = String(k), cut = kk.lastIndexOf('/'), tag = normTag(kk.slice(0, cut)), id = kk.slice(cut + 1); if (id) map.set(k, { key: k, tag, id, src: botIds.has(id) ? 'bot' : 'manual', t: RT[k] || tagTime(tag) }) }
+  for (const i of done) { if (!/^[0-9A-F]{6}$/.test(String(i.id))) continue; const k = `${normTag(i.tanggal)}/${i.id}`; const bt = Date.parse(i.updated) || 0; if (!map.has(k)) map.set(k, { key: k, tag: normTag(i.tanggal), id: String(i.id), src: 'bot', t: bt || tagTime(normTag(i.tanggal)), remote: true }); else { const m = map.get(k); m.t = Math.max(bt, m.t || 0) } }
   // satu kartu per ID outfit (gabungkan salinan dengan tanggal berbeda format)
   { const seen = new Map(); for (const [k, x] of map) { const prev = seen.get(x.id); if (!prev) seen.set(x.id, k); else { if (!prev.match(/^\d{4}-/) && k.match(/^\d{4}-/)) { map.delete(prev); seen.set(x.id, k) } else map.delete(k) } } }
   const hid = hidden();
   for (const k of [...map.keys()]) if (hid.has(k)) map.delete(k);
-  let list = [...map.values()].sort((a, b) => String(b.t).localeCompare(String(a.t)));
+  let list = [...map.values()].sort((a, b) => (b.t || 0) - (a.t || 0));   // terbaru di atas, outfit & aksesoris dicampur
   $('#hcount').textContent = list.length ? `(${list.length})` : '';
   if (f) list = list.filter(x => x.src === f);
   if (!list.length) {
@@ -451,7 +453,7 @@ async function loadHasil() {
     const full = async () => {
       if (blob) return blob;
       blob = await getRes(x.key);
-      if (!blob && x.remote) { try { const j = await queued(() => bot({ action: 'img', id: x.id })); blob = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(x.key, blob) } catch { img.alt = 'Gagal memuat dari bot'; return null } }
+      if (!blob && x.remote) { try { const j = await queued(() => bot({ action: 'img', id: x.id })); blob = await (await fetch(`data:${j.mime};base64,${j.data}`)).blob(); await saveRes(x.key, blob, true) } catch { img.alt = 'Gagal memuat dari bot'; return null } }
       return blob;
     };
     // kartu cukup menampilkan thumbnail kecil (dibuat sekali, disimpan di browser)
